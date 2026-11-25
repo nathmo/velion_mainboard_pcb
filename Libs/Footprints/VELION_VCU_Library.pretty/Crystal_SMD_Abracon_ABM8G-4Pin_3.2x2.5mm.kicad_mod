@@ -201,7 +201,7 @@
 		(uuid "3b9ba6f4-edbb-4d82-8d88-d289acd88b13")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

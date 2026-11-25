@@ -435,7 +435,7 @@
 		(uuid "58e7abe3-bada-48fd-ad21-6b54aaaf0fe3")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/PowerSSO-16-1EP_3.9x4.9mm_P0.5mm_EP2.5x3.61mm.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PowerSSO-16-1EP_3.9x4.9mm_P0.5mm_EP2.5x3.61mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

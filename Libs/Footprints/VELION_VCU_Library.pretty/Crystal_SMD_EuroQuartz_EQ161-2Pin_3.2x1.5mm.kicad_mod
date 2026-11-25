@@ -197,7 +197,7 @@
 		(uuid "f4bd7c00-d849-41c3-be93-d649b2dce661")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_EuroQuartz_EQ161-2Pin_3.2x1.5mm.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/ABS07_Crystal_SMD_3215-2Pin_3.2x1.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -337,7 +337,7 @@
 		(uuid "7db8c43a-53f7-4322-8518-bd2bcf6c5705")
 	)
 	(embedded_fonts no)
-	(model "ASM330LHHTR.stp"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/ASM330LHHTR.step"
 		(offset
 			(xyz 0 0 0.8600000014)
 		)

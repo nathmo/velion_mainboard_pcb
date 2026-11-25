@@ -78,6 +78,16 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -25.65 -12.95)
+		(end 25.65 12.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(pad "1" thru_hole circle
 		(at -22.86 7.62)
 		(size 2.54 2.54)
@@ -127,4 +137,15 @@
 		(uuid "e8174e7e-b266-4165-ba1f-a8cc5447ad65")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PRC60-48-S12.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

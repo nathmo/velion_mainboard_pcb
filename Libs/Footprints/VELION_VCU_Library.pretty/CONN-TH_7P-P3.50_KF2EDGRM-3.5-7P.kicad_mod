@@ -40,7 +40,7 @@
 	(fp_line (start 17.58 -1.43) (end 17.58 8.03) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 17.58 8.03) (end -17.58 8.03) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -17.58 8.03) (end -17.58 -1.43) (layer F.CrtYd) (width 0.05))
-	(model "C:/Users/Nathann/Downloads/velion_mainboard_pcb/Libs/Symbols/VELION_VCU_Library.3dshapes/CONN-TH_7P-P3.50_KF2EDGRM-3.5-7P.wrl"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/CONN-TH_7P-P3.50_KF2EDGRM-3.5-7P.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

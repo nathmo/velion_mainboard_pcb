@@ -160,7 +160,7 @@
 		(uuid "27e0d6fd-a004-4499-b695-97f0ad2fb084")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0805_2012Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

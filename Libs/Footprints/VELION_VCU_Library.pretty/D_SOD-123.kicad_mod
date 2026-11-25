@@ -472,7 +472,7 @@
 		(uuid "08ab6192-a344-4850-b742-7154eda58807")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/D_SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

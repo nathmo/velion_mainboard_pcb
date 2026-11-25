@@ -518,7 +518,7 @@
 		(uuid "2df52b8e-911e-4088-abe7-bfb5a0a1c554")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.00mm.3dshapes/PinHeader_2x03_P2.00mm_Vertical_SMD.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PinHeader_2x03_P2.00mm_Vertical_SMD.step"
 		(offset
 			(xyz 0 0 0)
 		)

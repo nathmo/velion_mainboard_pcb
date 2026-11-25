@@ -543,6 +543,82 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.6,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "BAT_48V",
+        "pcb_color": "rgba(40, 120, 230, 0.800)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.45,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "LAMP_OUT",
+        "pcb_color": "rgba(240, 160, 30, 0.800)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.45,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_12V",
+        "pcb_color": "rgba(220, 50, 50, 0.800)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.8,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.45,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_3A",
+        "pcb_color": "rgba(200, 90, 200, 0.800)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.4,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -557,7 +633,44 @@
         "HS_USB"
       ]
     },
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "PWR_12V",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "LAMP_OUT",
+        "pattern": "/*LightsControl/*OUT"
+      },
+      {
+        "netclass": "PWR_3A",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "PWR_3A",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "PWR_3A",
+        "pattern": "Net-(IC3-SW)"
+      },
+      {
+        "netclass": "PWR_3A",
+        "pattern": "Net-(IC4-SW)"
+      },
+      {
+        "netclass": "BAT_48V",
+        "pattern": "/InputPowerCircuits/BAT+"
+      },
+      {
+        "netclass": "BAT_48V",
+        "pattern": "/InputPowerCircuits/BAT-"
+      },
+      {
+        "netclass": "BAT_48V",
+        "pattern": "Net-(U17-VIN+)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

@@ -382,7 +382,7 @@
 		(uuid "ec167a48-d024-446b-b0de-ce287f7fe416")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

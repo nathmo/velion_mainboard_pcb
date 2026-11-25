@@ -339,7 +339,7 @@
 		(uuid "2fe3a2d5-ad2c-462c-afab-5a92f2c9ee5e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_APV_APH0850.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/L_APV_APH0850.step"
 		(offset
 			(xyz 0 0 0)
 		)

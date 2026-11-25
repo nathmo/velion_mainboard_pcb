@@ -325,7 +325,7 @@
 		(uuid "1eb18d1e-2fb1-4da5-b8dd-c934d625fa87")
 	)
 	(embedded_fonts no)
-	(model "IIS2MDCTR.stp"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/IIS2MDCTR.step"
 		(offset
 			(xyz 0 0 0.6999999776)
 		)

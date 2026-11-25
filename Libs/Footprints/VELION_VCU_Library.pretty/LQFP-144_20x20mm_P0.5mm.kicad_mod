@@ -1444,7 +1444,7 @@
 		(uuid "160a28aa-67e5-495a-8770-7ebc77f4f262")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-144_20x20mm_P0.5mm.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/LQFP-144_20x20mm_P0.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
