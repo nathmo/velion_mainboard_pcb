@@ -120314,9 +120314,9 @@
 			(uuid "b60779d1-87e5-4d1b-b8dd-92829d295be9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PRC60-48-S12.wrl"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PRC60-48-S12.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
