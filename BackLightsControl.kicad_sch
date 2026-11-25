@@ -4447,7 +4447,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 80.01) (xy 171.45 80.01)
+			(xy 144.78 80.01) (xy 147.32 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5044,6 +5044,16 @@
 			(type default)
 		)
 		(uuid "d203c653-d1b4-4a58-9f76-8c268c83a5a1")
+	)
+	(wire
+		(pts
+			(xy 154.94 80.01) (xy 171.45 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d503165b-7bce-46fa-a202-be686a8c50ad")
 	)
 	(wire
 		(pts
@@ -12311,6 +12321,85 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
 					(reference "R168")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VELION_VCU_Library:R")
+		(at 151.13 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab4fa57a-f468-4699-b9b1-ee0882262d6f")
+		(property "Reference" "R239"
+			(at 149.352 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 151.13 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 81.788 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e52de873-e679-4853-96cf-7d8f800d104e")
+		)
+		(pin "2"
+			(uuid "d28de691-5ce5-4682-a60e-88dca92b417d")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
+					(reference "R239")
 					(unit 1)
 				)
 			)
