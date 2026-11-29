@@ -254,7 +254,7 @@
 		(uuid "fd719d69-f2c2-485e-9750-a1a55aa0339c")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMF.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/D_SMF.step"
 		(offset
 			(xyz 0 0 0)
 		)

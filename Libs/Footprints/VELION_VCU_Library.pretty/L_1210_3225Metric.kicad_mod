@@ -122,7 +122,7 @@
 		(uuid "76ce931e-dc6e-4915-90ab-d2161fcc8081")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1210_3225Metric.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/L_1210_3225Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

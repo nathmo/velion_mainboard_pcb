@@ -1,17 +1,26 @@
-# KiCad temporary / local files
+# KiCad lock files (created while a project/file is open)
 *.lck
-*.kicad_prl
-*.kicad_sch-bak
-*.kicad_pcb-bak
-*.kicad_pro-bak
 
-# KiCad backup directories
+# KiCad per-user view settings (open sheets, layer visibility, zoom)
+*.kicad_prl
+
+# KiCad automatic backups and local history (machine-local, large)
 *-backups/
 .history/
-MainBoard-backups/
+.history
 
-# KiCad autosave / recovery files
-*.kicad_sch.lck
-*.kicad_pcb.lck
-*.kicad_pro.lck
+# KiCad caches, autosaves and editor backups (*.kicad_sch-bak, VELION_VCU_Library.bak, ...)
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
 
+# CI export temp board (scripts/export.sh)
+_ci_onboard.*
+
+# Local tool / OS / editor clutter
+.claude/
+.DS_Store
+Thumbs.db
+*~

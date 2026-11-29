@@ -416,7 +416,7 @@
 		(uuid "12f162b0-51ae-4bc9-a8e6-7b42d00a0a41")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/Diodes_PowerDI3333-8.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/Diodes_PowerDI3333-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

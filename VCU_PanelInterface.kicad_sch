@@ -2588,7 +2588,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "KF2EDGRM-3.5-4P"
 			(at 137.16 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "VELION_VCU_Library:CONN-TH_4P-P3.50_KF2EDGRM-3.5-4P"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2610,7 +2610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Cixi-Kefa-Elec-KF2EDGRM-3-5-4P_C441259.html"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2622,6 +2622,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 134.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KF2EDGRM-3.5-4P"
+			(at 134.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C441259"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)

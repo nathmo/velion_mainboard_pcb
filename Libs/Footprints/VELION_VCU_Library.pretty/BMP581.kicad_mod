@@ -313,7 +313,7 @@
 		(uuid "00f43413-2821-41f2-b9bf-f0ef77926731")
 	)
 	(embedded_fonts no)
-	(model "BMP581.stp"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/BMP581.step"
 		(offset
 			(xyz 0 0 0)
 		)

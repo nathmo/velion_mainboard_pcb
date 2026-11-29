@@ -340,7 +340,7 @@
 		(uuid "2428278f-ded8-45ca-b765-6261887391ee")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/SOT-23.step"
 		(offset
 			(xyz 0 0 0)
 		)

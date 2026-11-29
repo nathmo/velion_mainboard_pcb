@@ -187,7 +187,7 @@
 		(uuid "da71dcef-1836-4652-afd8-7e00a00aecb9")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0402_1005Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

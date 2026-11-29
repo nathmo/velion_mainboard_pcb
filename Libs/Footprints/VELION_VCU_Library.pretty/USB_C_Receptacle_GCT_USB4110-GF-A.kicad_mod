@@ -506,7 +506,7 @@
 		(uuid "27189eb2-54c9-4c08-af9a-7b081bea8677")
 	)
 	(embedded_fonts no)
-	(model "${EM_3DMODEL_DIR}/E-M-Connectors.pretty/USB4110-GF-A.stp"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/USB4110-GF-A_proxy-USB4105.step"
 		(offset
 			(xyz 0 2.599999866 0)
 		)
