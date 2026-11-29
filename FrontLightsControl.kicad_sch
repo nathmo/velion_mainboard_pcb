@@ -4746,7 +4746,7 @@
 		)
 		(uuid "a9b02485-2cb7-4f6f-8bc2-e54d57ca804e")
 	)
-	(hierarchical_label "FrontOutSEL0"
+	(hierarchical_label "FrontSEL0"
 		(shape input)
 		(at 55.88 167.64 180)
 		(effects
@@ -4779,7 +4779,7 @@
 		)
 		(uuid "c7dd2010-a789-43a6-83d2-dc1bc07ea916")
 	)
-	(hierarchical_label "FrontOutSEL1"
+	(hierarchical_label "FrontSEL1"
 		(shape input)
 		(at 55.88 171.45 180)
 		(effects
