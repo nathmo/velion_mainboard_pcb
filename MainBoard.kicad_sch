@@ -1651,172 +1651,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "VELION_VCU_Library:KF2EDGR-7.62-2P"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CN"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "KF2EDGR-7.62-2P"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "VELION_VCU_Library:CONN-TH_P7.62_KF2EDGR-7.62-2P"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Cixi-Kefa-Elec-KF2EDGR-7-62-2P_C441214.html"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "KEFA(科发)"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "KF2EDGR-7.62-2P"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C441214"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Pluggable System Terminal Block"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "KF2EDGR-7.62-2P_0_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 3.81 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 1.27 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 -1.27 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "VELION_VCU_Library:KF2EDGRM-3.5-7P"
+		(symbol "VELION_VCU_Library:MCV_1,5_7-GF-3,5"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1832,7 +1667,7 @@
 					)
 				)
 			)
-			(property "Value" "KF2EDGRM-3.5-7P"
+			(property "Value" "MCV 1,5/7-GF-3,5"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1842,7 +1677,7 @@
 					)
 				)
 			)
-			(property "Footprint" "VELION_VCU_Library:CONN-TH_7P-P3.50_KF2EDGRM-3.5-7P"
+			(property "Footprint" "VELION_VCU_Library:PhoenixContact_MCV_1,5_7-GF-3.5_1x07_P3.50mm_Vertical_ThreadedFlange"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1853,7 +1688,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Cixi-Kefa-Elec-KF2EDGRM-3-5-7P_C441262.html"
+			(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-mcv-15-7-gf-35-1843279"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1864,7 +1699,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Phoenix Contact COMBICON MC 1,5 vertical PCB header, 7P, 3.5 mm, 8 A / 160 V, threaded flange (screw-locked plug)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1875,7 +1710,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "KEFA(科发)"
+			(property "Manufacturer" "Phoenix Contact"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1886,7 +1721,7 @@
 					)
 				)
 			)
-			(property "MPN" "KF2EDGRM-3.5-7P"
+			(property "MPN" "1843279"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1897,7 +1732,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C441262"
+			(property "Mouser Part" "651-1843279"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1908,7 +1743,18 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Pluggable System Terminal Block"
+			(property "Mating Plug" "MC 1,5/7-STF-3,5 (1847107, Mouser 651-1847107)"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Pluggable Terminal Block Phoenix COMBICON vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1919,7 +1765,7 @@
 					)
 				)
 			)
-			(symbol "KF2EDGRM-3.5-7P_0_1"
+			(symbol "MCV_1,5_7-GF-3,5_0_1"
 				(rectangle
 					(start -1.27 10.16)
 					(end 3.81 -10.16)
@@ -2165,6 +2011,182 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VELION_VCU_Library:PCV_5_2-G-7,62"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PCV 5/2-G-7,62"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "VELION_VCU_Library:CONN-TH_1720576"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-pcv-5-2-g-762-1720576"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Phoenix Contact POWER COMBICON PC 5 vertical PCB header, 2P, 7.62 mm, 32 A / 630 V (3 solder pins per pole), no locking"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Phoenix Contact"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "1720576"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser Part" "651-1720576"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Plug" "PC 5/2-ST1-7,62 (1777723, Mouser 651-1777723)"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Pluggable Terminal Block Phoenix COMBICON vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PCV_5_2-G-7,62_0_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -3.81 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -3.81 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -2656,7 +2678,7 @@
 	)
 	(text "DC DC"
 		(exclude_from_sim no)
-		(at 86.36 53.848 0)
+		(at 86.36 23.368 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2676,7 +2698,7 @@
 	)
 	(text "48V"
 		(exclude_from_sim no)
-		(at 78.486 56.388 0)
+		(at 78.486 25.908 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2754,16 +2776,6 @@
 		)
 		(uuid "520dccdd-d039-4f42-905e-bc9b0268930a")
 	)
-	(text "Use aux output to drive display Key + POWER"
-		(exclude_from_sim no)
-		(at 370.586 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6553c6e3-624c-493f-90e0-5709e804ec08")
-	)
 	(text "tell tale right blinker"
 		(exclude_from_sim no)
 		(at 443.484 193.04 0)
@@ -2786,7 +2798,7 @@
 	)
 	(text "5V"
 		(exclude_from_sim no)
-		(at 91.694 59.436 0)
+		(at 91.694 28.956 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2926,7 +2938,7 @@
 	)
 	(text "12V"
 		(exclude_from_sim no)
-		(at 91.948 56.642 0)
+		(at 91.948 26.162 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3006,7 +3018,7 @@
 	)
 	(text "3V3"
 		(exclude_from_sim no)
-		(at 91.694 61.722 0)
+		(at 91.694 31.242 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3036,7 +3048,7 @@
 	)
 	(text "insulation \n500V, 1 mm"
 		(exclude_from_sim no)
-		(at 78.994 35.814 90)
+		(at 78.994 5.334 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3053,12 +3065,6 @@
 			)
 		)
 		(uuid "fe7f9297-1bc2-4d32-b58f-253a4a2d29d8")
-	)
-	(junction
-		(at 393.7 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0477cc03-d9de-41e6-8a5a-bfd95ca9e54d")
 	)
 	(junction
 		(at 378.46 217.17)
@@ -3089,12 +3095,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29dc7c4b-a4e9-4096-8eef-1cc2132c9869")
-	)
-	(junction
-		(at 393.7 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "29f89a0f-0e8c-4a97-9ae1-e202e16648ef")
 	)
 	(junction
 		(at 393.7 68.58)
@@ -3151,12 +3151,6 @@
 		(uuid "4e332c40-9cfa-45f7-ada6-4cff04f4ec9c")
 	)
 	(junction
-		(at 393.7 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d2b2a3c-12a4-499b-8102-ec7313cdc1df")
-	)
-	(junction
 		(at 393.7 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3173,12 +3167,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a084b83-df43-4804-a3fb-54e74549431e")
-	)
-	(junction
-		(at 393.7 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78c67106-93e6-4ad8-abf5-ca6be078ce1e")
 	)
 	(junction
 		(at 378.46 191.77)
@@ -3223,12 +3211,6 @@
 		(uuid "9da7f6ab-b4fd-4f3e-be81-64dc0fd868a7")
 	)
 	(junction
-		(at 393.7 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aac2ae33-8626-4ba7-b92b-11545e5ed7dc")
-	)
-	(junction
 		(at 378.46 232.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3259,22 +3241,28 @@
 		(uuid "c2f98b1f-dc9a-4f59-8dda-a13f3f39d25a")
 	)
 	(junction
+		(at 49.53 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2692a91-e6a8-4302-8f10-e11d51a82837")
+	)
+	(junction
 		(at 393.7 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d28b664f-1455-41c7-9752-63b804adfa1c")
 	)
 	(junction
-		(at 393.7 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3f39ecf-25dc-48ee-a4b0-cd54bcae8b1f")
-	)
-	(junction
 		(at 226.06 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d522801b-f73a-40e8-896f-9916498e2146")
+	)
+	(junction
+		(at 46.99 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6cb5266-b7dd-413f-aa44-3a519700de65")
 	)
 	(junction
 		(at 378.46 184.15)
@@ -3324,24 +3312,6 @@
 		(color 0 0 0 0)
 		(uuid "f146479c-f6de-4e4b-aa32-5e5eb79c45e3")
 	)
-	(bus_entry
-		(at 400.05 27.94)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "667b64b8-0a5d-4778-ab7e-cd6a94ac5f5d")
-	)
-	(bus_entry
-		(at 400.05 30.48)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84659540-ea25-484f-a7e3-f3c054f9754b")
-	)
 	(wire
 		(pts
 			(xy 373.38 237.49) (xy 373.38 234.95)
@@ -3351,6 +3321,16 @@
 			(type default)
 		)
 		(uuid "0077d05d-ff1d-4403-aec0-6049a44ac48f")
+	)
+	(wire
+		(pts
+			(xy 114.3 101.6) (xy 135.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00b9f608-d410-41f9-936a-520fc70950f3")
 	)
 	(wire
 		(pts
@@ -3481,6 +3461,26 @@
 			(type default)
 		)
 		(uuid "09ab7894-a6c5-4ffa-8557-4c8a2b1eb268")
+	)
+	(wire
+		(pts
+			(xy 386.08 27.94) (xy 398.78 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a553cdd-67ce-4373-a854-9d2eb39deea3")
+	)
+	(wire
+		(pts
+			(xy 46.99 76.2) (xy 61.595 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c7a76b4-3274-465e-ab4e-9a3fc7ba1f3a")
 	)
 	(wire
 		(pts
@@ -3684,6 +3684,16 @@
 	)
 	(wire
 		(pts
+			(xy 398.78 35.56) (xy 386.08 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e248228-bdd8-4e2d-a27e-d05f9e02acd5")
+	)
+	(wire
+		(pts
 			(xy 115.57 153.67) (xy 135.89 153.67)
 		)
 		(stroke
@@ -3701,6 +3711,16 @@
 			(type default)
 		)
 		(uuid "1eddda0b-e53d-4e5f-996b-090fe80189ba")
+	)
+	(wire
+		(pts
+			(xy 114.3 93.98) (xy 135.89 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219c7ba3-4ad1-4a92-9800-060e86fb3bd9")
 	)
 	(wire
 		(pts
@@ -3731,6 +3751,26 @@
 			(type default)
 		)
 		(uuid "22d72343-6a9a-41a4-93d3-67e129963d33")
+	)
+	(wire
+		(pts
+			(xy 386.08 30.48) (xy 398.78 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e86f7e-c409-4f2d-a2f7-f2bbebf4cc4c")
+	)
+	(wire
+		(pts
+			(xy 114.3 53.34) (xy 135.89 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23da326f-b0d4-4de1-9c4d-5adeb8dfd2cd")
 	)
 	(wire
 		(pts
@@ -3771,6 +3811,16 @@
 			(type default)
 		)
 		(uuid "26043f78-eeb3-4059-b860-b1e2cfa5b1a4")
+	)
+	(wire
+		(pts
+			(xy 114.3 55.88) (xy 135.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26606442-bb33-4fc1-8eaf-b88acec8d859")
 	)
 	(wire
 		(pts
@@ -3824,16 +3874,6 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 40.64) (xy 386.08 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "275d2299-c2fb-4c95-a2b1-471b4677a3b0")
-	)
-	(wire
-		(pts
 			(xy 393.7 68.58) (xy 393.7 71.12)
 		)
 		(stroke
@@ -3881,6 +3921,16 @@
 			(type default)
 		)
 		(uuid "2c96be06-752c-4708-a6f9-2cf73d1ab693")
+	)
+	(wire
+		(pts
+			(xy 114.3 68.58) (xy 135.89 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d8d361c-1f0d-4821-ba1c-8dc37c970b32")
 	)
 	(wire
 		(pts
@@ -3951,6 +4001,16 @@
 			(type default)
 		)
 		(uuid "317dd4d4-292f-46de-b71e-4a72a9be36e3")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 135.89 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32209bbd-0f2b-4f18-9656-efac4032f21b")
 	)
 	(wire
 		(pts
@@ -4104,6 +4164,16 @@
 	)
 	(wire
 		(pts
+			(xy 396.24 25.4) (xy 386.08 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "399d8770-fa95-4343-b169-60c17ded91c8")
+	)
+	(wire
+		(pts
 			(xy 241.3 158.75) (xy 256.54 158.75)
 		)
 		(stroke
@@ -4214,16 +4284,6 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 25.4) (xy 386.08 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e62f64f-62b7-49e0-9b34-f85bb0033d93")
-	)
-	(wire
-		(pts
 			(xy 318.77 58.42) (xy 373.38 58.42)
 		)
 		(stroke
@@ -4241,16 +4301,6 @@
 			(type default)
 		)
 		(uuid "3f7421d7-4dcd-4b67-a500-4131463629fe")
-	)
-	(wire
-		(pts
-			(xy 393.7 40.64) (xy 393.7 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40e2d518-85b9-4002-a3af-a45da0b0d7d4")
 	)
 	(wire
 		(pts
@@ -4424,6 +4474,26 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 50.8) (xy 135.89 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fd604c6-b20e-47ec-8392-3c1cfb7e7bb0")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 135.89 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5002ae3a-c653-4e8c-86d6-3b63db68f696")
+	)
+	(wire
+		(pts
 			(xy 57.15 153.67) (xy 59.69 153.67)
 		)
 		(stroke
@@ -4461,6 +4531,16 @@
 			(type default)
 		)
 		(uuid "51e1394b-f23f-4912-b6a8-d5671f692773")
+	)
+	(wire
+		(pts
+			(xy 49.53 73.66) (xy 49.53 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a8970f-d46e-40c0-9313-27defd184b03")
 	)
 	(wire
 		(pts
@@ -4504,6 +4584,26 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 22.86) (xy 60.96 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a4bd9f-c891-484f-9a2b-4dcfb3d8c729")
+	)
+	(wire
+		(pts
+			(xy 114.3 63.5) (xy 135.89 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56af706f-e951-4f29-9133-71eb10de574b")
+	)
+	(wire
+		(pts
 			(xy 328.93 78.74) (xy 373.38 78.74)
 		)
 		(stroke
@@ -4524,13 +4624,23 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 38.1) (xy 393.7 40.64)
+			(xy 203.2 254) (xy 203.2 269.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "57ff1824-3b9b-4adc-aec3-4b53f700eada")
+		(uuid "585296d3-4d8e-4367-b44c-a31dc718336a")
+	)
+	(wire
+		(pts
+			(xy 114.3 78.74) (xy 135.89 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59762a87-52cd-46f9-8fde-513bab88c7a8")
 	)
 	(wire
 		(pts
@@ -4584,16 +4694,6 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 38.1) (xy 386.08 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e35464c-6bea-4ffb-9698-eace4903a9b6")
-	)
-	(wire
-		(pts
 			(xy 370.84 219.71) (xy 378.46 219.71)
 		)
 		(stroke
@@ -4612,15 +4712,15 @@
 		)
 		(uuid "5fb7dfeb-831f-4dec-a039-c2fb38813863")
 	)
-	(bus
+	(wire
 		(pts
-			(xy 400.05 21.59) (xy 400.05 30.48)
+			(xy 46.99 25.4) (xy 46.99 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "61578907-1081-46de-bd96-71f3db9ad61e")
+		(uuid "60d5d860-c309-4a66-9abe-13e84cf30f74")
 	)
 	(wire
 		(pts
@@ -4654,17 +4754,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 27.94) (xy 386.08 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62e67f66-4bc9-4df2-8887-85ec8dd195d8")
-	)
-	(wire
-		(pts
-			(xy 114.3 54.61) (xy 135.89 54.61)
+			(xy 114.3 24.13) (xy 135.89 24.13)
 		)
 		(stroke
 			(width 0)
@@ -4711,6 +4801,16 @@
 			(type default)
 		)
 		(uuid "6966e0ff-0a87-42ca-a5ab-f0ae486c8b78")
+	)
+	(wire
+		(pts
+			(xy 386.08 43.18) (xy 398.78 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f95c57-2391-4c8f-bc04-ed798fb631f3")
 	)
 	(wire
 		(pts
@@ -4854,6 +4954,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 96.52) (xy 135.89 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7152e3d8-044b-4870-b5e7-27d3286371bb")
+	)
+	(wire
+		(pts
 			(xy 314.96 86.36) (xy 314.96 50.8)
 		)
 		(stroke
@@ -4921,16 +5031,6 @@
 			(type default)
 		)
 		(uuid "7857228a-2ede-4366-a509-d1a1a70aa8d1")
-	)
-	(wire
-		(pts
-			(xy 393.7 33.02) (xy 393.7 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79257fca-8a51-45ed-83d3-62f790d95b64")
 	)
 	(wire
 		(pts
@@ -5124,26 +5224,6 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 43.18) (xy 386.08 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "898d4083-2230-4a78-ab50-f5b233df76b0")
-	)
-	(wire
-		(pts
-			(xy 386.08 33.02) (xy 393.7 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a387bf6-f7ee-489a-b4e1-8ef52aa75877")
-	)
-	(wire
-		(pts
 			(xy 256.54 39.37) (xy 226.06 39.37)
 		)
 		(stroke
@@ -5184,6 +5264,26 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 91.44) (xy 135.89 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d61d6a9-5bea-4919-b859-69f87c767eff")
+	)
+	(wire
+		(pts
+			(xy 203.2 269.24) (xy 215.9 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d6d104e-99ee-455e-951c-aad8bf29c602")
+	)
+	(wire
+		(pts
 			(xy 312.42 45.72) (xy 373.38 45.72)
 		)
 		(stroke
@@ -5201,6 +5301,16 @@
 			(type default)
 		)
 		(uuid "8e0a6c51-4b18-4d91-b45e-5d4b4e5b5c37")
+	)
+	(wire
+		(pts
+			(xy 49.53 73.66) (xy 61.595 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e7b0b14-744f-4048-bed8-c04533af7af2")
 	)
 	(wire
 		(pts
@@ -5231,6 +5341,16 @@
 			(type default)
 		)
 		(uuid "9027fbad-37e1-4594-bd10-f5bb8b03a31d")
+	)
+	(wire
+		(pts
+			(xy 114.3 71.12) (xy 135.89 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9030ae3a-2646-41e4-980a-28aa131dfb76")
 	)
 	(wire
 		(pts
@@ -5284,7 +5404,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 55.88) (xy 60.96 55.88)
+			(xy 21.59 25.4) (xy 46.99 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5374,16 +5494,6 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 43.18) (xy 393.7 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b140dff-84ed-4892-a146-d6985710f451")
-	)
-	(wire
-		(pts
 			(xy 200.66 196.85) (xy 256.54 196.85)
 		)
 		(stroke
@@ -5441,6 +5551,26 @@
 			(type default)
 		)
 		(uuid "a06a97c2-ef1c-4b59-ae97-a7a4acd8f297")
+	)
+	(wire
+		(pts
+			(xy 114.3 104.14) (xy 135.89 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d7adde-d8f9-443c-8a89-fd9e51a44266")
+	)
+	(wire
+		(pts
+			(xy 386.08 40.64) (xy 398.78 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d8bd17-18f6-4087-8ba0-3254a41ce628")
 	)
 	(wire
 		(pts
@@ -5594,16 +5724,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 35.56) (xy 393.7 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad65df06-6a85-46b5-9db5-5f952426544b")
-	)
-	(wire
-		(pts
 			(xy 370.84 189.23) (xy 378.46 189.23)
 		)
 		(stroke
@@ -5654,6 +5774,26 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 33.02) (xy 398.78 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b266b92c-2091-426b-8af2-2b15fe4f7f29")
+	)
+	(wire
+		(pts
+			(xy 46.99 25.4) (xy 60.96 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b331b4bd-c6a8-4b5e-b71c-286d2c093d00")
+	)
+	(wire
+		(pts
 			(xy 200.66 160.02) (xy 220.98 160.02)
 		)
 		(stroke
@@ -5691,6 +5831,16 @@
 			(type default)
 		)
 		(uuid "b6393c28-ace2-4c9e-a3ea-5fb62ed3a2d7")
+	)
+	(wire
+		(pts
+			(xy 114.3 58.42) (xy 135.89 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65c37fb-630d-446f-b563-8c47fac030bc")
 	)
 	(wire
 		(pts
@@ -5774,6 +5924,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 83.82) (xy 135.89 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baedb319-f8c2-42d4-a984-2816932cfcc6")
+	)
+	(wire
+		(pts
 			(xy 312.42 214.63) (xy 312.42 200.66)
 		)
 		(stroke
@@ -5841,16 +6001,6 @@
 			(type default)
 		)
 		(uuid "bffc53fc-8aca-4034-a1fe-ae4b7509977b")
-	)
-	(wire
-		(pts
-			(xy 386.08 30.48) (xy 393.7 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07a4437-abfe-4993-b5fc-a98c9422cef0")
 	)
 	(wire
 		(pts
@@ -5954,13 +6104,23 @@
 	)
 	(polyline
 		(pts
-			(xy 86.36 41.91) (xy 86.36 109.22)
+			(xy 86.36 20.955) (xy 85.725 101.6)
 		)
 		(stroke
 			(width 0.25)
 			(type dash_dot)
 		)
 		(uuid "cbf67481-b8f3-4cbe-9649-979b738c4d6e")
+	)
+	(wire
+		(pts
+			(xy 114.3 76.2) (xy 135.89 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd1e7bb0-b297-4140-8848-61bf8a4f086d")
 	)
 	(wire
 		(pts
@@ -5971,6 +6131,16 @@
 			(type default)
 		)
 		(uuid "cd7edfe8-4222-41d1-a36e-35317b1d4f23")
+	)
+	(wire
+		(pts
+			(xy 114.3 66.04) (xy 135.89 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d01a5f69-060e-4e4a-a428-4402396342eb")
 	)
 	(wire
 		(pts
@@ -5991,6 +6161,16 @@
 			(type default)
 		)
 		(uuid "d0a702dc-2ed1-432c-883d-50f101493f89")
+	)
+	(wire
+		(pts
+			(xy 200.66 254) (xy 203.2 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18a7314-f4c7-4ba6-a026-5a2d294c0a33")
 	)
 	(wire
 		(pts
@@ -6072,16 +6252,6 @@
 		)
 		(uuid "d6c8d15f-b3e4-4a28-9b7f-1af5177023c3")
 	)
-	(bus
-		(pts
-			(xy 400.05 21.59) (xy 393.7 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6fe0a74-1426-4a59-a264-960c61ae098e")
-	)
 	(wire
 		(pts
 			(xy 393.7 50.8) (xy 386.08 50.8)
@@ -6141,16 +6311,6 @@
 			(type default)
 		)
 		(uuid "da8f5d2a-3fbc-4e6b-a229-54af068b405c")
-	)
-	(wire
-		(pts
-			(xy 393.7 30.48) (xy 393.7 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "daf528e2-395e-43a4-a095-5b63f3f2c57d")
 	)
 	(wire
 		(pts
@@ -6424,16 +6584,6 @@
 	)
 	(wire
 		(pts
-			(xy 393.7 35.56) (xy 393.7 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0df2678-4bfe-446a-be57-d7f8efe5a44c")
-	)
-	(wire
-		(pts
 			(xy 200.66 34.29) (xy 256.54 34.29)
 		)
 		(stroke
@@ -6514,6 +6664,16 @@
 	)
 	(wire
 		(pts
+			(xy 396.24 20.32) (xy 396.24 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4dcb411-5a14-4920-bda7-943ce6f6ac94")
+	)
+	(wire
+		(pts
 			(xy 393.7 60.96) (xy 393.7 63.5)
 		)
 		(stroke
@@ -6544,7 +6704,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 53.34) (xy 60.96 53.34)
+			(xy 21.59 22.86) (xy 49.53 22.86)
 		)
 		(stroke
 			(width 0)
@@ -6624,6 +6784,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 38.1) (xy 398.78 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fccc78f9-54bb-4cce-968a-da1a461eddf0")
+	)
+	(wire
+		(pts
 			(xy 393.7 53.34) (xy 386.08 53.34)
 		)
 		(stroke
@@ -6654,7 +6824,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 57.15) (xy 135.89 57.15)
+			(xy 114.3 26.67) (xy 135.89 26.67)
 		)
 		(stroke
 			(width 0)
@@ -9098,16 +9268,6 @@
 		)
 		(uuid "030a3305-3790-41a2-868c-7c8df86ccfa4")
 	)
-	(label "CAN1.RX"
-		(at 396.24 25.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "05b77343-d408-4f38-a369-baa7636005a2")
-	)
 	(label "Reserved3"
 		(at 320.04 17.78 180)
 		(effects
@@ -9138,15 +9298,25 @@
 		)
 		(uuid "230eea69-4c9c-4dae-b6e8-ff74f51f96ba")
 	)
-	(label "CAN_ISOLATED"
-		(at 393.7 21.59 0)
+	(label "CAN_H"
+		(at 387.35 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3e8dbcb1-5b8d-4a5c-a4fe-739c8cec0ae1")
+		(uuid "26814f4c-38fa-4b5b-9deb-0051ae590147")
+	)
+	(label "CAN_GND"
+		(at 387.35 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "433a8e8e-cdba-4cd9-8633-0ff966772468")
 	)
 	(label "CAN_SHIELD"
 		(at 21.59 78.74 0)
@@ -9158,6 +9328,16 @@
 		)
 		(uuid "46be5f71-253a-4364-a985-79295a5ceef3")
 	)
+	(label "BAT-"
+		(at 60.96 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4d7a7225-8b7e-44c2-bd58-304d6f129864")
+	)
 	(label "TORQUE_AN_IN"
 		(at 57.15 151.13 180)
 		(effects
@@ -9168,15 +9348,35 @@
 		)
 		(uuid "63b4ea82-5723-4de6-90b8-2478922d7ad6")
 	)
-	(label "CAN1.TX"
-		(at 396.24 27.94 180)
+	(label "CAN_SHIELD"
+		(at 387.35 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "6e959946-4278-4f63-b0fa-4493f1adb8e6")
+		(uuid "6c16a36c-5fa2-4e35-bfcc-24d9916542aa")
+	)
+	(label "POWER_GND"
+		(at 387.35 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b2b1570-70ef-4da2-bf13-55f846f23864")
+	)
+	(label "BAT-"
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bc6e6d8-e7fd-4bb9-9219-1267804fd8ae")
 	)
 	(label "TORQUE_PAS_A_IN"
 		(at 354.33 186.69 180)
@@ -9208,6 +9408,26 @@
 		)
 		(uuid "883bdf36-2f69-4366-874b-743c7007cf5e")
 	)
+	(label "BAT+"
+		(at 60.325 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8dc43ef4-7308-4661-a6f9-670267bba87e")
+	)
+	(label "POWER"
+		(at 387.35 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fd4d82e-c8aa-4884-bead-61420f6591e6")
+	)
 	(label "Reserved3"
 		(at 215.9 36.83 180)
 		(effects
@@ -9237,6 +9457,16 @@
 			(justify right bottom)
 		)
 		(uuid "a6c1579f-cb27-45a7-bfa2-ab22f9448529")
+	)
+	(label "CAN_L"
+		(at 387.35 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a71cf279-e221-463c-b74f-e8ae4fd05145")
 	)
 	(label "TORQUE_AN_IN"
 		(at 354.33 181.61 180)
@@ -9348,6 +9578,16 @@
 		)
 		(uuid "e5ad3486-cc55-44c6-9285-28b4516c71ec")
 	)
+	(label "KEY"
+		(at 387.35 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f11f55ec-a8f2-494d-a15d-c36c5f333fe8")
+	)
 	(label "CAN_H"
 		(at 21.59 76.2 0)
 		(effects
@@ -9377,6 +9617,16 @@
 			(justify right bottom)
 		)
 		(uuid "f4112a2c-eb84-4d5e-b9f7-f5eada86bb69")
+	)
+	(label "BAT+"
+		(at 30.48 22.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fba78aa5-ef91-450f-b16e-3a0af9a19aab")
 	)
 	(label "TORQUE_PAS_B_IN"
 		(at 57.15 153.67 180)
@@ -9541,8 +9791,8 @@
 		)
 	)
 	(symbol
-		(lib_id "VELION_VCU_Library:KF2EDGR-7.62-2P")
-		(at 17.78 54.61 0)
+		(lib_id "VELION_VCU_Library:PCV_5_2-G-7,62")
+		(at 17.78 24.13 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9553,7 +9803,7 @@
 		(dnp no)
 		(uuid "15906764-2eba-42d7-915a-6223a5ced142")
 		(property "Reference" "CN1"
-			(at 16.51 45.72 0)
+			(at 16.51 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9562,8 +9812,8 @@
 				)
 			)
 		)
-		(property "Value" "KF2EDGR-7.62-2P"
-			(at 23.622 49.276 0)
+		(property "Value" "PCV 5/2-G-7,62"
+			(at 23.622 18.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9572,8 +9822,8 @@
 				)
 			)
 		)
-		(property "Footprint" "VELION_VCU_Library:CONN-TH_P7.62_KF2EDGR-7.62-2P"
-			(at 17.78 63.5 0)
+		(property "Footprint" "VELION_VCU_Library:CONN-TH_1720576"
+			(at 17.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,8 +9833,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Cixi-Kefa-Elec-KF2EDGR-7-62-2P_C441214.html"
-			(at 17.78 66.04 0)
+		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-pcv-5-2-g-762-1720576"
+			(at 17.78 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,8 +9844,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 17.78 54.61 0)
+		(property "Description" "Phoenix Contact POWER COMBICON PC 5 vertical PCB header, 2P, 7.62 mm, 32 A / 630 V (3 solder pins per pole), no locking"
+			(at 17.78 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9605,8 +9855,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KEFA(科发)"
-			(at 17.78 68.58 0)
+		(property "Manufacturer" "Phoenix Contact"
+			(at 17.78 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9616,8 +9866,8 @@
 				)
 			)
 		)
-		(property "MPN" "KF2EDGR-7.62-2P"
-			(at 17.78 71.12 0)
+		(property "MPN" "1720576"
+			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9627,8 +9877,19 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C441214"
-			(at 17.78 73.66 0)
+		(property "Mouser Part" "651-1720576"
+			(at 17.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Plug" "PC 5/2-ST1-7,62 (1777723, Mouser 651-1777723)"
+			(at 17.78 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9654,7 +9915,7 @@
 		)
 	)
 	(symbol
-		(lib_id "VELION_VCU_Library:KF2EDGRM-3.5-7P")
+		(lib_id "VELION_VCU_Library:MCV_1,5_7-GF-3,5")
 		(at 17.78 81.28 0)
 		(mirror y)
 		(unit 1)
@@ -9675,7 +9936,7 @@
 				)
 			)
 		)
-		(property "Value" "KF2EDGRM-3.5-7P"
+		(property "Value" "MCV 1,5/7-GF-3,5"
 			(at 22.86 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9685,7 +9946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VELION_VCU_Library:CONN-TH_7P-P3.50_KF2EDGRM-3.5-7P"
+		(property "Footprint" "VELION_VCU_Library:PhoenixContact_MCV_1,5_7-GF-3.5_1x07_P3.50mm_Vertical_ThreadedFlange"
 			(at 17.78 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9696,7 +9957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Cixi-Kefa-Elec-KF2EDGRM-3-5-7P_C441262.html"
+		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-mcv-15-7-gf-35-1843279"
 			(at 17.78 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9707,7 +9968,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Phoenix Contact COMBICON MC 1,5 vertical PCB header, 7P, 3.5 mm, 8 A / 160 V, threaded flange (screw-locked plug)"
 			(at 17.78 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9718,7 +9979,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KEFA(科发)"
+		(property "Manufacturer" "Phoenix Contact"
 			(at 17.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9729,7 +9990,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF2EDGRM-3.5-7P"
+		(property "MPN" "1843279"
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9740,7 +10001,18 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C441262"
+		(property "Mouser Part" "651-1843279"
+			(at 17.78 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Plug" "MC 1,5/7-STF-3,5 (1847107, Mouser 651-1847107)"
 			(at 17.78 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10987,6 +11259,83 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38"
 					(reference "FID5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 396.24 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b00d7709-789b-48fc-a6b8-f2b2fabc5607")
+		(property "Reference" "#PWR0184"
+			(at 396.24 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 398.272 20.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 396.24 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7774f3b-289e-49b5-9994-6d3e60a961bd")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38"
+					(reference "#PWR0184")
 					(unit 1)
 				)
 			)
@@ -12368,6 +12717,16 @@
 				(justify right)
 			)
 		)
+		(pin "Buzzer" output
+			(at 200.66 254 0)
+			(uuid "4c4f57ef-7836-4e26-a1fd-d09f51ba26b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(pin "DRIVETRAIN_EN" output
 			(at 135.89 168.91 180)
 			(uuid "9bc55e32-7d06-4220-b661-1be251dfef93")
@@ -12399,7 +12758,7 @@
 			)
 		)
 		(pin "Meass_5V" output
-			(at 135.89 57.15 180)
+			(at 135.89 26.67 180)
 			(uuid "27a7cff7-c9c1-47f1-a18a-cb4b1dc861cb")
 			(effects
 				(font
@@ -12409,8 +12768,188 @@
 			)
 		)
 		(pin "Meass_12V" output
-			(at 135.89 54.61 180)
+			(at 135.89 24.13 180)
 			(uuid "268e9ee2-5cc6-4113-ab1a-e33d112a42f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT1_EN" output
+			(at 135.89 50.8 180)
+			(uuid "25090772-3775-4694-9dd2-0d587a24dea6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT1_ISENSE" input
+			(at 135.89 53.34 180)
+			(uuid "64863ed3-6f49-4ba5-a79a-64279c02c920")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT1_TEMP" bidirectional
+			(at 135.89 55.88 180)
+			(uuid "808625a6-5db1-4ad3-96ae-073c302fe02f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT1_CLK" bidirectional
+			(at 135.89 58.42 180)
+			(uuid "0a870cf7-5a92-42ab-a903-14a27d3a1160")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT2_EN" output
+			(at 135.89 63.5 180)
+			(uuid "28021c8a-221a-42b4-bdb3-d218016d156a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT2_ISENSE" input
+			(at 135.89 66.04 180)
+			(uuid "aaa55da7-d57a-425f-9059-03e46256ff4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT2_TEMP" bidirectional
+			(at 135.89 68.58 180)
+			(uuid "6d1137d8-a464-4db9-a65d-3bc1c4388421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT2_CLK" bidirectional
+			(at 135.89 71.12 180)
+			(uuid "6e2c3964-79ea-4841-971f-471d26e722be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT3_EN" output
+			(at 135.89 76.2 180)
+			(uuid "f3498631-3063-4e51-9129-0d91cc763d32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT3_ISENSE" input
+			(at 135.89 78.74 180)
+			(uuid "c0906884-a54a-4202-a6d0-bfe0b4e3c25f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT3_TEMP" bidirectional
+			(at 135.89 81.28 180)
+			(uuid "3b60d4ea-9ce0-4437-bc79-0a44af4f040c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT3_CLK" bidirectional
+			(at 135.89 83.82 180)
+			(uuid "4ae10527-d4a2-4859-89a9-c88fb126d12a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT4_EN" output
+			(at 135.89 88.9 180)
+			(uuid "a8c1bc6f-a067-4783-bbd9-daf9c46ff7d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT4_ISENSE" input
+			(at 135.89 91.44 180)
+			(uuid "28681143-d944-4c02-9c18-8bf23477d51e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT4_TEMP" bidirectional
+			(at 135.89 93.98 180)
+			(uuid "ffd99ebe-e9f3-443f-97aa-230d5e7d2a70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT4_CLK" bidirectional
+			(at 135.89 96.52 180)
+			(uuid "7915b12b-034e-41bb-bf6b-d6029f36fc0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEAT_ARM" output
+			(at 135.89 101.6 180)
+			(uuid "5a8b83d7-2078-4ebd-b6df-aa049a8c20c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{HEAT_FAULT}" input
+			(at 135.89 104.14 180)
+			(uuid "f109f9f8-adae-4e04-99fb-51f3a32cd5b2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13365,7 +13904,7 @@
 		)
 	)
 	(sheet
-		(at 60.96 50.8)
+		(at 60.96 20.32)
 		(size 53.34 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13381,7 +13920,7 @@
 		)
 		(uuid "87121994-529e-421f-a43f-697fe82c7890")
 		(property "Sheetname" "InputPowerCircuits"
-			(at 60.96 50.0884 0)
+			(at 60.96 19.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13392,7 +13931,7 @@
 			)
 		)
 		(property "Sheetfile" "InputPower.kicad_sch"
-			(at 60.96 74.2446 0)
+			(at 60.96 43.7646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13403,7 +13942,7 @@
 			)
 		)
 		(pin "BAT-" input
-			(at 60.96 55.88 180)
+			(at 60.96 25.4 180)
 			(uuid "ffc26c04-7c7a-4851-bd3f-1d682764ccd0")
 			(effects
 				(font
@@ -13413,7 +13952,7 @@
 			)
 		)
 		(pin "BAT+" input
-			(at 60.96 53.34 180)
+			(at 60.96 22.86 180)
 			(uuid "b5a56265-ae0d-4d67-8986-ea576a344df0")
 			(effects
 				(font
@@ -13423,7 +13962,7 @@
 			)
 		)
 		(pin "Meass_5V" output
-			(at 114.3 57.15 0)
+			(at 114.3 26.67 0)
 			(uuid "dea3e6f6-a6e9-48ce-add3-6d3fe38a5e3d")
 			(effects
 				(font
@@ -13433,7 +13972,7 @@
 			)
 		)
 		(pin "Meass_12V" output
-			(at 114.3 54.61 0)
+			(at 114.3 24.13 0)
 			(uuid "f9c54203-8e1f-4be4-8a73-ae1d3dc9a5b9")
 			(effects
 				(font
@@ -13853,6 +14392,252 @@
 		)
 	)
 	(sheet
+		(at 61.595 49.53)
+		(size 52.705 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ae96399c-9fb1-473d-9396-915ca5f8364e")
+		(property "Sheetname" "outputHeater"
+			(at 61.595 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputHeater.kicad_sch"
+			(at 61.595 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HEAT1_EN" input
+			(at 114.3 50.8 0)
+			(uuid "226f1470-c64c-4e8c-ba9f-b051d8c1e9e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT1_ISENSE" output
+			(at 114.3 53.34 0)
+			(uuid "5e995a44-6e90-43ff-8a43-f6b8c4d3a679")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT1_TEMP" bidirectional
+			(at 114.3 55.88 0)
+			(uuid "384645f2-a01c-4e77-be67-273cd23898cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT1_CLK" bidirectional
+			(at 114.3 58.42 0)
+			(uuid "0ed84d7e-38f9-42b8-8e07-d547e1991285")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT2_EN" input
+			(at 114.3 63.5 0)
+			(uuid "1e61cbe8-e7f7-4cf9-b632-d00047f74fc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT2_ISENSE" output
+			(at 114.3 66.04 0)
+			(uuid "16146fb9-c798-4583-b1cf-12aefe5d9bff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT2_TEMP" bidirectional
+			(at 114.3 68.58 0)
+			(uuid "b52a701e-c81e-4817-9d36-9c118e0a6b93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT2_CLK" bidirectional
+			(at 114.3 71.12 0)
+			(uuid "6adcef12-0cfb-430a-b797-9df5f733a8a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT3_EN" input
+			(at 114.3 76.2 0)
+			(uuid "158a8556-238e-4e6a-8f35-dd0d722c5d77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT3_ISENSE" output
+			(at 114.3 78.74 0)
+			(uuid "a086c21e-a19a-431b-b97e-53083e4d9b13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT3_TEMP" bidirectional
+			(at 114.3 81.28 0)
+			(uuid "66177f28-7b27-471e-8ec9-9b8b51325121")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT3_CLK" bidirectional
+			(at 114.3 83.82 0)
+			(uuid "133a9bc5-c77b-4cc5-af8f-8f8625ffc07e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT4_EN" input
+			(at 114.3 88.9 0)
+			(uuid "44d06164-48d5-4b68-8dce-4e40657bb7eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT4_ISENSE" output
+			(at 114.3 91.44 0)
+			(uuid "5be67cce-bc7c-43e2-9408-dfe8be2e771c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT4_TEMP" bidirectional
+			(at 114.3 93.98 0)
+			(uuid "8ba1e2bb-1baa-4462-8f03-5fbe1311dd13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT4_CLK" bidirectional
+			(at 114.3 96.52 0)
+			(uuid "2ab2a994-76c0-4b0c-852a-46db7de9d22a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT_ARM" input
+			(at 114.3 101.6 0)
+			(uuid "1a373d22-6f3f-44e9-b566-6c4fb6e77702")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{HEAT_FAULT}" output
+			(at 114.3 104.14 0)
+			(uuid "cd0256e5-d1fd-45e6-adb7-4a3bbddb6a6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT+" passive
+			(at 61.595 73.66 180)
+			(uuid "276422fb-7c64-4e77-84d0-28e517b90ccc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT-" passive
+			(at 61.595 76.2 180)
+			(uuid "766ab282-6044-4669-b0f8-837a92753b39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 215.9 257.81)
 		(size 48.26 17.78)
 		(exclude_from_sim no)
@@ -13903,6 +14688,16 @@
 		(pin "FogLight_SW" output
 			(at 215.9 264.16 180)
 			(uuid "6270a067-a49f-482a-b1dd-764e2cfb3330")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Buzzer" input
+			(at 215.9 269.24 180)
+			(uuid "89722105-acbc-4077-ae36-72dfa9772cd2")
 			(effects
 				(font
 					(size 1.27 1.27)

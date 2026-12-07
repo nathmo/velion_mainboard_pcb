@@ -1,0 +1,1198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "50f68003-cec2-4131-a01b-537514fdf2a9")
+	(paper "A3")
+	(title_block
+		(title "Heater outputs (4 isolated channels)")
+	)
+	(lib_symbols)
+	(text "Each channel: 48V (up to 60V) high-side heater switch, galvanically isolated from the logic.\n- TPSI3100L isolated switch driver: 17V gate drive from its own isolated bias,\n  latched hardware overcurrent trip (~12A, shunt) and MOSFET over-temperature alarm (~110C)\n- ACS725 hall current sensor (isolated): 132mV/A, 1.65V @ 0A, +/-10A -> HEATn_ISENSE\n- Sensor connector protected against 60V on any pin (PPTC + TVS + clamps)\n- HEAT_ARM = master enable (TPSI CE pin) for all channels, pulled down on each channel\n- ~{HEAT_FAULT} = wired-OR of all channels' FLT1/ALM1 (latched fault cleared by EN low)\n- Firmware: an EN pulse with no current on HEATn_ISENSE = tripped or open heater"
+		(exclude_from_sim no)
+		(at 101.6 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c56812b-defe-4c5d-839d-0bf5a79c093c")
+	)
+	(wire
+		(pts
+			(xy 101.6 53.34) (xy 96.52 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "000cabdf-1e9f-4f25-8f86-960cdcca4c45")
+	)
+	(wire
+		(pts
+			(xy 241.3 116.84) (xy 236.22 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fc7b428-8cc6-46c5-99b9-7c6884785550")
+	)
+	(wire
+		(pts
+			(xy 101.6 58.42) (xy 96.52 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fe123a7-74be-4f68-a6b9-9d8af9c2477e")
+	)
+	(wire
+		(pts
+			(xy 101.6 116.84) (xy 96.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2675e2d7-0675-49c7-a10e-ba68d040f2f4")
+	)
+	(wire
+		(pts
+			(xy 241.3 50.8) (xy 236.22 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c7b0a17-da09-4444-8944-375f4db6e72c")
+	)
+	(wire
+		(pts
+			(xy 101.6 43.18) (xy 96.52 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b04e874-470b-47fb-bf8b-90542e91c84c")
+	)
+	(wire
+		(pts
+			(xy 142.24 106.68) (xy 147.32 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c772d9b-c3ce-4d00-a632-41a3dee74e81")
+	)
+	(wire
+		(pts
+			(xy 101.6 50.8) (xy 96.52 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f7c9ff6-408c-4864-9847-af5dc28c90f8")
+	)
+	(wire
+		(pts
+			(xy 241.3 58.42) (xy 236.22 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460fe109-1c03-4120-8aa7-0f8bcd39dd62")
+	)
+	(wire
+		(pts
+			(xy 101.6 121.92) (xy 96.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "477dfeeb-bf7e-4b68-bded-6bb2b2a2dfed")
+	)
+	(wire
+		(pts
+			(xy 281.94 45.72) (xy 287.02 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6060c0b1-0b28-4ac5-8518-86d61b85ed82")
+	)
+	(wire
+		(pts
+			(xy 281.94 43.18) (xy 287.02 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66309b5c-0f98-4de8-9e8a-89c3e353d1aa")
+	)
+	(wire
+		(pts
+			(xy 101.6 124.46) (xy 96.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d7942fd-194d-44dc-906c-213a6b69cb72")
+	)
+	(wire
+		(pts
+			(xy 241.3 114.3) (xy 236.22 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785a2214-0bab-4b30-a90c-0247c8d0f2b3")
+	)
+	(wire
+		(pts
+			(xy 241.3 121.92) (xy 236.22 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80add2bb-dd7e-4dd3-bba6-e3b652e07797")
+	)
+	(wire
+		(pts
+			(xy 241.3 45.72) (xy 236.22 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82955778-952e-4ad7-ae49-750e9bdd109f")
+	)
+	(wire
+		(pts
+			(xy 241.3 106.68) (xy 236.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "837c1084-e849-47f8-a24e-6936b6761eb4")
+	)
+	(wire
+		(pts
+			(xy 101.6 106.68) (xy 96.52 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "906ebc33-1e45-47d9-b4a1-711cc2ed5298")
+	)
+	(wire
+		(pts
+			(xy 241.3 124.46) (xy 236.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9199b0ea-a17d-4552-a6cf-6779a856edee")
+	)
+	(wire
+		(pts
+			(xy 101.6 45.72) (xy 96.52 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ea1598-7415-4ff2-b929-40ea982fc279")
+	)
+	(wire
+		(pts
+			(xy 281.94 109.22) (xy 287.02 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4084239-152c-42d7-955e-9880598f0f32")
+	)
+	(wire
+		(pts
+			(xy 142.24 45.72) (xy 147.32 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6792bd1-fbfb-4c67-929d-23e4e44a3dfd")
+	)
+	(wire
+		(pts
+			(xy 142.24 43.18) (xy 147.32 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde20f6a-e556-4cbc-9f62-ec3dc5f31f1f")
+	)
+	(wire
+		(pts
+			(xy 241.3 109.22) (xy 236.22 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d75af093-f3b2-48c0-81bd-ff5cd19dda9e")
+	)
+	(wire
+		(pts
+			(xy 241.3 43.18) (xy 236.22 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9e72f9e-804d-4584-9247-3dab1dcd46f8")
+	)
+	(wire
+		(pts
+			(xy 101.6 109.22) (xy 96.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd76076d-3ab1-4cb7-8305-6ea6d88294f6")
+	)
+	(wire
+		(pts
+			(xy 101.6 114.3) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6127a50-47ca-4ec3-bda0-bec38dbe0c6a")
+	)
+	(wire
+		(pts
+			(xy 101.6 60.96) (xy 96.52 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f38d639a-e57a-45d3-9376-9f2c5bd78960")
+	)
+	(wire
+		(pts
+			(xy 241.3 60.96) (xy 236.22 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3a0dbb4-4b20-4a93-807a-8ef30f9653c6")
+	)
+	(wire
+		(pts
+			(xy 142.24 109.22) (xy 147.32 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3bfb6a7-4520-475b-b6ee-1518d7d67931")
+	)
+	(wire
+		(pts
+			(xy 241.3 53.34) (xy 236.22 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4b89919-3a24-4fa5-bbc9-8ad53ee1a2e6")
+	)
+	(wire
+		(pts
+			(xy 281.94 106.68) (xy 287.02 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd4c955c-4707-49dd-9809-b3529a5b184d")
+	)
+	(hierarchical_label "BAT-"
+		(shape passive)
+		(at 147.32 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17306d73-65da-4772-8dbc-1fb0bc5134fe")
+	)
+	(hierarchical_label "BAT+"
+		(shape passive)
+		(at 287.02 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1ba01db4-73fb-47e1-9007-53c15fc206b1")
+	)
+	(hierarchical_label "HEAT4_TEMP"
+		(shape bidirectional)
+		(at 236.22 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2cdad1b6-de66-4344-8bd8-b63c9ca4d694")
+	)
+	(hierarchical_label "HEAT3_ISENSE"
+		(shape output)
+		(at 96.52 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e61a2a4-2f3d-4f4a-89ac-cffc14506ac8")
+	)
+	(hierarchical_label "~{HEAT_FAULT}"
+		(shape output)
+		(at 96.52 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "363b2d8b-1d1c-4f63-b2d1-1f78a85d107e")
+	)
+	(hierarchical_label "HEAT3_EN"
+		(shape input)
+		(at 96.52 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "377d1005-8335-499f-8ed9-0b8357242cae")
+	)
+	(hierarchical_label "BAT-"
+		(shape passive)
+		(at 147.32 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f1f2f3c-3588-4dd5-9376-746fecd8e801")
+	)
+	(hierarchical_label "~{HEAT_FAULT}"
+		(shape output)
+		(at 96.52 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "42676706-dee9-4a5a-b61f-0f04f92afb40")
+	)
+	(hierarchical_label "BAT-"
+		(shape passive)
+		(at 287.02 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4772445f-3dcd-4320-9e2a-8bff6d191b5a")
+	)
+	(hierarchical_label "HEAT2_CLK"
+		(shape bidirectional)
+		(at 236.22 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "490ae07f-2242-4f13-883e-668484f2dbd4")
+	)
+	(hierarchical_label "HEAT_ARM"
+		(shape input)
+		(at 236.22 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "551a458b-c553-40a9-957e-3819a1673183")
+	)
+	(hierarchical_label "HEAT2_TEMP"
+		(shape bidirectional)
+		(at 236.22 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59adfaf9-7dff-402f-ab00-b2c5e6cc0d66")
+	)
+	(hierarchical_label "HEAT_ARM"
+		(shape input)
+		(at 236.22 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5e8ad2f7-c1d6-43ee-80f0-54729afd208d")
+	)
+	(hierarchical_label "BAT+"
+		(shape passive)
+		(at 147.32 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a96e044-b4b1-4a39-ba3c-c06810858c2f")
+	)
+	(hierarchical_label "HEAT_ARM"
+		(shape input)
+		(at 96.52 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "70a13736-9f1a-4ab6-983e-9b29e8556793")
+	)
+	(hierarchical_label "HEAT1_EN"
+		(shape input)
+		(at 96.52 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7995d160-226f-403c-9618-6f8592a6d79d")
+	)
+	(hierarchical_label "~{HEAT_FAULT}"
+		(shape output)
+		(at 236.22 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f0254f4-71f2-4516-bc00-aab7b2cf0d1e")
+	)
+	(hierarchical_label "BAT+"
+		(shape passive)
+		(at 147.32 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8125a162-367c-43df-b0a8-3644119f1dc7")
+	)
+	(hierarchical_label "HEAT1_TEMP"
+		(shape bidirectional)
+		(at 96.52 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "86039851-2067-4b07-835f-ad195942175a")
+	)
+	(hierarchical_label "HEAT3_TEMP"
+		(shape bidirectional)
+		(at 96.52 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c3b1837-f1fd-44c5-a04b-fa814f0ae07e")
+	)
+	(hierarchical_label "HEAT1_CLK"
+		(shape bidirectional)
+		(at 96.52 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8efd2b99-0b25-4d80-b3e2-9ad0a5b18c72")
+	)
+	(hierarchical_label "HEAT4_EN"
+		(shape input)
+		(at 236.22 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "985a9cbc-5ac6-44db-966c-59d46a0d8cef")
+	)
+	(hierarchical_label "HEAT3_CLK"
+		(shape bidirectional)
+		(at 96.52 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9eb6ef28-9c71-4f73-9bd5-185399bd63d8")
+	)
+	(hierarchical_label "HEAT_ARM"
+		(shape input)
+		(at 96.52 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f113feb-4abe-4d9b-86e7-d4b12960e548")
+	)
+	(hierarchical_label "HEAT2_ISENSE"
+		(shape output)
+		(at 236.22 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b0b4e2f6-e0bb-4586-97db-795dd97de6f7")
+	)
+	(hierarchical_label "HEAT4_CLK"
+		(shape bidirectional)
+		(at 236.22 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c9d497f9-3347-42b3-a678-65fd16c745cd")
+	)
+	(hierarchical_label "BAT-"
+		(shape passive)
+		(at 287.02 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6e81adc-333e-4a7a-8acd-a1ca882b8645")
+	)
+	(hierarchical_label "HEAT4_ISENSE"
+		(shape output)
+		(at 236.22 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e12e7af9-8ef5-4059-8487-09d57086afb3")
+	)
+	(hierarchical_label "HEAT2_EN"
+		(shape input)
+		(at 236.22 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e6c3c5bd-4474-45f9-8bd1-4bab2e320535")
+	)
+	(hierarchical_label "~{HEAT_FAULT}"
+		(shape output)
+		(at 236.22 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebf99ccc-5ddf-40a9-b459-270f9bd40d12")
+	)
+	(hierarchical_label "HEAT1_ISENSE"
+		(shape output)
+		(at 96.52 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5e99ef5-406a-4f53-9bb9-87a7a75de4df")
+	)
+	(hierarchical_label "BAT+"
+		(shape passive)
+		(at 287.02 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbed18a2-3f8e-4291-9e89-b3ca62449fbd")
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "43edac1e-d9f6-4f76-8e02-ddb39265dd5f")
+		(property "Sheetname" "outputHeaterCH1"
+			(at 101.6 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputHeaterChannel.kicad_sch"
+			(at 101.6 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 101.6 43.18 180)
+			(uuid "7c202381-e09d-4722-8823-16168ab88b44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM" input
+			(at 101.6 45.72 180)
+			(uuid "583bd7e7-1bbf-49ea-9db5-4d28386fa271")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE" output
+			(at 101.6 50.8 180)
+			(uuid "2bc70dc1-e78e-44eb-a926-cfb21e5eff9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{FAULT}" output
+			(at 101.6 53.34 180)
+			(uuid "e5d1a615-46be-431a-98af-531eeaa874ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP" bidirectional
+			(at 101.6 58.42 180)
+			(uuid "f85fee56-41fc-4c4e-ad5f-48d61e5c5a88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" bidirectional
+			(at 101.6 60.96 180)
+			(uuid "1aedc199-4837-405a-a9cf-03c03ecc0b86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT+" passive
+			(at 142.24 43.18 0)
+			(uuid "e23206bf-0508-4642-bcd3-203e124cacad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT-" passive
+			(at 142.24 45.72 0)
+			(uuid "8f61c779-e5c9-4399-8fba-78533db407a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/ae96399c-9fb1-473d-9396-915ca5f8364e"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 101.6)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6083c24b-ae9d-4ab3-bf62-8d8aa38b0a37")
+		(property "Sheetname" "outputHeaterCH3"
+			(at 101.6 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputHeaterChannel.kicad_sch"
+			(at 101.6 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 101.6 106.68 180)
+			(uuid "7c6b121b-563b-4e34-9ee9-4ab89ae545bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM" input
+			(at 101.6 109.22 180)
+			(uuid "d09af387-07c6-4e1f-8a9c-576915e06d44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE" output
+			(at 101.6 114.3 180)
+			(uuid "04cc9ceb-3d07-4f0c-973a-79b8ad785b16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{FAULT}" output
+			(at 101.6 116.84 180)
+			(uuid "4108782a-be6c-4227-abe4-1ba54061e40d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP" bidirectional
+			(at 101.6 121.92 180)
+			(uuid "95ef6da4-bd4f-4a7f-9d0f-e5fb683ffeba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" bidirectional
+			(at 101.6 124.46 180)
+			(uuid "a5333553-c2d8-4612-be71-6b27e329434f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT+" passive
+			(at 142.24 106.68 0)
+			(uuid "c2a1240c-899a-40e1-b00a-8f0d03b0f08f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT-" passive
+			(at 142.24 109.22 0)
+			(uuid "1e63ec2f-6414-4b0d-bbb3-ca55ab6714e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/ae96399c-9fb1-473d-9396-915ca5f8364e"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 241.3 101.6)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6fb910c4-5021-4385-833c-35b26743a5bf")
+		(property "Sheetname" "outputHeaterCH4"
+			(at 241.3 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputHeaterChannel.kicad_sch"
+			(at 241.3 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 241.3 106.68 180)
+			(uuid "20787c36-2bcb-4e2d-a7d2-3223b8d65873")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM" input
+			(at 241.3 109.22 180)
+			(uuid "8eaded00-26f5-41c4-bd0c-2a182308100d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE" output
+			(at 241.3 114.3 180)
+			(uuid "bd5404f3-980b-47f1-8856-6170007ebdd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{FAULT}" output
+			(at 241.3 116.84 180)
+			(uuid "af40a12c-dc2d-43e2-beff-b7a47659aa85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP" bidirectional
+			(at 241.3 121.92 180)
+			(uuid "3a8605c0-fbd2-4384-a834-f07becc515a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" bidirectional
+			(at 241.3 124.46 180)
+			(uuid "c0824f01-d7be-4a25-956d-43993dee4caf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT+" passive
+			(at 281.94 106.68 0)
+			(uuid "aa48549f-4624-4b2f-b790-ebbd58c73099")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT-" passive
+			(at 281.94 109.22 0)
+			(uuid "f3ae4d46-c2ce-4bb7-ac8d-07f72acaf02b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/ae96399c-9fb1-473d-9396-915ca5f8364e"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 241.3 38.1)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7cf8d396-9c74-4493-b82a-c329e6717788")
+		(property "Sheetname" "outputHeaterCH2"
+			(at 241.3 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outputHeaterChannel.kicad_sch"
+			(at 241.3 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 241.3 43.18 180)
+			(uuid "67086afd-183a-437d-a30c-6cdaba64e0bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM" input
+			(at 241.3 45.72 180)
+			(uuid "dc38787c-fc7b-45e6-9dfd-6e2e30ee0ee8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE" output
+			(at 241.3 50.8 180)
+			(uuid "c72a58e8-f550-4964-9a63-381063593dc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{FAULT}" output
+			(at 241.3 53.34 180)
+			(uuid "b2e7ba4f-a45a-4c17-bd8f-9a47ac3c38b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP" bidirectional
+			(at 241.3 58.42 180)
+			(uuid "8eaa3ddd-39bb-468a-87fd-a4df18f1bf99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" bidirectional
+			(at 241.3 60.96 180)
+			(uuid "f63b2a19-3b2a-4b25-b73c-f069748a0909")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT+" passive
+			(at 281.94 43.18 0)
+			(uuid "db282bde-e155-47a9-af7d-aebfc8ca9220")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT-" passive
+			(at 281.94 45.72 0)
+			(uuid "64b8a629-a9ce-48d5-8c07-910fc200b297")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/ae96399c-9fb1-473d-9396-915ca5f8364e"
+					(page "15")
+				)
+			)
+		)
+	)
+)

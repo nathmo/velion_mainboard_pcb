@@ -5,9 +5,12 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 
 | File | Part | Refs | Source |
 |---|---|---|---|
-| KF2EDGR-7.62-2P_CN1.pdf | Kefa KF2EDGR-7.62-2P (LCSC C441214) | CN1 | LCSC |
-| KF2EDGRM-3.5-7P_CN2.pdf | Kefa KF2EDGRM-3.5-7P (LCSC C441262) | CN2 | LCSC |
-| KF2EDGRM-3.5-4P_J1.pdf | Kefa KF2EDGRM-3.5-4P (LCSC C441259) | J1 | LCSC |
+| Phoenix_PCV-5-GF-7.62_family_CN1.pdf | Phoenix Contact PCV 5/..-G(F)-7,62 family sheet (DE, 2025; ratings, derating, 1.3 mm drill). CN1 is PCV 5/2-G-7,62, 1720576, Mouser 651-1720576 | CN1 | RS |
+| Phoenix_PC-5-plugs-7.62_catalog_CN1-plug.pdf | Phoenix POWER COMBICON 7.62 mm plug catalog; mating plug PC 5/2-ST1-7,62, 1777723, Mouser 651-1777723 | CN1 plug | RS |
+| Phoenix_MCV-1.5-7-GF-3.5_1843279_CN2.pdf | Phoenix Contact MCV 1,5/7-GF-3,5, 1843279, Mouser 651-1843279 | CN2 | Bürklin |
+| Phoenix_MC-1.5-7-STF-3.5_1847107_CN2-plug.pdf | Phoenix Contact MC 1,5/7-STF-3,5 mating plug, 1847107, Mouser 651-1847107 | CN2 plug | Bürklin |
+| Phoenix_MCV-1.5-4-GF-3.5_1843240_J1.pdf | Phoenix Contact MCV 1,5/4-GF-3,5, 1843240, Mouser 651-1843240 | J1 | Bürklin |
+| Phoenix_MC-1.5-4-STF-3.5_1847071_J1-plug.pdf | Phoenix Contact MC 1,5/4-STF-3,5 mating plug, 1847071, Mouser 651-1847071 | J1 plug | Bürklin |
 | CUI_PRC60_U17.pdf | CUI / Bel PRC60-48-S12 DC-DC | U17 | CUI (Bel Fuse) |
 | RT8293B_IC3-IC4.pdf | Richtek RT8293BHZSP | IC3, IC4 | LCSC C193379 |
 | TDK_NLCV32T-EF_L24.pdf | TDK NLCV32T-100K-EF | L24 | LCSC C250231 |
@@ -44,3 +47,5 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | 100R ferrite beads | FB1-FB28 | no MPN in the schematic |
 | L_Ferrite 1210 | L3 | no MPN in the schematic |
 | ??V/0.5W diode | D27 | part not chosen yet |
+| YUEXIN YX-SMD9650 passive buzzer (LCSC C781888) | BZ1 | LCSC serves the PDF only to browsers: download by hand |
+| Phoenix Contact PCV 5/2-G-7,62 (1720576), exact-part sheet | CN1 | phoenixcontact.com blocks scripts: download by hand (family sheet is above) |

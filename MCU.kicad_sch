@@ -40594,6 +40594,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 106.68) (xy 52.07 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e1f34e-9912-40b6-8efd-729ca74a1038")
+	)
+	(wire
+		(pts
 			(xy 165.1 143.51) (xy 173.99 143.51)
 		)
 		(stroke
@@ -40854,6 +40864,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 121.92) (xy 48.26 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26ac00d5-9a66-4e2c-be96-841d95585ab9")
+	)
+	(wire
+		(pts
 			(xy 74.93 171.45) (xy 77.47 171.45)
 		)
 		(stroke
@@ -40941,6 +40961,16 @@
 			(type default)
 		)
 		(uuid "2c79bc1d-546d-41b7-acd3-fc9b92f7e045")
+	)
+	(wire
+		(pts
+			(xy 52.07 111.76) (xy 48.26 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0046ec-50a3-407b-b303-cee3b4c720a3")
 	)
 	(wire
 		(pts
@@ -41294,6 +41324,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 21.59) (xy 95.25 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c3add6b-9507-4adc-a663-33b511862c03")
+	)
+	(wire
+		(pts
 			(xy 190.5 46.99) (xy 201.93 46.99)
 		)
 		(stroke
@@ -41361,6 +41401,16 @@
 			(type default)
 		)
 		(uuid "55c3d1fb-2f5f-4529-a4f3-93748b379cb4")
+	)
+	(wire
+		(pts
+			(xy 50.8 31.75) (xy 44.45 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "564fbc5a-e7fb-4cb8-a52b-de2c34462e88")
 	)
 	(wire
 		(pts
@@ -41524,6 +41574,26 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 34.29) (xy 95.25 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6199d1ed-bacc-4eab-839f-cea99de95e10")
+	)
+	(wire
+		(pts
+			(xy 50.8 39.37) (xy 44.45 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "619a8ee5-4297-4433-abd0-77d117b38e2c")
+	)
+	(wire
+		(pts
 			(xy 165.1 143.51) (xy 156.21 143.51)
 		)
 		(stroke
@@ -41591,6 +41661,16 @@
 			(type default)
 		)
 		(uuid "66629cb1-fbb2-436f-9548-ed2f0c9cdf69")
+	)
+	(wire
+		(pts
+			(xy 152.4 34.29) (xy 146.05 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a342e1-715a-4e5b-87d7-d91cb905b89f")
 	)
 	(wire
 		(pts
@@ -41944,6 +42024,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 129.54) (xy 48.26 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c76aa1-8dcf-4ee4-aa84-0ae07e2f6dd3")
+	)
+	(wire
+		(pts
 			(xy 101.6 29.21) (xy 88.9 29.21)
 		)
 		(stroke
@@ -42094,6 +42184,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 127) (xy 48.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f472ec1-b1f4-4eb1-8ec2-834c5d5d66e7")
+	)
+	(wire
+		(pts
 			(xy 90.17 99.06) (xy 96.52 99.06)
 		)
 		(stroke
@@ -42141,6 +42241,26 @@
 			(type default)
 		)
 		(uuid "9530ba23-2b70-4ef3-8710-79645a05b6c3")
+	)
+	(wire
+		(pts
+			(xy 52.07 116.84) (xy 48.26 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956aa7cf-4c7b-4177-935b-4631abf0e7e1")
+	)
+	(wire
+		(pts
+			(xy 88.9 31.75) (xy 95.25 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95e49af4-42b1-4b42-9358-7eabbc827ded")
 	)
 	(wire
 		(pts
@@ -42314,6 +42434,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 124.46) (xy 48.26 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f951307-dbdf-425b-83ea-7b6352b258a7")
+	)
+	(wire
+		(pts
 			(xy 208.28 154.94) (xy 208.28 160.02)
 		)
 		(stroke
@@ -42484,6 +42614,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 59.69) (xy 44.45 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20e7ffa-a74e-481f-b0ee-5bbbf78a208b")
+	)
+	(wire
+		(pts
 			(xy 153.67 99.06) (xy 160.02 99.06)
 		)
 		(stroke
@@ -42551,6 +42691,16 @@
 			(type default)
 		)
 		(uuid "b6cafa45-33c7-42d3-9a1d-a165cb1e12f0")
+	)
+	(wire
+		(pts
+			(xy 90.17 116.84) (xy 96.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b780fc65-c8a1-4781-a951-b19046f198eb")
 	)
 	(wire
 		(pts
@@ -42671,6 +42821,16 @@
 			(type default)
 		)
 		(uuid "c5736eb7-4282-449e-9280-df3e89c6a183")
+	)
+	(wire
+		(pts
+			(xy 52.07 109.22) (xy 48.26 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5980aba-d5c5-48f4-b437-4118064946c4")
 	)
 	(wire
 		(pts
@@ -42864,6 +43024,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 29.21) (xy 44.45 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6cd0b41-8e17-44b4-a99f-e211606aa480")
+	)
+	(wire
+		(pts
 			(xy 31.75 168.91) (xy 31.75 166.37)
 		)
 		(stroke
@@ -43054,6 +43224,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 26.67) (xy 44.45 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7c6be68-49b7-4b48-9cbb-c70db27e8c4f")
+	)
+	(wire
+		(pts
 			(xy 266.7 29.21) (xy 266.7 34.29)
 		)
 		(stroke
@@ -43121,6 +43301,16 @@
 			(type default)
 		)
 		(uuid "ee9ab785-9c34-4fea-95c3-fcfce933b876")
+	)
+	(wire
+		(pts
+			(xy 152.4 26.67) (xy 146.05 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efbb9333-abd5-4e61-87e4-caff5683f68f")
 	)
 	(wire
 		(pts
@@ -43693,6 +43883,17 @@
 		)
 		(uuid "0191caa9-a18e-4e81-a3fd-c7b793a673c3")
 	)
+	(hierarchical_label "HEAT1_TEMP"
+		(shape bidirectional)
+		(at 44.45 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0253652a-b44e-4f41-bae4-008fedce85e0")
+	)
 	(hierarchical_label "{I2C1}"
 		(shape input)
 		(at 111.76 34.29 0)
@@ -43737,6 +43938,17 @@
 		)
 		(uuid "08c65d23-b104-4554-8af1-7a710608a9ad")
 	)
+	(hierarchical_label "HEAT2_EN"
+		(shape output)
+		(at 95.25 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "099f279e-cdfc-4882-bad3-b97c73a93445")
+	)
 	(hierarchical_label "ReversingLamp"
 		(shape output)
 		(at 96.52 101.6 0)
@@ -43747,6 +43959,17 @@
 			(justify left)
 		)
 		(uuid "0cd5cce4-3644-4b50-98de-96f454d4f923")
+	)
+	(hierarchical_label "HEAT1_EN"
+		(shape output)
+		(at 44.45 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0e755ad7-d384-400a-8d15-bda9f27135e6")
 	)
 	(hierarchical_label "RearDirLampR"
 		(shape output)
@@ -43880,6 +44103,17 @@
 		)
 		(uuid "2d144022-736f-4aa5-9f7d-8114245e2b33")
 	)
+	(hierarchical_label "HEAT1_CLK"
+		(shape bidirectional)
+		(at 48.26 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e4f9663-31ac-4a5c-86cd-e697768e08ed")
+	)
 	(hierarchical_label "AUX_AN"
 		(shape input)
 		(at 138.43 29.21 180)
@@ -43968,6 +44202,17 @@
 		)
 		(uuid "41b80913-ef82-43e1-b450-e0ff4e6db3cd")
 	)
+	(hierarchical_label "HEAT1_ISENSE"
+		(shape input)
+		(at 146.05 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "445ed7f4-2036-4fcf-9363-b920c41e24b9")
+	)
 	(hierarchical_label "AUX_PAS_B"
 		(shape input)
 		(at 38.1 119.38 180)
@@ -43978,6 +44223,17 @@
 			(justify right)
 		)
 		(uuid "460a2521-d7af-4b82-89e9-f9369f52f0cf")
+	)
+	(hierarchical_label "HEAT2_TEMP"
+		(shape bidirectional)
+		(at 44.45 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "47dde723-da7c-4bbe-b61d-198b08727819")
 	)
 	(hierarchical_label "SideSEL0"
 		(shape output)
@@ -44044,6 +44300,17 @@
 			(justify left)
 		)
 		(uuid "59ed98cb-fc2c-4bfd-8bfa-5b1a6d4e2388")
+	)
+	(hierarchical_label "HEAT4_CLK"
+		(shape bidirectional)
+		(at 48.26 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5af35dbf-3cbd-4ac5-ac83-9503269d98b7")
 	)
 	(hierarchical_label "selA"
 		(shape output)
@@ -44132,6 +44399,17 @@
 			(justify left)
 		)
 		(uuid "6f723a59-5f08-4aaf-9388-8ed64d7c8133")
+	)
+	(hierarchical_label "HEAT2_ISENSE"
+		(shape input)
+		(at 44.45 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "70458947-3bec-4e8e-92b3-06dbf45d9a59")
 	)
 	(hierarchical_label "FrontPosLamp"
 		(shape output)
@@ -44287,6 +44565,17 @@
 		)
 		(uuid "9bde026c-9d73-4aa2-b8fd-09b83357b075")
 	)
+	(hierarchical_label "HEAT4_EN"
+		(shape output)
+		(at 48.26 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c55e18c-8306-4098-b29f-aa5a22c93a1d")
+	)
 	(hierarchical_label "TORQUE_PAS_A"
 		(shape input)
 		(at 144.78 36.83 180)
@@ -44386,6 +44675,17 @@
 		)
 		(uuid "b7b0d9e9-c69b-4969-95c2-a815d9f9509f")
 	)
+	(hierarchical_label "HEAT4_TEMP"
+		(shape bidirectional)
+		(at 95.25 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9c8b474-df50-4e9b-be2a-5cebf064e6ab")
+	)
 	(hierarchical_label "USB_ID"
 		(shape input)
 		(at 41.91 46.99 180)
@@ -44452,6 +44752,17 @@
 		)
 		(uuid "c909cddf-2a93-4868-a6f5-137dab741b73")
 	)
+	(hierarchical_label "HEAT2_CLK"
+		(shape bidirectional)
+		(at 48.26 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbf1cb97-b13c-4d87-85e0-135ca1793d3c")
+	)
 	(hierarchical_label "Reserved3"
 		(shape output)
 		(at 48.26 104.14 180)
@@ -44462,6 +44773,17 @@
 			(justify right)
 		)
 		(uuid "cc4ca3d5-52a9-4b74-a2b0-5d08685cbe0f")
+	)
+	(hierarchical_label "HEAT4_ISENSE"
+		(shape input)
+		(at 146.05 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d11d557b-cfff-42e4-a8c2-333901e871d5")
 	)
 	(hierarchical_label "ACCELERATOR_AN"
 		(shape input)
@@ -44540,6 +44862,50 @@
 		)
 		(uuid "e6d31201-a291-4cbf-977e-3df700685621")
 	)
+	(hierarchical_label "~{HEAT_FAULT}"
+		(shape input)
+		(at 48.26 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e79114a4-abac-47d7-89b9-c9a8020043c4")
+	)
+	(hierarchical_label "Buzzer"
+		(shape output)
+		(at 48.26 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e7cd68af-87dc-43a5-99ba-e5bd4875beb0")
+	)
+	(hierarchical_label "HEAT3_CLK"
+		(shape bidirectional)
+		(at 48.26 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e962030e-e41a-4cfe-b739-f8128e2530fd")
+	)
+	(hierarchical_label "HEAT3_EN"
+		(shape output)
+		(at 95.25 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb8a6ffa-895a-4a71-b8c9-7cbf08e2a591")
+	)
 	(hierarchical_label "MappingSW"
 		(shape input)
 		(at 201.93 41.91 0)
@@ -44561,6 +44927,17 @@
 			(justify left)
 		)
 		(uuid "f0ce1cc2-8ac3-4109-a486-9660d356aba3")
+	)
+	(hierarchical_label "HEAT3_TEMP"
+		(shape bidirectional)
+		(at 96.52 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0d7edd3-05fa-4083-831a-c9940eaa11f1")
 	)
 	(hierarchical_label "PassingBeamLamp"
 		(shape output)
@@ -44605,6 +44982,28 @@
 			(justify left)
 		)
 		(uuid "fc4b9e9e-fb0d-4a11-a6c5-a224caec1fe9")
+	)
+	(hierarchical_label "HEAT_ARM"
+		(shape output)
+		(at 48.26 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fca40bfd-90d5-46b7-b7cf-bc55730f10a2")
+	)
+	(hierarchical_label "HEAT3_ISENSE"
+		(shape input)
+		(at 44.45 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdd9e59c-96b9-4deb-a1e0-971010937f12")
 	)
 	(symbol
 		(lib_id "power:GND")

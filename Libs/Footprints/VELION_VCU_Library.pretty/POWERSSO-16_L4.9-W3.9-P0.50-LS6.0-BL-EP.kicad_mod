@@ -44,7 +44,7 @@
 	(fp_line (start -2.45 -1.95) (end 2.45 -1.95) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.45 -1.95) (end 2.45 1.95) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.45 1.95) (end -2.45 1.95) (layer F.CrtYd) (width 0.05))
-	(model "C:/Users/Nathann/Downloads/velion_mainboard_pcb/lib/easyeda2kicad.3dshapes/POWERSSO-16_L4.9-W3.9-H1.5-LS6.0-P0.50.wrl"
+	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/POWERSSO-16_L4.9-W3.9-H1.5-LS6.0-P0.50.step"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

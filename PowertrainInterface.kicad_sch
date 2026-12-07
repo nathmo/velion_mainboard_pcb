@@ -3704,6 +3704,16 @@
 		)
 		(uuid "3fcace05-666e-4ec3-85d6-cebdca701f50")
 	)
+	(text "redundant with the VDS display button"
+		(exclude_from_sim no)
+		(at 241.046 44.704 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+		(uuid "477a67f7-7082-44f7-80a8-a6f300c50201")
+	)
 	(text "V_MCUmax = Vccmax * R3/(R1+R2+R2)=3V4 @ 6V for Vccmax\nV_MCUmin = Vccmin * R3/(R1+R2+R2)=2.3V @ 4V for Vccmin"
 		(exclude_from_sim no)
 		(at 194.31 154.178 0)
@@ -3776,7 +3786,7 @@
 	)
 	(text "Vehicle drive enable"
 		(exclude_from_sim no)
-		(at 226.822 64.008 0)
+		(at 240.792 42.418 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3871,7 +3881,7 @@
 		(uuid "00084455-6528-445d-84b4-c8cfdb088951")
 	)
 	(junction
-		(at 248.92 50.8)
+		(at 262.89 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "00740153-f738-4f94-8f10-aa2b7cbce4f8")
@@ -4288,7 +4298,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 50.8) (xy 248.92 52.07)
+			(xy 262.89 29.21) (xy 262.89 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4438,7 +4448,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 48.26) (xy 247.65 48.26)
+			(xy 262.89 26.67) (xy 261.62 26.67)
 		)
 		(stroke
 			(width 0)
@@ -4448,7 +4458,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 60.96) (xy 248.92 59.69)
+			(xy 262.89 39.37) (xy 262.89 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4498,7 +4508,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 40.64) (xy 248.92 40.64)
+			(xy 264.16 19.05) (xy 262.89 19.05)
 		)
 		(stroke
 			(width 0)
@@ -4688,7 +4698,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 50.8) (xy 248.92 50.8)
+			(xy 264.16 29.21) (xy 262.89 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4738,7 +4748,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 43.18) (xy 248.92 43.18)
+			(xy 261.62 21.59) (xy 262.89 21.59)
 		)
 		(stroke
 			(width 0)
@@ -4798,7 +4808,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 48.26) (xy 224.79 48.26)
+			(xy 236.22 26.67) (xy 238.76 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5258,7 +5268,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 50.8) (xy 248.92 48.26)
+			(xy 262.89 29.21) (xy 262.89 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5398,7 +5408,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 50.8) (xy 222.25 48.26)
+			(xy 236.22 29.21) (xy 236.22 26.67)
 		)
 		(stroke
 			(width 0)
@@ -5428,7 +5438,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 60.96) (xy 248.92 60.96)
+			(xy 264.16 39.37) (xy 262.89 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5978,7 +5988,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 40.64) (xy 248.92 43.18)
+			(xy 262.89 19.05) (xy 262.89 21.59)
 		)
 		(stroke
 			(width 0)
@@ -5998,7 +6008,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 43.18) (xy 224.79 43.18)
+			(xy 237.49 21.59) (xy 238.76 21.59)
 		)
 		(stroke
 			(width 0)
@@ -6088,7 +6098,7 @@
 	)
 	(hierarchical_label "POWER_GND"
 		(shape input)
-		(at 250.19 60.96 0)
+		(at 264.16 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6143,7 +6153,7 @@
 	)
 	(hierarchical_label "DRIVETRAIN_EN"
 		(shape input)
-		(at 223.52 43.18 180)
+		(at 237.49 21.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6231,7 +6241,7 @@
 	)
 	(hierarchical_label "KEY"
 		(shape input)
-		(at 250.19 40.64 0)
+		(at 264.16 19.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6308,7 +6318,7 @@
 	)
 	(hierarchical_label "POWER"
 		(shape output)
-		(at 250.19 50.8 0)
+		(at 264.16 29.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9862,7 +9872,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:R")
-		(at 248.92 55.88 0)
+		(at 262.89 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9872,7 +9882,7 @@
 		(dnp no)
 		(uuid "68b8836d-d92d-4e2e-aa9d-6812e15eb832")
 		(property "Reference" "R238"
-			(at 246.634 55.88 90)
+			(at 260.604 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9882,7 +9892,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 248.92 55.88 90)
+			(at 262.89 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9892,7 +9902,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 247.142 55.88 90)
+			(at 261.112 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9903,7 +9913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 55.88 0)
+			(at 262.89 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9914,7 +9924,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 248.92 55.88 0)
+			(at 262.89 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10924,7 +10934,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:AQY210SX")
-		(at 236.22 45.72 0)
+		(at 250.19 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10934,7 +10944,7 @@
 		(dnp no)
 		(uuid "8cf56c33-ba35-46d7-8267-a0c2d56acf79")
 		(property "Reference" "U16"
-			(at 236.22 36.83 0)
+			(at 250.19 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10944,7 +10954,7 @@
 			)
 		)
 		(property "Value" "AQY210SX"
-			(at 236.22 39.37 0)
+			(at 250.19 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10954,7 +10964,7 @@
 			)
 		)
 		(property "Footprint" "VELION_VCU_Library:SOP-4_L4.3-W4.4-P2.54-LS7.0-BL"
-			(at 236.22 55.88 0)
+			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10965,7 +10975,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Optocouplers_PANASONIC-AQY210SX_C126989.html"
-			(at 236.22 58.42 0)
+			(at 250.19 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10976,7 +10986,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 45.72 0)
+			(at 250.19 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10987,7 +10997,7 @@
 			)
 		)
 		(property "Manufacturer" "PANASONIC(松下)"
-			(at 236.22 60.96 0)
+			(at 250.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10998,7 +11008,7 @@
 			)
 		)
 		(property "MPN" "AQY210SX"
-			(at 236.22 63.5 0)
+			(at 250.19 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11009,7 +11019,7 @@
 			)
 		)
 		(property "LCSC Part" "C126989"
-			(at 236.22 66.04 0)
+			(at 250.19 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11124,7 +11134,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 222.25 50.8 0)
+		(at 236.22 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11135,7 +11145,7 @@
 		(fields_autoplaced yes)
 		(uuid "9f3ec740-ca1d-4bec-9602-ad8154ce6494")
 		(property "Reference" "#PWR0180"
-			(at 222.25 57.15 0)
+			(at 236.22 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11146,7 +11156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.25 55.88 0)
+			(at 236.22 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11156,7 +11166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 50.8 0)
+			(at 236.22 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11167,7 +11177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 50.8 0)
+			(at 236.22 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11178,7 +11188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 222.25 50.8 0)
+			(at 236.22 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
