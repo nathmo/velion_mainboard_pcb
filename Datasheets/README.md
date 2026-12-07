@@ -15,7 +15,7 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | Phoenix_MSTB-2.5-2-ST-5.08_1757019_J1101-plug.pdf | Phoenix Contact MSTB 2,5/2-ST-5,08 mating plug, 1757019, Mouser 651-1757019 | J1101-J1401 plug | LCSC C90073 |
 | CrossChip_CC6920B_U1101-U1401.pdf | CrossChip CC6920BSO-10A isolated hall current sensor (+/-10 A, 132 mV/A at 3.3 V, 3.5 kVrms) | U1101, U1201, U1301, U1401 | LCSC C2880431 |
 | Toshiba_TLP2361_U1102-U1402.pdf | Toshiba TLP2361(TPL,E) logic-output photocoupler, Japanese edition (English: toshiba.semicon-storage.com docget did=61170) | U1102, U1202, U1302, U1402 | LCSC C107626, Mouser 757-TLP2361TPLE |
-| MORNSUN_B_S-1WR3_U1001.pdf | MORNSUN B0512S-1WR3, 1 W 5 V -> 12 V isolated DC-DC (B_S-1WR3 series sheet). DigiKey lists it NRND; pin-compatible alt YLPTEC B0512S-1WR3 LCSC C3031179 | U1001 | Mouser 919-B0512S-1WR3 |
+| Traco_TBA1-0512_U1001.pdf | Traco Power TBA 1-0512, 1 W 5 V -> 12 V isolated DC-DC, 1500 VDC, industry SIP-4 (replaces MORNSUN B0512S-1WR3, NRND at distributors). Drop-in alternate: YLPTEC B0512S-1WR3 LCSC C3031179 | U1001 | Mouser 495-TBA1-0512 |
 | Littelfuse_448_F1101-F1401.pdf | Littelfuse 0448012.MR NANO2 very fast-acting fuse, 12 A, 85 VDC, 200 A interrupting | F1101, F1201, F1301, F1401 | LCSC C187550, Mouser 576-0448012.MR |
 | CUI_PRC60_U17.pdf | CUI / Bel PRC60-48-S12 DC-DC | U17 | CUI (Bel Fuse) |
 | RT8293B_IC3-IC4.pdf | Richtek RT8293BHZSP | IC3, IC4 | LCSC C193379 |

@@ -211,7 +211,8 @@
       ],
       "track_widths": [
         0.0,
-        3.0
+        3.0,
+        4.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -243,6 +244,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 1.2,
+          "drill": 0.6
         }
       ],
       "zones_allow_external_fillets": false
@@ -552,12 +557,31 @@
         "microvia_drill": 0.1,
         "name": "BAT_48V",
         "pcb_color": "rgba(40, 120, 230, 0.800)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 1.0,
         "tuning_profile": "",
         "via_diameter": 0.9,
         "via_drill": 0.45,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HEATER_10A",
+        "pcb_color": "rgba(230, 90, 40, 0.800)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 4.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
         "wire_width": 6
       },
       {
@@ -571,7 +595,7 @@
         "microvia_drill": 0.1,
         "name": "LAMP_OUT",
         "pcb_color": "rgba(240, 160, 30, 0.800)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 2.0,
         "tuning_profile": "",
@@ -590,7 +614,7 @@
         "microvia_drill": 0.1,
         "name": "PWR_12V",
         "pcb_color": "rgba(220, 50, 50, 0.800)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 2.8,
         "tuning_profile": "",
@@ -609,7 +633,7 @@
         "microvia_drill": 0.1,
         "name": "PWR_3A",
         "pcb_color": "rgba(200, 90, 200, 0.800)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 1.4,
         "tuning_profile": "",
@@ -666,6 +690,26 @@
       {
         "netclass": "BAT_48V",
         "pattern": "Net-(U17-VIN+)"
+      },
+      {
+        "netclass": "HEATER_10A",
+        "pattern": "/outputHeater/*/HOUT"
+      },
+      {
+        "netclass": "HEATER_10A",
+        "pattern": "/outputHeater/*/VD"
+      },
+      {
+        "netclass": "HEATER_10A",
+        "pattern": "/outputHeater/*/BATF"
+      },
+      {
+        "netclass": "HEATER_10A",
+        "pattern": "/BAT+"
+      },
+      {
+        "netclass": "HEATER_10A",
+        "pattern": "BAT-"
       }
     ]
   },

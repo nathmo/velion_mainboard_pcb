@@ -3822,7 +3822,7 @@
 		)
 		(uuid "590c56d2-71a1-4e3f-bff4-f7be6b7fe712")
 	)
-	(text "Gate drive: +VG = BAT+ + 12V and VGO = +VG - 5.1V come from the shared\nB0512S module + zener on the parent sheet (U1001, D1002).\nTLP2361 inverts: EN high -> LED on -> VO low -> Q1102 on -> gate pulled\nto +VG (Vgs ~ 11.4V, current limited by R1103 1k).\nEN low, or ENK opened by the parent-sheet kill switch -> VO high -> Q1102\noff -> R1104 and Q1103 (speed-up) pull the gate to HOUT. D1101 clamps Vgs.\nOpto off = FET off (fail-safe). Turn-off chain: hall 1.2us + LM339 ~1us + opto 0.1us."
+	(text "Gate drive: +VG = BAT+ + 12V and VGO = +VG - 5.1V come from the shared\nTBA 1-0512 module + zener on the parent sheet (U1001, D1002).\nTLP2361 inverts: EN high -> LED on -> VO low -> Q1102 on -> gate pulled\nto +VG (Vgs ~ 11.4V, current limited by R1103 1k).\nEN low, or ENK opened by the parent-sheet kill switch -> VO high -> Q1102\noff -> R1104 and Q1103 (speed-up) pull the gate to HOUT. D1101 clamps Vgs.\nOpto off = FET off (fail-safe). Turn-off chain: hall 1.2us + LM339 ~1us + opto 0.1us."
 		(exclude_from_sim no)
 		(at 134.62 59.69 0)
 		(effects

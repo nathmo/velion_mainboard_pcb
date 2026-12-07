@@ -367,7 +367,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "VELION_VCU_Library:B0512S-1WR3"
+		(symbol "VELION_VCU_Library:TBA1-0512"
 			(pin_names
 				(offset 1.016)
 			)
@@ -387,7 +387,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "B0512S-1WR3"
+			(property "Value" "TBA 1-0512"
 				(at -10.16 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -409,7 +409,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mornsun-power.com/public/uploads/pdf/B_S-1WR3.pdf"
+			(property "Datasheet" "https://www.tracopower.com/products/tba1.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -420,7 +420,7 @@
 					)
 				)
 			)
-			(property "Description" "Isolated DC-DC 1W, 5V -> 12V unregulated (84mA max, 9mA min load, +7% typ at 10% load), 1500VDC isolation, SIP-4 11.6x6.0x10.16mm"
+			(property "Description" "Isolated DC-DC 1W, 5V -> 12V unregulated (80mA max), 1500VDC isolation, SIP-4 11.68x6.0x9.65mm (industry standard pinout)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -431,7 +431,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "MORNSUN"
+			(property "Manufacturer" "Traco Power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -442,7 +442,7 @@
 					)
 				)
 			)
-			(property "MPN" "B0512S-1WR3"
+			(property "MPN" "TBA 1-0512"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -453,7 +453,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C3031179 (YLPTEC B0512S-1WR3, same footprint/pinout)"
+			(property "LCSC" "C3031179 (YLPTEC B0512S-1WR3, drop-in alternate)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -464,7 +464,7 @@
 					)
 				)
 			)
-			(property "Mouser" "919-B0512S-1WR3"
+			(property "Mouser" "495-TBA1-0512"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -475,7 +475,7 @@
 					)
 				)
 			)
-			(property "Notes" "pin 1 -Vin, 2 +Vin, 3 -Vo, 4 +Vo (2.54mm pitch). Cin 4.7-10uF/16V, Cout 1-2.2uF/25V. Max cap load 560uF."
+			(property "Notes" "pin 1 -Vin, 2 +Vin, 3 -Vout, 4 +Vout (industry SIP-4, 2.54mm pitch). Drop-in alternates: YLPTEC / EVISUN B0512S-1WR3 (LCSC C3031179 / C7465188)."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -508,7 +508,7 @@
 					)
 				)
 			)
-			(symbol "B0512S-1WR3_0_1"
+			(symbol "TBA1-0512_0_1"
 				(rectangle
 					(start -10.16 5.08)
 					(end 10.16 -5.08)
@@ -545,7 +545,7 @@
 					)
 				)
 			)
-			(symbol "B0512S-1WR3_1_1"
+			(symbol "TBA1-0512_1_1"
 				(pin passive line
 					(at -12.7 -2.54 0)
 					(length 2.54)
@@ -2411,7 +2411,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Each channel (sheet): 48V (up to 60V) high-side heater switch, galvanically isolated from the logic\n(hall current sensor + opto, >= 4 mm creepage).\n- Shared gate supply: U1001 B0512S-1WR3 (5V -> 12V, 1.5kVDC) referenced to BAT+ gives +VG = BAT+ + 12V;\n  D1002 + R1002-R1004 make VGO = +VG - 5.1V (opto GND). HEAT_ARM = master enable: Q1001 switches the\n  module input, so without HEAT_ARM there is no gate supply at all.\n- Per channel: TLP2361 opto (fast, inverting) + MMBT5401 level shift drive the FET gate from +VG;\n  the LED loop EN -> opto -> ENK returns through Q1002.\n- CC6920BSO-10A hall sensor (isolated): 132mV/A, 1.65V @ 0A -> HEATn_ISENSE (MCU ADC + LM339 here).\n- Overcurrent kill: any HEATn_ISENSE > VTRIP (3.056V = 10.6A) pulls the open-collector kill node low\n  -> Q1002 opens every LED return -> all FETs off within ~3us. The node is ~{HEAT_FAULT} (MCU input,\n  no internal pull): low while the fault current flows, recharged by R1007/C1008 (~100ms hiccup),\n  also low while HEAT_ARM is low.\n- Firmware: an EN pulse with no current on HEATn_ISENSE = tripped, open heater or blown fuse.\n- BAT+ / BAT- feed up to 4 x 10A: polygon or 4 mm tracks (net class HEATER_10A); D1001 + C1001/C1002\n  clamp the bus at the board entry."
+	(text "Each channel (sheet): 48V (up to 60V) high-side heater switch, galvanically isolated from the logic\n(hall current sensor + opto, >= 4 mm creepage).\n- Shared gate supply: U1001 TBA 1-0512 (5V -> 12V 1W, 1.5kVDC; alt. YLPTEC B0512S-1WR3) referenced to BAT+ gives +VG = BAT+ + 12V;\n  D1002 + R1002-R1004 make VGO = +VG - 5.1V (opto GND). HEAT_ARM = master enable: Q1001 switches the\n  module input, so without HEAT_ARM there is no gate supply at all.\n- Per channel: TLP2361 opto (fast, inverting) + MMBT5401 level shift drive the FET gate from +VG;\n  the LED loop EN -> opto -> ENK returns through Q1002.\n- CC6920BSO-10A hall sensor (isolated): 132mV/A, 1.65V @ 0A -> HEATn_ISENSE (MCU ADC + LM339 here).\n- Overcurrent kill: any HEATn_ISENSE > VTRIP (3.056V = 10.6A) pulls the open-collector kill node low\n  -> Q1002 opens every LED return -> all FETs off within ~3us. The node is ~{HEAT_FAULT} (MCU input,\n  no internal pull): low while the fault current flows, recharged by R1007/C1008 (~100ms hiccup),\n  also low while HEAT_ARM is low.\n- Firmware: an EN pulse with no current on HEATn_ISENSE = tripped, open heater or blown fuse.\n- BAT+ / BAT- feed up to 4 x 10A: polygon or 4 mm tracks (net class HEATER_10A); D1001 + C1001/C1002\n  clamp the bus at the board entry."
 		(exclude_from_sim no)
 		(at 17.78 157.48 0)
 		(effects
@@ -5768,7 +5768,7 @@
 		)
 	)
 	(symbol
-		(lib_id "VELION_VCU_Library:B0512S-1WR3")
+		(lib_id "VELION_VCU_Library:TBA1-0512")
 		(at 238.76 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -5789,7 +5789,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B0512S-1WR3"
+		(property "Value" "TBA 1-0512"
 			(at 238.76 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5811,7 +5811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mornsun-power.com/public/uploads/pdf/B_S-1WR3.pdf"
+		(property "Datasheet" "https://www.tracopower.com/products/tba1.pdf"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5822,7 +5822,7 @@
 				)
 			)
 		)
-		(property "Description" "Isolated DC-DC 1W, 5V -> 12V unregulated (84mA max, 9mA min load, +7% typ at 10% load), 1500VDC isolation, SIP-4 11.6x6.0x10.16mm"
+		(property "Description" "Isolated DC-DC 1W, 5V -> 12V unregulated (80mA max), 1500VDC isolation, SIP-4 11.68x6.0x9.65mm (industry standard pinout)"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5833,7 +5833,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MORNSUN"
+		(property "Manufacturer" "Traco Power"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5844,7 +5844,7 @@
 				)
 			)
 		)
-		(property "MPN" "B0512S-1WR3"
+		(property "MPN" "TBA 1-0512"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5855,7 +5855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3031179 (YLPTEC B0512S-1WR3, same footprint/pinout)"
+		(property "LCSC" "C3031179 (YLPTEC B0512S-1WR3, drop-in alternate)"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5866,7 +5866,7 @@
 				)
 			)
 		)
-		(property "Mouser" "919-B0512S-1WR3"
+		(property "Mouser" "495-TBA1-0512"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5877,7 +5877,7 @@
 				)
 			)
 		)
-		(property "Notes" "pin 1 -Vin, 2 +Vin, 3 -Vo, 4 +Vo (2.54mm pitch). Cin 4.7-10uF/16V, Cout 1-2.2uF/25V. Max cap load 560uF."
+		(property "Notes" "pin 1 -Vin, 2 +Vin, 3 -Vout, 4 +Vout (industry SIP-4, 2.54mm pitch). Drop-in alternates: YLPTEC / EVISUN B0512S-1WR3 (LCSC C3031179 / C7465188)."
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
