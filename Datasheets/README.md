@@ -7,10 +7,16 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 |---|---|---|---|
 | Phoenix_PCV-5-GF-7.62_family_CN1.pdf | Phoenix Contact PCV 5/..-G(F)-7,62 family sheet (DE, 2025; ratings, derating, 1.3 mm drill). CN1 is PCV 5/2-G-7,62, 1720576, Mouser 651-1720576 | CN1 | RS |
 | Phoenix_PC-5-plugs-7.62_catalog_CN1-plug.pdf | Phoenix POWER COMBICON 7.62 mm plug catalog; mating plug PC 5/2-ST1-7,62, 1777723, Mouser 651-1777723 | CN1 plug | RS |
-| Phoenix_MCV-1.5-7-GF-3.5_1843279_CN2.pdf | Phoenix Contact MCV 1,5/7-GF-3,5, 1843279, Mouser 651-1843279 | CN2 | Bürklin |
-| Phoenix_MC-1.5-7-STF-3.5_1847107_CN2-plug.pdf | Phoenix Contact MC 1,5/7-STF-3,5 mating plug, 1847107, Mouser 651-1847107 | CN2 plug | Bürklin |
-| Phoenix_MCV-1.5-4-GF-3.5_1843240_J1.pdf | Phoenix Contact MCV 1,5/4-GF-3,5, 1843240, Mouser 651-1843240 | J1 | Bürklin |
-| Phoenix_MC-1.5-4-STF-3.5_1847071_J1-plug.pdf | Phoenix Contact MC 1,5/4-STF-3,5 mating plug, 1847071, Mouser 651-1847071 | J1 plug | Bürklin |
+| Phoenix_MCV-1.5-7-G-3.81_1803471_CN2.pdf | Phoenix Contact MCV 1,5/7-G-3,81, 1803471, Mouser 651-1803471 | CN2 | LCSC C3580473 |
+| Phoenix_MC-1.5-7-ST-3.81_1803620_CN2-plug.pdf | Phoenix Contact MC 1,5/7-ST-3,81 mating plug, 1803620, Mouser 651-1803620 | CN2 plug | LCSC C480582 |
+| Phoenix_MCV-1.5-4-G-3.81_1803442_J1-J1102.pdf | Phoenix Contact MCV 1,5/4-G-3,81, 1803442, Mouser 651-1803442. Same series as the 3-pos MCV 1,5/3-G-3,81 (1803439, Mouser 651-1803439) used for the heater sensor connectors | J1 (J1102, J1202, J1302, J1402: 3-pos) | LCSC C480518 |
+| Phoenix_MC-1.5-4-ST-3.81_1803594_J1-J1102-plug.pdf | Phoenix Contact MC 1,5/4-ST-3,81 mating plug, 1803594, Mouser 651-1803594. 3-pos plug for the sensor connectors: MC 1,5/3-ST-3,81 (1803581, Mouser 651-1803581) | J1 plug (J1102-J1402 plug: 3-pos) | LCSC C480512 |
+| Phoenix_MSTBVA-2.5-2-G-5.08_1755736_J1101.pdf | Phoenix Contact MSTBVA 2,5/2-G-5,08 (heater output), 1755736, Mouser 651-1755736 | J1101, J1201, J1301, J1401 | LCSC C480503 |
+| Phoenix_MSTB-2.5-2-ST-5.08_1757019_J1101-plug.pdf | Phoenix Contact MSTB 2,5/2-ST-5,08 mating plug, 1757019, Mouser 651-1757019 | J1101-J1401 plug | LCSC C90073 |
+| CrossChip_CC6920B_U1101-U1401.pdf | CrossChip CC6920BSO-10A isolated hall current sensor (+/-10 A, 132 mV/A at 3.3 V, 3.5 kVrms) | U1101, U1201, U1301, U1401 | LCSC C2880431 |
+| Toshiba_TLP2361_U1102-U1402.pdf | Toshiba TLP2361(TPL,E) logic-output photocoupler, Japanese edition (English: toshiba.semicon-storage.com docget did=61170) | U1102, U1202, U1302, U1402 | LCSC C107626, Mouser 757-TLP2361TPLE |
+| MORNSUN_B_S-1WR3_U1001.pdf | MORNSUN B0512S-1WR3, 1 W 5 V -> 12 V isolated DC-DC (B_S-1WR3 series sheet). DigiKey lists it NRND; pin-compatible alt YLPTEC B0512S-1WR3 LCSC C3031179 | U1001 | Mouser 919-B0512S-1WR3 |
+| Littelfuse_448_F1101-F1401.pdf | Littelfuse 0448012.MR NANO2 very fast-acting fuse, 12 A, 85 VDC, 200 A interrupting | F1101, F1201, F1301, F1401 | LCSC C187550, Mouser 576-0448012.MR |
 | CUI_PRC60_U17.pdf | CUI / Bel PRC60-48-S12 DC-DC | U17 | CUI (Bel Fuse) |
 | RT8293B_IC3-IC4.pdf | Richtek RT8293BHZSP | IC3, IC4 | LCSC C193379 |
 | TDK_NLCV32T-EF_L24.pdf | TDK NLCV32T-100K-EF | L24 | LCSC C250231 |
@@ -49,3 +55,5 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | ??V/0.5W diode | D27 | part not chosen yet |
 | YUEXIN YX-SMD9650 passive buzzer (LCSC C781888) | BZ1 | LCSC serves the PDF only to browsers: download by hand |
 | Phoenix Contact PCV 5/2-G-7,62 (1720576), exact-part sheet | CN1 | phoenixcontact.com blocks scripts: download by hand (family sheet is above) |
+| Phoenix Contact MCV 1,5/3-G-3,81 (1803439), exact-part sheet | J1102, J1202, J1302, J1402 | same series as the 4-pos sheet above; phoenixcontact.com blocks scripts |
+| LM339DR, MMBT5401, AO3400A, BZT52C5V1, SMF13A, STPS3H100U | U1002, Q1001-Q1002, Q1x02-Q1x03, D1001, D1x01, D1x02 | generic parts; datasheet links are in the symbol fields |

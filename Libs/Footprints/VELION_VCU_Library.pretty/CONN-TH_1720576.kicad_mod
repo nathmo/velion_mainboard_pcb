@@ -26,7 +26,7 @@
 	(fp_line (start 9.02 -7.21) (end 9.02 6.33) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 9.02 6.33) (end -9.02 6.33) (layer F.CrtYd) (width 0.05))
 	(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/CONN-TH_1720576.step"
-		(offset (xyz 0.000 0.000 0.000))
+		(offset (xyz -8.078 -6.395 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)

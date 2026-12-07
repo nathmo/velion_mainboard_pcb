@@ -303,328 +303,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "VELION_VCU_Library:AQY210SX"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AQY210SX"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "VELION_VCU_Library:SOP-4_L4.3-W4.4-P2.54-LS7.0-BL"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/SMD-Optocouplers_PANASONIC-AQY210SX_C126989.html"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "PANASONIC(松下)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "AQY210SX"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C126989"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Optocouplers - Phototransistor Output"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "AQY210SX_0_1"
-				(rectangle
-					(start -6.35 4.32)
-					(end 6.35 -4.32)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 2.54) (xy -3.05 2.54) (xy -3.05 -2.54) (xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.57 1.27) (xy -3.05 -1.27) (xy -1.27 1.27) (xy -4.57 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.02 -0.25) (xy 0.76 -2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.02 -1.27) (xy -5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.25 0.76) (xy 1.52 -1.02)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.76 -2.03) (xy 0.25 -1.02) (xy -0.25 -1.52) (xy 0.76 -2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.52 -1.02) (xy 1.02 0) (xy 0.51 -0.51) (xy 1.52 -1.02)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 2.29) (xy 3.81 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -0.76) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 2.54) (xy 3.81 0.76)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 -2.54) (xy 5.59 -1.27) (xy 4.83 -2.29) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 2.54 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 -2.54 180)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 2.54 180)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "VELION_VCU_Library:C"
 			(pin_numbers
 				(hide yes)
@@ -2477,16 +2155,6 @@
 		)
 		(uuid "85a8c429-1fc2-4b6e-b8ec-8e1c3c14fb6e")
 	)
-	(text "Vehicle drive enable"
-		(exclude_from_sim no)
-		(at 90.932 38.608 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-		)
-		(uuid "890eca84-3f17-431b-9d07-9935405976ad")
-	)
 	(text "12*12mA = 144mA peak\nDiode = 150mA nominal"
 		(exclude_from_sim no)
 		(at 127.762 168.91 0)
@@ -2746,12 +2414,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a78fb44-8e59-4098-841d-2563e60d1cb9")
-	)
-	(junction
-		(at 113.03 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b8e89d5-a360-4979-b7e6-d9ec3318c6a5")
 	)
 	(junction
 		(at 158.75 64.77)
@@ -3299,16 +2961,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 25.4) (xy 113.03 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1855cc12-5a7c-4c84-b985-d03d28976055")
-	)
-	(wire
-		(pts
 			(xy 154.94 146.05) (xy 171.45 146.05)
 		)
 		(stroke
@@ -3316,16 +2968,6 @@
 			(type default)
 		)
 		(uuid "1971493c-ce83-424c-9ea8-4a00bf796deb")
-	)
-	(wire
-		(pts
-			(xy 114.3 35.56) (xy 113.03 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b711868-f410-45c3-bfa7-30f6271c0dd0")
 	)
 	(wire
 		(pts
@@ -3466,16 +3108,6 @@
 			(type default)
 		)
 		(uuid "24f0b591-70c3-4dce-8816-2621ad594ea7")
-	)
-	(wire
-		(pts
-			(xy 113.03 22.86) (xy 111.76 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "257af1f6-6b03-40d6-b8be-717c33074dd0")
 	)
 	(wire
 		(pts
@@ -3626,16 +3258,6 @@
 			(type default)
 		)
 		(uuid "34492005-6a17-46cb-be78-cb739109ae1b")
-	)
-	(wire
-		(pts
-			(xy 111.76 17.78) (xy 113.03 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34c6332c-7f03-4636-b6a5-aceeb3ae418b")
 	)
 	(wire
 		(pts
@@ -4349,16 +3971,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 17.78) (xy 88.9 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71b3b21d-5afe-47cf-9be6-5c9a5cab738b")
-	)
-	(wire
-		(pts
 			(xy 104.14 109.22) (xy 101.6 109.22)
 		)
 		(stroke
@@ -4426,16 +4038,6 @@
 			(type default)
 		)
 		(uuid "763ad179-81d7-4644-bbf0-7466511ee31d")
-	)
-	(wire
-		(pts
-			(xy 113.03 25.4) (xy 113.03 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "767a2932-a37b-489a-ae9a-d88c42212b71")
 	)
 	(wire
 		(pts
@@ -4719,16 +4321,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 22.86) (xy 88.9 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93a19ac1-48d7-4479-bee0-195322e0919c")
-	)
-	(wire
-		(pts
 			(xy 104.14 88.9) (xy 135.89 88.9)
 		)
 		(stroke
@@ -4786,16 +4378,6 @@
 			(type default)
 		)
 		(uuid "98ccae37-4d5b-4480-9534-8c2fce14f0ce")
-	)
-	(wire
-		(pts
-			(xy 113.03 35.56) (xy 113.03 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98d3fb38-b389-4b1e-ab7c-f38f90766d64")
 	)
 	(wire
 		(pts
@@ -5069,16 +4651,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 25.4) (xy 113.03 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b030886f-b486-458a-bc12-2d9d77be7be9")
-	)
-	(wire
-		(pts
 			(xy 38.1 152.4) (xy 38.1 153.67)
 		)
 		(stroke
@@ -5086,16 +4658,6 @@
 			(type default)
 		)
 		(uuid "b29163ac-0fbe-4494-bb92-3643bf7c5a3f")
-	)
-	(wire
-		(pts
-			(xy 113.03 15.24) (xy 113.03 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2e70036-3346-4b57-9b53-d7c266c6c478")
 	)
 	(wire
 		(pts
@@ -5236,16 +4798,6 @@
 			(type default)
 		)
 		(uuid "bce133fd-44b5-457b-8a67-03177472214f")
-	)
-	(wire
-		(pts
-			(xy 114.3 15.24) (xy 113.03 15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd2adf5e-b874-48f6-a03e-13e22293a9e8")
 	)
 	(wire
 		(pts
@@ -5436,16 +4988,6 @@
 			(type default)
 		)
 		(uuid "c7dc1b2e-a224-41ff-9713-a61509b1e267")
-	)
-	(wire
-		(pts
-			(xy 86.36 25.4) (xy 86.36 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c81aa190-5cd6-4d02-8417-2791fe4ef59a")
 	)
 	(wire
 		(pts
@@ -6345,28 +5887,6 @@
 		)
 		(uuid "773d4fda-69c1-4587-ad12-071dda79f6ff")
 	)
-	(hierarchical_label "KEY"
-		(shape input)
-		(at 114.3 15.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "80f3c589-146b-43a7-8857-b484ad6c24eb")
-	)
-	(hierarchical_label "POWER"
-		(shape output)
-		(at 114.3 25.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "80f797a0-3f3b-4130-aeaa-567a728e21d8")
-	)
 	(hierarchical_label "TT-DirIndRightOUT"
 		(shape output)
 		(at 273.05 138.43 0)
@@ -6433,17 +5953,6 @@
 		)
 		(uuid "a4da622a-e9cc-48a1-8cb8-2881f957345a")
 	)
-	(hierarchical_label "POWER_GND"
-		(shape input)
-		(at 114.3 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a9bedadc-d87e-4e8c-9097-3f62fe552fab")
-	)
 	(hierarchical_label "RearDirLampR"
 		(shape input)
 		(at 30.48 96.52 180)
@@ -6454,17 +5963,6 @@
 			(justify right)
 		)
 		(uuid "ad0ce06c-cba9-45f7-aa59-55e4b9a99443")
-	)
-	(hierarchical_label "DRIVETRAIN_EN"
-		(shape input)
-		(at 87.63 17.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ada8ef59-f20e-45e2-880a-fa3f6f1eff3f")
 	)
 	(hierarchical_label "Reserved2OUT"
 		(shape output)
@@ -7270,84 +6768,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
 					(reference "R88")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 86.36 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1578094a-4e72-4e9c-8087-ba27d13fa640")
-		(property "Reference" "#PWR0183"
-			(at 86.36 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 86.36 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c9c15d7-3439-4d83-8c21-490a852915b1")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
-					(reference "#PWR0183")
 					(unit 1)
 				)
 			)
@@ -8873,124 +8293,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
 					(reference "R166")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VELION_VCU_Library:AQY210SX")
-		(at 100.33 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b61f2fc-d4b8-48dc-bd04-59e198a1ca2d")
-		(property "Reference" "U19"
-			(at 100.33 11.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AQY210SX"
-			(at 100.33 13.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "VELION_VCU_Library:SOP-4_L4.3-W4.4-P2.54-LS7.0-BL"
-			(at 100.33 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Optocouplers_PANASONIC-AQY210SX_C126989.html"
-			(at 100.33 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "PANASONIC(松下)"
-			(at 100.33 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AQY210SX"
-			(at 100.33 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C126989"
-			(at 100.33 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9f6e87c3-8b65-4111-9f04-81a0135255fc")
-		)
-		(pin "1"
-			(uuid "8262e611-9b8b-48ea-a9f7-1a15a977cad5")
-		)
-		(pin "3"
-			(uuid "d6d9c851-4be0-4d13-97be-a512c6b425b3")
-		)
-		(pin "4"
-			(uuid "8d9959bd-2420-43c4-8179-dac92dca4c52")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
-					(reference "U19")
 					(unit 1)
 				)
 			)
@@ -15952,85 +15254,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
 					(reference "#PWR0140")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VELION_VCU_Library:R")
-		(at 113.03 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f6813417-90fe-440d-91e3-e2aab12c5556")
-		(property "Reference" "R240"
-			(at 110.744 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 113.03 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 111.252 30.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 113.03 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e08339fe-3612-4ec0-a34e-99088c741e55")
-		)
-		(pin "2"
-			(uuid "7777e0ac-80b4-41ec-9760-7fa5352a31bc")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6cfe125e-f9f7-4661-8f56-089867979e72"
-					(reference "R240")
 					(unit 1)
 				)
 			)
