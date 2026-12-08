@@ -3464,16 +3464,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 204.47) (xy 135.89 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d8f138b-8bc2-4552-9261-120a52a1b25c")
-	)
-	(wire
-		(pts
 			(xy 313.69 48.26) (xy 373.38 48.26)
 		)
 		(stroke
@@ -5384,16 +5374,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 207.01) (xy 135.89 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98c655d9-5ac0-416d-8da4-3eaee99c3d7c")
-	)
-	(wire
-		(pts
 			(xy 358.14 189.23) (xy 325.12 189.23)
 		)
 		(stroke
@@ -5531,16 +5511,6 @@
 			(type default)
 		)
 		(uuid "a62be9bb-ba96-4d5c-a314-76d1b37bff92")
-	)
-	(wire
-		(pts
-			(xy 115.57 201.93) (xy 135.89 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a644d70a-f227-4cd0-b1a5-29e2ec49bd5d")
 	)
 	(wire
 		(pts
@@ -9428,16 +9398,6 @@
 		)
 		(uuid "c14024d3-b8c3-4721-9839-6bc077ecbdcd")
 	)
-	(label "KEY"
-		(at 39.37 212.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c432f8d3-cd74-4df1-8fa8-0776d9b6a603")
-	)
 	(label "POWER_GND"
 		(at 21.59 88.9 0)
 		(effects
@@ -9497,16 +9457,6 @@
 			(justify left bottom)
 		)
 		(uuid "e355890e-afac-46fb-95a6-1ea11225eaa2")
-	)
-	(label "CAN_ISOLATED"
-		(at 133.35 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e5ad3486-cc55-44c6-9285-28b4516c71ec")
 	)
 	(label "CAN_SHIELD"
 		(at 372.11 184.15 0)
@@ -11726,16 +11676,6 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_PD_ALERT" output
-			(at 115.57 201.93 0)
-			(uuid "9265f260-74d9-47b7-bdb0-36a290354a6c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "{USB2.0}" bidirectional
 			(at 115.57 191.77 0)
 			(uuid "69a1dc61-a8e8-4779-b38e-be9f1aa809d6")
@@ -11749,26 +11689,6 @@
 		(pin "{I2C2}" bidirectional
 			(at 115.57 196.85 0)
 			(uuid "bebbe79e-9073-46ec-a385-014c47ccbced")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "USB_ID" output
-			(at 115.57 204.47 0)
-			(uuid "d7c11749-9b99-4605-a4c7-bd7a50b9aea6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{USB_INT}" output
-			(at 115.57 207.01 0)
-			(uuid "9ac8b289-b84b-43aa-b408-53e1c2b39d6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11886,16 +11806,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "USB_PD_ALERT" input
-			(at 135.89 201.93 180)
-			(uuid "96934736-20f9-4101-9a55-5f9b32163b3d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "{I2C2}" bidirectional
@@ -12691,26 +12601,6 @@
 		(pin "DRIVETRAIN_EN" output
 			(at 135.89 168.91 180)
 			(uuid "9bc55e32-7d06-4220-b661-1be251dfef93")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "USB_ID" input
-			(at 135.89 204.47 180)
-			(uuid "0331a236-61c8-46ee-9cad-42f3f74c9947")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "~{USB_INT}" input
-			(at 135.89 207.01 180)
-			(uuid "9fc55a2a-d193-4753-98bf-db5190989c2b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14792,7 +14682,7 @@
 				(justify left)
 			)
 		)
-		(pin "CAN_GND" input
+		(pin "POWER_GND" input
 			(at 59.69 175.26 180)
 			(uuid "9af0f757-7bf7-46c8-b7ae-f74d2442b4dc")
 			(effects
@@ -14822,7 +14712,7 @@
 				(justify left)
 			)
 		)
-		(pin "POWER_GND" input
+		(pin "CAN_GND" input
 			(at 59.69 167.64 180)
 			(uuid "d6f4a572-4493-45e2-a295-60327896d4f4")
 			(effects

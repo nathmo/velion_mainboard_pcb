@@ -1902,12 +1902,6 @@
 		(uuid "ba40bc15-a452-4afb-bd9f-a5d3d3e95f4e")
 	)
 	(junction
-		(at 111.76 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc6df3e7-0fd2-4869-9a26-7103fb0e2ae2")
-	)
-	(junction
 		(at 210.82 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1950,6 +1944,10 @@
 	(no_connect
 		(at 153.67 87.63)
 		(uuid "de1e529c-54ab-4268-9fb1-8cc137be583d")
+	)
+	(no_connect
+		(at 118.11 40.64)
+		(uuid "4fe95d7a-969e-4890-a6d2-ef3aeee1be80")
 	)
 	(bus_entry
 		(at 78.74 27.94)
@@ -2427,16 +2425,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 124.46) (xy 111.76 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dcbfa18-b996-486a-b46c-cbca349a91e0")
-	)
-	(wire
-		(pts
 			(xy 130.81 142.24) (xy 130.81 143.51)
 		)
 		(stroke
@@ -2824,6 +2812,16 @@
 			(type default)
 		)
 		(uuid "fe4095e5-2a3a-419c-a487-eef12ec9c1c3")
+	)
+	(wire
+		(pts
+			(xy 111.76 124.46) (xy 111.76 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10d5bd92-fc7a-4420-b86b-b96c31fe9c7d")
 	)
 	(label "I2C1.CLK"
 		(at 92.71 119.38 0)
@@ -6930,6 +6928,85 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/2facf7b5-3934-45fa-8bf3-6740440d45ef"
 					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 111.76 127 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b299640-5d83-4109-b24f-4d9bf0d8e732")
+		(property "Reference" "#PWR0600"
+			(at 111.76 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.728 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4588a75-041c-4fb7-97aa-fdbd848df19d")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/2facf7b5-3934-45fa-8bf3-6740440d45ef"
+					(reference "#PWR0600")
 					(unit 1)
 				)
 			)

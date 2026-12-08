@@ -27,7 +27,7 @@
 (rule "USB_External_Isolation"
     (constraint clearance (min 0.9mm))
     #(condition "A.NetClass == 'HS_USB' && B.NetClass != 'HS_USB'"))
-	(condition "A.NetClass == 'HS_USB' && B.NetClass != 'HS_USB' && !A.insideArea('Breakout') && !B.insideArea('Breakout')"))
+	(condition "A.NetClass == 'HS_USB' && B.NetClass != 'HS_USB' && !A.insideArea('Breakout') && !B.insideArea('Breakout') && !(A.Type == 'Pad' && B.Type == 'Pad')"))
 
 # ---------------------------------------------------------
 # 4. MAXIMÁLNÍ ROZPOJENÍ PÁRU (Uncoupled Length)

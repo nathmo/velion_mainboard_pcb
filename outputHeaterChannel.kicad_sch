@@ -6419,7 +6419,7 @@
 				)
 			)
 		)
-		(property "Value" "270R 1%"
+		(property "Value" "330R 1%"
 			(at 107.95 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6451,7 +6451,7 @@
 				)
 			)
 		)
-		(property "Description" "opto LED current ~6mA from the 3.3V MCU pin"
+		(property "Description" "opto LED current ~4.5mA from the 3.3V MCU pin"
 			(at 107.95 88.9 0)
 			(hide yes)
 			(show_name no)

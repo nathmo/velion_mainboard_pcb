@@ -40379,20 +40379,32 @@
 		(uuid "ff848616-2c36-4407-8c02-c565cf85309c")
 	)
 	(no_connect
-		(at 52.07 111.76)
-		(uuid "370b9b2f-3da2-4cf1-aaba-13acd12e4537")
-	)
-	(no_connect
-		(at 52.07 109.22)
-		(uuid "955414cc-d64e-43bb-b194-63b1f5db25e6")
-	)
-	(no_connect
 		(at 52.07 121.92)
 		(uuid "d147b599-7f42-4668-affa-72c4d917e674")
 	)
 	(no_connect
 		(at 52.07 116.84)
 		(uuid "f0bb7e61-65e1-4f09-88cd-f3a1c2ff56ed")
+	)
+	(no_connect
+		(at 50.8 41.91)
+		(uuid "790904cf-af2a-4c3c-9252-84b9595e6573")
+	)
+	(no_connect
+		(at 50.8 44.45)
+		(uuid "38605e2f-c324-4bff-b691-1d5d032c1a7b")
+	)
+	(no_connect
+		(at 50.8 46.99)
+		(uuid "84e43d36-d18a-4d99-a4a4-e66356fb8476")
+	)
+	(no_connect
+		(at 50.8 59.69)
+		(uuid "d1589929-1e01-4852-ab9b-342ec0b414e1")
+	)
+	(no_connect
+		(at 88.9 31.75)
+		(uuid "2a0838a3-23db-4114-bac2-c0a796b5522e")
 	)
 	(bus_entry
 		(at 106.68 36.83)
@@ -40422,15 +40434,6 @@
 		(uuid "1204e377-0b3f-456b-bfbd-2d3cc86933b7")
 	)
 	(bus_entry
-		(at 257.81 36.83)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a5390d-fa04-4261-ab0c-630c66943429")
-	)
-	(bus_entry
 		(at 266.7 60.96)
 		(size -2.54 -2.54)
 		(stroke
@@ -40458,15 +40461,6 @@
 		(uuid "408d5406-ea05-4324-a6b8-3b3a2bd51a31")
 	)
 	(bus_entry
-		(at 236.22 36.83)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5adcb83a-1230-4d88-a9ba-22cf2e8c79d7")
-	)
-	(bus_entry
 		(at 255.27 60.96)
 		(size -2.54 -2.54)
 		(stroke
@@ -40474,24 +40468,6 @@
 			(type default)
 		)
 		(uuid "6b1e2df5-71fa-43d0-8bd3-deb4a896eb8d")
-	)
-	(bus_entry
-		(at 269.24 36.83)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a18afc6-8d7f-4148-b0cb-24aef63157b8")
-	)
-	(bus_entry
-		(at 247.65 36.83)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90818ef3-b713-4eb4-9ebe-8fdafb560c4e")
 	)
 	(bus_entry
 		(at 106.68 46.99)
@@ -40708,16 +40684,6 @@
 		)
 		(uuid "12cf9edc-106f-4847-9795-4496d3b5cd21")
 	)
-	(bus
-		(pts
-			(xy 236.22 36.83) (xy 276.86 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "132fd403-f87c-4acd-9ba2-97d88e3f9ff9")
-	)
 	(wire
 		(pts
 			(xy 109.22 185.42) (xy 109.22 187.96)
@@ -40907,16 +40873,6 @@
 			(type default)
 		)
 		(uuid "27e0a494-23d1-45b3-8d15-1413182dc917")
-	)
-	(wire
-		(pts
-			(xy 255.27 20.32) (xy 255.27 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2813dedc-df9d-4c4f-bf15-18418fac1c74")
 	)
 	(wire
 		(pts
@@ -41140,16 +41096,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 20.32) (xy 266.7 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3edb0ff2-d348-4fbc-a745-4fd798754d0e")
-	)
-	(wire
-		(pts
 			(xy 90.17 96.52) (xy 96.52 96.52)
 		)
 		(stroke
@@ -41227,26 +41173,6 @@
 			(type default)
 		)
 		(uuid "442b854d-b632-4905-8879-1cfe85ccce2b")
-	)
-	(wire
-		(pts
-			(xy 255.27 29.21) (xy 255.27 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "446e7fa9-aa2e-4a6b-aed3-cc590f447407")
-	)
-	(wire
-		(pts
-			(xy 245.11 29.21) (xy 245.11 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44845177-1dd5-4de2-831a-125a385b5283")
 	)
 	(wire
 		(pts
@@ -42040,16 +41966,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 20.32) (xy 245.11 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87771a2c-76b9-4080-8144-197f10e6bac4")
-	)
-	(wire
-		(pts
 			(xy 48.26 101.6) (xy 52.07 101.6)
 		)
 		(stroke
@@ -42067,16 +41983,6 @@
 			(type default)
 		)
 		(uuid "88069406-e6a2-4fc1-8b79-673c107cc8c4")
-	)
-	(wire
-		(pts
-			(xy 233.68 20.32) (xy 233.68 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8883f67e-9a87-4543-897a-8318eb743aaa")
 	)
 	(wire
 		(pts
@@ -42147,16 +42053,6 @@
 			(type default)
 		)
 		(uuid "8d104e2b-c27f-4ffb-9ad0-275fe67252c5")
-	)
-	(wire
-		(pts
-			(xy 41.91 44.45) (xy 50.8 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d3de62f-3c74-4095-9c21-b0982c617a1a")
 	)
 	(wire
 		(pts
@@ -42237,16 +42133,6 @@
 			(type default)
 		)
 		(uuid "9530ba23-2b70-4ef3-8710-79645a05b6c3")
-	)
-	(wire
-		(pts
-			(xy 88.9 31.75) (xy 95.25 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95e49af4-42b1-4b42-9358-7eabbc827ded")
 	)
 	(wire
 		(pts
@@ -42600,16 +42486,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 59.69) (xy 44.45 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b20e7ffa-a74e-481f-b0ee-5bbbf78a208b")
-	)
-	(wire
-		(pts
 			(xy 153.67 99.06) (xy 160.02 99.06)
 		)
 		(stroke
@@ -42717,16 +42593,6 @@
 			(type default)
 		)
 		(uuid "bc2171e9-e1d0-4bd4-a641-a0333ee9ebc5")
-	)
-	(wire
-		(pts
-			(xy 41.91 46.99) (xy 50.8 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc26c72a-31c7-4e89-9e87-fb0d4707a811")
 	)
 	(wire
 		(pts
@@ -43180,16 +43046,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 29.21) (xy 233.68 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6812f5e-9955-4232-9f50-a2d017958d01")
-	)
-	(wire
-		(pts
 			(xy 88.9 39.37) (xy 104.14 39.37)
 		)
 		(stroke
@@ -43207,16 +43063,6 @@
 			(type default)
 		)
 		(uuid "e7c6be68-49b7-4b48-9cbb-c70db27e8c4f")
-	)
-	(wire
-		(pts
-			(xy 266.7 29.21) (xy 266.7 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8b23d39-47b5-4928-9a0f-2c33769bf818")
 	)
 	(wire
 		(pts
@@ -43400,16 +43246,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 41.91) (xy 50.8 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7b97408-db88-4c9b-996e-6c68831646e5")
-	)
-	(wire
-		(pts
 			(xy 223.52 132.08) (xy 223.52 129.54)
 		)
 		(stroke
@@ -43538,6 +43374,26 @@
 		)
 		(uuid "ff96c231-44fe-462d-a16a-371c0eadf866")
 	)
+	(wire
+		(pts
+			(xy 38.1 109.22) (xy 52.07 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8409579-5249-4ea5-9e1b-a7ea9f96abc3")
+	)
+	(wire
+		(pts
+			(xy 38.1 111.76) (xy 52.07 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3afea19-c026-4799-ae46-559542036a5f")
+	)
 	(label "SW0.SWDIO"
 		(at 38.1 54.61 0)
 		(effects
@@ -43608,16 +43464,6 @@
 		)
 		(uuid "24abb17b-9832-42b1-b70e-e0a71b6efa24")
 	)
-	(label "I2C4.INT1"
-		(at 266.7 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c58543e-bc0d-4c23-91b7-9ec7038c4dce")
-	)
 	(label "SW0.SWCLK"
 		(at 229.87 99.06 0)
 		(effects
@@ -43627,16 +43473,6 @@
 			(justify left bottom)
 		)
 		(uuid "3d3eccd4-ac0d-4c5a-a18d-dbb330c6915d")
-	)
-	(label "I2C4.SCK"
-		(at 233.68 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40d0f928-9f97-44fc-9d5d-f2ee2e9accdd")
 	)
 	(label "I2C2.SCK"
 		(at 170.18 182.88 180)
@@ -43657,16 +43493,6 @@
 			(justify left bottom)
 		)
 		(uuid "645bc188-9c86-4f81-a99f-2d0b535833bb")
-	)
-	(label "{I2C4}"
-		(at 276.86 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a6d1954-be47-4217-8082-8cef7f966634")
 	)
 	(label "CAN1.TX"
 		(at 195.58 24.13 0)
@@ -43808,16 +43634,6 @@
 		)
 		(uuid "cee9187b-bcde-4be6-bc09-cf105cc3490f")
 	)
-	(label "I2C4.DATA"
-		(at 245.11 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0e83e12-3795-43d6-bd23-ed20744333a6")
-	)
 	(label "SW0.SWDIO"
 		(at 250.19 127 0)
 		(effects
@@ -43827,16 +43643,6 @@
 			(justify left bottom)
 		)
 		(uuid "e314704b-d5ad-4c7a-9bde-e245a235c261")
-	)
-	(label "I2C4.INT2"
-		(at 255.27 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e80555fa-d501-40f6-9131-cc7ed97d9ea1")
 	)
 	(label "I2C2.SCK"
 		(at 92.71 46.99 0)
@@ -43914,17 +43720,6 @@
 		)
 		(uuid "08c65d23-b104-4554-8af1-7a710608a9ad")
 	)
-	(hierarchical_label "HEAT2_EN"
-		(shape output)
-		(at 95.25 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "099f279e-cdfc-4882-bad3-b97c73a93445")
-	)
 	(hierarchical_label "ReversingLamp"
 		(shape output)
 		(at 96.52 101.6 0)
@@ -43935,17 +43730,6 @@
 			(justify left)
 		)
 		(uuid "0cd5cce4-3644-4b50-98de-96f454d4f923")
-	)
-	(hierarchical_label "HEAT1_EN"
-		(shape output)
-		(at 44.45 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0e755ad7-d384-400a-8d15-bda9f27135e6")
 	)
 	(hierarchical_label "RearDirLampR"
 		(shape output)
@@ -43990,17 +43774,6 @@
 			(justify right)
 		)
 		(uuid "16811eb9-2e47-4a88-a1c6-aaea9021061b")
-	)
-	(hierarchical_label "~{USB_INT}"
-		(shape input)
-		(at 41.91 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "18b62de5-0c58-44f4-b616-a112209f0b0d")
 	)
 	(hierarchical_label "SpeedLimSW"
 		(shape input)
@@ -44508,17 +44281,6 @@
 		)
 		(uuid "9b18a81c-1a56-4e4b-894b-ff1c1544fbc3")
 	)
-	(hierarchical_label "USB_PD_ALERT"
-		(shape input)
-		(at 41.91 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9bde026c-9d73-4aa2-b8fd-09b83357b075")
-	)
 	(hierarchical_label "HEAT4_EN"
 		(shape output)
 		(at 48.26 124.46 180)
@@ -44639,17 +44401,6 @@
 			(justify left)
 		)
 		(uuid "b9c8b474-df50-4e9b-be2a-5cebf064e6ab")
-	)
-	(hierarchical_label "USB_ID"
-		(shape input)
-		(at 41.91 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bc0e4e2f-74db-4412-b0d0-f3ad7d5e34dd")
 	)
 	(hierarchical_label "FrontSEL1"
 		(shape output)
@@ -44936,6 +44687,28 @@
 			(justify right)
 		)
 		(uuid "fdd9e59c-96b9-4deb-a1e0-971010937f12")
+	)
+	(hierarchical_label "HEAT1_EN"
+		(shape output)
+		(at 38.1 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3b5f0aa-6843-4cc8-9a45-f8874320ae9e")
+	)
+	(hierarchical_label "HEAT2_EN"
+		(shape output)
+		(at 38.1 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ee667a92-3808-4c68-b8ee-76ae64948e80")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -45993,7 +45766,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0eed5793-1596-4097-9256-9279ec6e4a7e")
 		(property "Reference" "R228"
 			(at 97.536 163.576 90)
@@ -48719,89 +48492,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 233.68 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3af46a3a-8b5b-43d7-9d65-9bee25da5ab6")
-		(property "Reference" "#PWR039"
-			(at 233.68 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 233.68 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 233.68 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 233.68 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee43c428-e264-4363-ba3c-101085efe597")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "#PWR0433")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "VELION_VCU_Library:C")
 		(at 127 151.13 0)
 		(unit 1)
@@ -50363,126 +50053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "VELION_VCU_Library:R")
-		(at 266.7 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "57d56dc6-eff6-4a86-9c0a-c14b4136525a")
-		(property "Reference" "R219"
-			(at 263.906 29.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 269.494 25.908 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 264.922 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 266.7 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 266.7 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 266.7 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0603FR-072K2L"
-			(at 266.7 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "562ff431-73d2-4e10-aff4-74d6728ab1ea")
-		)
-		(pin "1"
-			(uuid "bf969711-386a-4dc2-a37c-1c279addc253")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "R219")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "R219")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "VELION_VCU_Library:C")
 		(at 109.22 181.61 0)
 		(unit 1)
@@ -51107,89 +50677,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 255.27 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65a4db98-eb4e-48ff-9905-42e3445e706e")
-		(property "Reference" "#PWR047"
-			(at 255.27 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 255.27 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 255.27 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 255.27 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f39c277-4611-4ec5-a1df-b676f734ecc9")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "#PWR0435")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 254 160.02 0)
 		(mirror y)
@@ -51438,89 +50925,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 266.7 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6c56310e-fd49-403f-8d8c-8a34742a6849")
-		(property "Reference" "#PWR054"
-			(at 266.7 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 266.7 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 266.7 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ed13df3-e500-4522-9185-9dfab36da3d5")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "#PWR0436")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -54210,126 +53614,6 @@
 		)
 	)
 	(symbol
-		(lib_id "VELION_VCU_Library:R")
-		(at 245.11 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "9a9a2cb3-0a17-4dc4-9409-d64ebc68d784")
-		(property "Reference" "R217"
-			(at 242.316 29.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 247.904 25.908 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 243.332 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 245.11 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 245.11 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 245.11 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0603FR-072K2L"
-			(at 245.11 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fe64f5d7-ba2e-4c2a-b526-6d296aa998b3")
-		)
-		(pin "1"
-			(uuid "1b473b35-c2ea-425e-a5c1-82b4e30d506e")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "R217")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "R217")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 137.16 172.72 0)
 		(unit 1)
@@ -55552,126 +54836,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
 					(reference "C270")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VELION_VCU_Library:R")
-		(at 255.27 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c0973651-2bbb-4d0f-8467-44cd5bae0638")
-		(property "Reference" "R218"
-			(at 252.476 29.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 258.064 25.908 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 253.492 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 255.27 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 255.27 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 255.27 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0603FR-072K2L"
-			(at 255.27 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "510b0239-a76d-478e-9105-3a6632eedfe1")
-		)
-		(pin "1"
-			(uuid "402f5ff7-f5ee-43d1-b47c-cabb8953c3bb")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "R218")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "R218")
 					(unit 1)
 				)
 			)
@@ -57712,89 +56876,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 245.11 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2295bc4-94ee-4eb5-a73b-81b5218e02b8")
-		(property "Reference" "#PWR043"
-			(at 245.11 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 245.11 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 245.11 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 245.11 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7ba3574-37c3-4613-b2e6-4cb158b3ec2f")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "#PWR0434")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "VELION_VCU_Library:R")
 		(at 252.73 74.93 0)
 		(unit 1)
@@ -58746,7 +57827,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "f2d90967-4362-4ff7-9108-7d405d6e0cf8")
 		(property "Reference" "R227"
 			(at 97.536 155.956 90)
@@ -58852,126 +57933,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
 					(reference "R227")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VELION_VCU_Library:R")
-		(at 233.68 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "f511f13d-7776-41ed-a107-d4420a6684e0")
-		(property "Reference" "R216"
-			(at 230.886 29.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 236.474 25.908 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 231.902 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 233.68 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 233.68 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 233.68 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0603FR-072K2L"
-			(at 233.68 25.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a5a48dac-2a60-4026-b7c9-56ba7849a79f")
-		)
-		(pin "1"
-			(uuid "8caa1407-dd30-4fb1-a697-5f4bd52af6eb")
-		)
-		(instances
-			(project "0013-0001_Robot_Controller"
-				(path "/1b60b7e7-af93-4489-a0bb-cc03a0b4ede4/fe91a227-0546-47b8-a5f9-3a63c47b690e"
-					(reference "R216")
-					(unit 1)
-				)
-			)
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/6054dbd4-b03f-4954-97ab-46ab57b5416f"
-					(reference "R216")
 					(unit 1)
 				)
 			)

@@ -6802,7 +6802,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
+		(lib_id "power:+5V")
 		(at 22.86 34.29 0)
 		(unit 1)
 		(body_style 1)
@@ -6824,7 +6824,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 22.86 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -27,17 +27,16 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | BAT54S_HJC_C7420333.pdf | BAT54S (LCSC C7420333) | D3, D14, D31, D32, D44, D45 … | LCSC |
 | 1N4148W_C81598.pdf | 1N4148W (LCSC C81598) | D4, D15, D16-D26, D33-D43 … | LCSC |
 | VND7050AJ_U3-U15.pdf | ST VND7050AJTR | U3, U5-U15 | LCSC C443997 |
-| Vishay_SMF_series_SMF13A_SMF6V0A.pdf | Vishay SMF13A / SMF6V0A | input TVS | Vishay |
+| Vishay_SMF_series_SMF13A_SMF6V0A.pdf | Vishay SMF13A / SMF6V0A | input TVS; D29, D30 (USB VBUS and +5V, 6 V since PD was dropped) | Vishay |
 | PESD2CAN_D5.pdf | Nexperia PESD2CAN | D5 | LCSC C75176 |
-| CA-IS2062_U4.pdf | Chipanalog CA-IS2062W | U4 | Chipanalog |
+| CA-IS2062W_U4.pdf | Chipanalog CA-IS2062W, SOIC-16W variant (the earlier file was the LGA "A" variant with a different pinout) | U4 | Chipanalog |
 | AQY210SX_U16.pdf | Panasonic AQY210SX | U16 | LCSC C126989 |
 | ROHM_DTC123YCA_Q1.pdf | ROHM DTC123Y (SOT-23: DTC123YCA) | Q1 | LCSC C3588669 |
 | ESDA25W_D28.pdf | ST ESDA25W | D28 | LCSC C2935152 |
-| P4SMAJ28A_D29-D30.pdf | Diotec P4SMAJ28A | D29, D30 | LCSC C3699160 |
-| STUSB4500L_IC2.pdf | ST STUSB4500LQTR | IC2 | LCSC C506650 |
 | GCT_USB4110-GF-A_J15.pdf | GCT USB4110-GF-A | J15 | GCT |
 | STL9P3LLH6_Q6-Q7.pdf | ST STL9P3LLH6 | Q6, Q7 | LCSC C2969828 |
 | USBLC6-2_U27.pdf | ST USBLC6-2P6 | U27 | LCSC C15999 |
+| YUEXIN_YX-SMD9650_BZ1.pdf | YUEXIN YX-9650 (YX-SMD9650) SMD passive buzzer: 3 Vo-p rated, 2-5 V, <= 30 mA, 2700 Hz; replaces the wrong FUET-9650B 12 V active-buzzer sheet | BZ1 | LCSC C781888 |
 | ASM330LHH_IC1.pdf | ST ASM330LHHTR | IC1 | LCSC C459826 |
 | IIS2MDC_IC5.pdf | ST IIS2MDCTR | IC5 | LCSC C2655002 |
 | BMP581_U2.pdf | Bosch BMP581 | U2 | Bosch Sensortec |
@@ -50,10 +49,11 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | Pulse PA4341.682ANLT | L12, L14 | Pulse/Mouser downloads time out for scripts: download by hand |
 | Pulse BMCA000606304R7MD1 | L13 | same |
 | Pulse BMRA000505151R0MA1 | L15, L16 | same |
+| AMS1117-3.3 (LCSC C6186), 1 A SOT-223 LDO for the USB-powered 3.3 V | U52 | LCSC serves the PDF only to browsers: download by hand |
+| Littelfuse 0452003.MRL NANO2 slow-blow 3 A 125 V (452 series sheet) | F1 | littelfuse.com blocks scripts: download by hand |
 | 100R ferrite beads | FB1-FB28 | no MPN in the schematic |
 | L_Ferrite 1210 | L3 | no MPN in the schematic |
 | ??V/0.5W diode | D27 | part not chosen yet |
-| YUEXIN YX-SMD9650 passive buzzer (LCSC C781888) | BZ1 | LCSC serves the PDF only to browsers: download by hand |
 | Phoenix Contact PCV 5/2-G-7,62 (1720576), exact-part sheet | CN1 | phoenixcontact.com blocks scripts: download by hand (family sheet is above) |
 | Phoenix Contact MCV 1,5/3-G-3,81 (1803439), exact-part sheet | J1102, J1202, J1302, J1402 | same series as the 4-pos sheet above; phoenixcontact.com blocks scripts |
 | LM339DR, MMBT5401, AO3400A, BZT52C5V1, SMF13A, STPS3H100U | U1002, Q1001-Q1002, Q1x02-Q1x03, D1001, D1x01, D1x02 | generic parts; datasheet links are in the symbol fields |
