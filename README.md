@@ -6,7 +6,7 @@
 
 ## Exports
 
-Regenerated automatically by the [export workflow](.github/workflows/export.yml) on every push to `main` that changes the design:
+Regenerated automatically by the [export workflow](.github/workflows/export.yml) on every push (any branch) that changes the design, and committed back to that branch:
 
 * [Schematic (PDF)](exports/MainBoard_schematic.pdf)
 * [Layout (PDF, one page per layer)](exports/MainBoard_layout.pdf)

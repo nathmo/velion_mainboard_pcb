@@ -1,11 +1,11 @@
 name: Export KiCad outputs
 
 # Schematic PDF, layout PDF, 3D STEP and 3D renders -> exports/
-# On main the results are committed back; on PRs they are attached as an artifact.
+# On every push the results are committed back to the pushed branch; on PRs they are attached as an artifact.
 
 on:
   push:
-    branches: [main, master]
+    branches: ['**']
     paths:
       - '**.kicad_sch'
       - '**.kicad_pcb'
