@@ -2505,14 +2505,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "053291c6-e10e-4729-a628-79b8c2abc52e")
 		(at 213.350065 171.752434 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C146"
-			(at 0 -1.68 90)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "a015f346-dada-4f0f-a646-15eb7f691bb5")
 			(effects
@@ -2522,8 +2522,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF / 150 V"
-			(at 0 1.68 90)
+		(property "Value" "4u7/100V/X7S"
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(uuid "76e706b7-35f0-41f5-aaf6-2cfcc519767e")
 			(effects
@@ -2533,7 +2533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2544,7 +2544,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 input pi filter (datasheet EMI circuit: 4.7 uF / 3.3 uH / 4.7 uF), on the 60 V battery bus"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2555,51 +2555,63 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e90e2214-dc29-4faa-b57b-bfd215074a7b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "777951db-ce0b-47a3-8c5b-2e13f4985f27")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "81c2f7b6-9ff5-4de7-a66f-c961d87ca5f3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(hide yes)
 			(uuid "bdde2b02-0ef6-4db6-9239-f58789bf1bed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f156d53-81c7-4c69-b06d-64d7751ee491")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82a81bda-0e3c-4145-9034-d3c820033134")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "MOUSER"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9087e4d-9644-49e4-9060-a0d2003f32a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier Part Number" "810-C3225X7S2A475KST"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c6081bb-43c1-4322-a0c3-59f088406d43")
 			(effects
 				(font
 					(size 1 1)
@@ -2612,7 +2624,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce872735-89d8-408c-8f64-aac13bcfb523")
+			(uuid "0f5841e1-9f18-4cb1-af55-cfbca61adf23")
 			(effects
 				(font
 					(size 1 1)
@@ -2633,18 +2645,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "957fa5ec-3ec1-42b8-a8e3-feaf6babf933")
-		)
-		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -2652,9 +2654,19 @@
 			(layer "F.SilkS")
 			(uuid "5e5e89d2-f78c-4570-aa30-255573b13fb9")
 		)
+		(fp_line
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "957fa5ec-3ec1-42b8-a8e3-feaf6babf933")
+		)
 		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2664,8 +2676,8 @@
 			(uuid "492ba286-4fa4-4223-afb2-c8e5c873d8f8")
 		)
 		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2680,31 +2692,31 @@
 			(uuid "a7146873-2082-4560-85ae-3828bb0c1743")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
+			(at -1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "Net-(U17-VIN+)")
 			(pintype "passive")
 			(uuid "8850f521-eac8-4835-ac3b-345e3a65ff1a")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
+			(at 1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "BAT-")
 			(pintype "passive")
 			(uuid "207e8dd8-9910-4c50-813a-aa2aef91b44f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6020,7 +6032,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "D*SMF*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/bfe8c32c-2457-41ec-90fd-3d3abdc11e5f")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6210,6 +6231,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
 			(net "+5V")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "81cb6d4b-261b-468e-8246-711a0ad06f8d")
 		)
 		(pad "2" smd roundrect
@@ -6218,10 +6241,12 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
 			(net "GND")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "1fcf467a-5db2-4c7d-a876-a9a030f59125")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMF.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/D_SMF.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6506,7 +6531,7 @@
 			(at -0.75 -0.25 90)
 			(size 0.3 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC5-NC-Pad11)")
+			(net "unconnected-(IC5-NC-Pad11)_2")
 			(pinfunction "NC_2")
 			(pintype "passive+no_connect")
 			(uuid "c69f2b77-cfea-4626-b041-902f675220b3")
@@ -6553,7 +6578,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(IC5-INT{slash}DRDY-Pad7)")
 			(pinfunction "INT/DRDY_7")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "b69b2956-1c13-4f1c-b774-4359248280cd")
 		)
 		(pad "8" smd rect
@@ -6587,7 +6612,7 @@
 			(at 0.25 -0.75)
 			(size 0.3 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC5-NC-Pad11)")
+			(net "unconnected-(IC5-NC-Pad11)_1")
 			(pinfunction "NC_11")
 			(pintype "passive+no_connect")
 			(uuid "22229d50-b844-43b5-909f-f4b3b2b55786")
@@ -10059,7 +10084,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U7-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "487f5114-d96a-40b9-9bd4-f9f56bf6f8a9")
 		)
 		(pad "2" smd roundrect
@@ -10069,7 +10094,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "8baea36c-bdde-4512-a96f-2fbc6afbbe5f")
 		)
 		(pad "3" smd roundrect
@@ -10079,7 +10104,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U7-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "23d481ad-03e5-4705-b1bb-04cb0887726d")
 		)
 		(pad "4" smd roundrect
@@ -10089,7 +10114,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "dd68d1e5-271f-4474-816f-336e9b77c38f")
 		)
 		(pad "5" smd roundrect
@@ -10099,7 +10124,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "37b0a720-1efd-43a8-b766-0a0198c0d46f")
 		)
 		(pad "6" smd roundrect
@@ -10109,7 +10134,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "a2e39bb8-ff3f-45a9-915f-06598aa6817c")
 		)
 		(pad "7" smd roundrect
@@ -10119,7 +10144,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "a6ad579e-723e-411c-bd02-f9ab18444589")
 		)
 		(pad "8" smd roundrect
@@ -10129,7 +10154,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U7-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "0b2e35d6-2f88-4f5f-b394-a6b3a294aa52")
 		)
 		(pad "9" smd roundrect
@@ -10139,7 +10164,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/Reserved3OUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f4bd8079-a419-43fe-ac8c-214970f8407a")
 		)
 		(pad "10" smd roundrect
@@ -10149,7 +10174,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/Reserved3OUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "59d8652d-1320-4060-8ce9-02b6c1e0c3ae")
 		)
 		(pad "11" smd roundrect
@@ -10159,7 +10184,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/Reserved3OUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "87c34f59-d8a6-4e32-9a1b-ad1941c9c17a")
 		)
 		(pad "12" smd roundrect
@@ -10169,7 +10194,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/Reserved3OUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "df370b17-6416-49d0-9bf7-740a167127c9")
 		)
 		(pad "13" smd roundrect
@@ -10179,7 +10204,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/AudibleWarnOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "6105cb56-2dc7-4c59-b46f-3e57a716d2f9")
 		)
 		(pad "14" smd roundrect
@@ -10189,7 +10214,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/AudibleWarnOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "065730a9-34dc-44c4-9f80-a541f5ed00b8")
 		)
 		(pad "15" smd roundrect
@@ -10199,7 +10224,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/AudibleWarnOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "0cfb3c6e-4648-4715-8a2b-f85949eab521")
 		)
 		(pad "16" smd roundrect
@@ -10209,7 +10234,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/AudibleWarnOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "09f53cfc-b7b1-41ba-b8db-caf5745dd003")
 		)
 		(pad "17" smd rect
@@ -10219,7 +10244,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "e66c2df2-6edb-41ad-b091-7e1adbd91755")
 		)
@@ -12109,7 +12134,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "7975db7f-7612-4f8e-bdd5-3c1e93699f67")
 		)
 		(pad "2" smd roundrect
@@ -12119,7 +12144,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "4df3330a-7255-4980-b2b1-f36d857339fa")
 		)
 		(pad "3" smd roundrect
@@ -12129,7 +12154,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "18b4d91d-9ba8-494a-8fb0-f1d776ecdd36")
 		)
 		(pad "4" smd roundrect
@@ -12139,7 +12164,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "59be8e0e-6315-4879-93b7-bdbf3d1efa22")
 		)
 		(pad "5" smd roundrect
@@ -12149,7 +12174,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "456f4a9d-50e0-4556-ba3f-8c1ed3d722b1")
 		)
 		(pad "6" smd roundrect
@@ -12159,7 +12184,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "cd48ce6b-022c-406e-93d1-01664d0554bf")
 		)
 		(pad "7" smd roundrect
@@ -12169,7 +12194,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "5d336708-b0cf-47a1-a180-96a7eea8c18c")
 		)
 		(pad "8" smd roundrect
@@ -12179,7 +12204,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "d0c15265-fa4c-446b-a042-c0061bbba459")
 		)
 		(pad "9" smd roundrect
@@ -12189,7 +12214,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampRightOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "03666c01-f0a5-40cd-afab-dcb6cb9488e9")
 		)
 		(pad "10" smd roundrect
@@ -12199,7 +12224,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampRightOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f0e20460-236f-450c-9eea-eea5318f2edc")
 		)
 		(pad "11" smd roundrect
@@ -12209,7 +12234,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampRightOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8555adc1-bd8c-44fc-a546-8cd98cb8b0c9")
 		)
 		(pad "12" smd roundrect
@@ -12219,7 +12244,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampRightOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5a0e9403-3284-477e-834d-5271d94abba8")
 		)
 		(pad "13" smd roundrect
@@ -12229,7 +12254,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontPosLampOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "98bb592e-10d0-44dc-81a4-bd3cf2621189")
 		)
 		(pad "14" smd roundrect
@@ -12239,7 +12264,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontPosLampOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "0e1302e9-8356-4908-9891-a2a0c3c8c133")
 		)
 		(pad "15" smd roundrect
@@ -12249,7 +12274,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontPosLampOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "cf381c0c-f74e-4a43-a38f-fc9d4125aed8")
 		)
 		(pad "16" smd roundrect
@@ -12259,7 +12284,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontPosLampOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e0f319da-b960-402d-80ac-6ea9cf42cf13")
 		)
 		(pad "17" smd rect
@@ -12269,7 +12294,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "1a18f48d-b1f7-435e-ba24-616c0827c615")
 		)
@@ -12975,7 +13000,7 @@
 			(uuid "32b022e4-7c4c-487d-80bc-c1f6172a7d9f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14050,7 +14075,7 @@
 			(uuid "22136f15-bf7a-40ff-994e-6090a49512ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/D_SMC.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18673,7 +18698,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "0486e515-258a-4683-a05e-de789380320a")
 		)
 		(pad "2" smd roundrect
@@ -18683,7 +18708,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "1db440ab-feb3-4370-a986-b48c858b6a3d")
 		)
 		(pad "3" smd roundrect
@@ -18693,7 +18718,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e72de60d-9fa9-444f-9620-5b5a912c1d1f")
 		)
 		(pad "4" smd roundrect
@@ -18703,7 +18728,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5d2283c0-9ffc-41c9-9672-141791f24e35")
 		)
 		(pad "5" smd roundrect
@@ -18713,7 +18738,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e4cb60ec-2d05-400e-b276-50748e490d42")
 		)
 		(pad "6" smd roundrect
@@ -18723,7 +18748,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "3581d8d5-6bfe-435b-9a42-fe0dd8624d7b")
 		)
 		(pad "7" smd roundrect
@@ -18733,7 +18758,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "02680c81-143a-4012-a000-42e3f5cf56cf")
 		)
 		(pad "8" smd roundrect
@@ -18743,7 +18768,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "169de4a4-0e7d-4fcd-bb28-10c447adfa17")
 		)
 		(pad "9" smd roundrect
@@ -18753,7 +18778,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/StopLampOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "13abdc3e-0d3f-49d2-a811-1c927b85c9aa")
 		)
 		(pad "10" smd roundrect
@@ -18763,7 +18788,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/StopLampOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a1b0a9ce-a09c-46f4-8a7b-7eb43e295a64")
 		)
 		(pad "11" smd roundrect
@@ -18773,7 +18798,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/StopLampOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "3033b3fd-de84-4882-be37-186ccac156f0")
 		)
 		(pad "12" smd roundrect
@@ -18783,7 +18808,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/StopLampOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8de70b71-9e1d-486e-8b2c-6ce89b12b862")
 		)
 		(pad "13" smd roundrect
@@ -18793,7 +18818,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampLeftOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "3012a998-bf00-487f-9005-2c4d642da348")
 		)
 		(pad "14" smd roundrect
@@ -18803,7 +18828,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampLeftOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "2dbdd836-50cd-450b-8ce2-58ea5c3b8b18")
 		)
 		(pad "15" smd roundrect
@@ -18813,7 +18838,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampLeftOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a97b38f2-cdd1-417f-8391-846581dc2f0e")
 		)
 		(pad "16" smd roundrect
@@ -18823,7 +18848,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampLeftOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "85ae0337-d095-41f3-babc-46225f528dfe")
 		)
 		(pad "17" smd rect
@@ -18833,7 +18858,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "4de28f49-76b6-4ffe-984c-04bbddc407b2")
 		)
@@ -19262,7 +19287,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*Fuse*")
 		(path "/87121994-529e-421f-a43f-697fe82c7890/8eecf841-8725-4e8e-996c-96b3da8615a9")
+		(sheetname "/InputPowerCircuits/")
+		(sheetfile "InputPower.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19414,6 +19448,7 @@
 			(size 2.91 2.911)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/BAT+")
+			(pintype "passive")
 			(uuid "4dbeede0-0795-4bf0-9142-f4b0eca4a157")
 		)
 		(pad "2" smd rect
@@ -19421,6 +19456,7 @@
 			(size 2.91 2.911)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C145-Pad1)")
+			(pintype "passive")
 			(uuid "6498ba47-1aff-43a9-81da-c42ec1b81d19")
 		)
 		(embedded_fonts no)
@@ -21324,7 +21360,7 @@
 			(roundrect_rratio 0.138889)
 			(net "/CAN_L")
 			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "ece3c41d-3039-49b1-9363-228775844d29")
 		)
 		(pad "2" thru_hole oval
@@ -21335,7 +21371,7 @@
 			(remove_unused_layers no)
 			(net "/CAN_H")
 			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8278f9ce-8e01-4ffa-a140-e6f223679e8e")
 		)
 		(pad "3" thru_hole oval
@@ -21346,7 +21382,7 @@
 			(remove_unused_layers no)
 			(net "/CAN_SHIELD")
 			(pinfunction "3_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "69a20908-5cb4-484e-b330-01dacf46e2a5")
 		)
 		(pad "4" thru_hole oval
@@ -21357,7 +21393,7 @@
 			(remove_unused_layers no)
 			(net "GND1")
 			(pinfunction "4_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a5a29733-f9d2-4b76-a4af-c942b4e233bc")
 		)
 		(pad "5" thru_hole oval
@@ -21368,7 +21404,7 @@
 			(remove_unused_layers no)
 			(net "/POWER")
 			(pinfunction "5_5")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "08a732aa-5934-46e2-96d3-cfda811611f2")
 		)
 		(pad "6" thru_hole oval
@@ -21379,7 +21415,7 @@
 			(remove_unused_layers no)
 			(net "/KEY")
 			(pinfunction "6_6")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "080a7a0f-3857-4fbe-bc63-28ed5ac448fe")
 		)
 		(pad "7" thru_hole oval
@@ -21390,7 +21426,7 @@
 			(remove_unused_layers no)
 			(net "/POWER_GND")
 			(pinfunction "7_7")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "2ec673f8-8145-49f0-8e2c-c16a2ef2ca3b")
 		)
 		(embedded_fonts no)
@@ -25367,7 +25403,7 @@
 			(uuid "451e38d4-3da8-4ea1-ad27-0a1392dd6887")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26747,7 +26783,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "10e48c94-c9df-4a27-b25f-2d70bd66d47d")
 		)
 		(pad "2" smd roundrect
@@ -26757,7 +26793,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "3013c0d4-b88b-4143-824d-e411632be59e")
 		)
 		(pad "3" smd roundrect
@@ -26767,7 +26803,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontSense")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "b57c824f-4fd1-435d-b75f-07ed7e8bbcf0")
 		)
 		(embedded_fonts no)
@@ -28541,7 +28577,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U5-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "78c25aa5-3120-4061-be0b-46833da7ebf4")
 		)
 		(pad "2" smd roundrect
@@ -28551,7 +28587,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "34f1088f-9844-422c-a122-f6a78c2ae610")
 		)
 		(pad "3" smd roundrect
@@ -28561,7 +28597,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U5-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "66bd22a9-7059-4815-b8d9-db480b2046e5")
 		)
 		(pad "4" smd roundrect
@@ -28571,7 +28607,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "3273456b-c217-4969-a5f2-9f3d05c717c6")
 		)
 		(pad "5" smd roundrect
@@ -28581,7 +28617,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "d7847728-21e4-4e05-931d-e931d3d36667")
 		)
 		(pad "6" smd roundrect
@@ -28591,7 +28627,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "f805013a-b6a3-4eed-921d-d6d24e590ef3")
 		)
 		(pad "7" smd roundrect
@@ -28601,7 +28637,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "8dced441-ec54-4e04-9d38-136e28497d42")
 		)
 		(pad "8" smd roundrect
@@ -28611,7 +28647,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U5-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "49b95d1a-e731-4f19-a59d-3ff7d1759057")
 		)
 		(pad "9" smd roundrect
@@ -28621,7 +28657,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/PassingBeamLampOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "2d703a37-9690-46de-b955-bdf189f6fa4d")
 		)
 		(pad "10" smd roundrect
@@ -28631,7 +28667,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/PassingBeamLampOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e3b309d3-2ed7-4f7c-b169-3d2e6ed3e933")
 		)
 		(pad "11" smd roundrect
@@ -28641,7 +28677,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/PassingBeamLampOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e46cc39c-2145-4b61-86c5-e1ab04e20da7")
 		)
 		(pad "12" smd roundrect
@@ -28651,7 +28687,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/PassingBeamLampOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "c0c30591-df7e-43a7-b3b7-c32692608375")
 		)
 		(pad "13" smd roundrect
@@ -28661,7 +28697,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampLeftOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4305a7be-8964-4ee6-8abe-b7539efe33f2")
 		)
 		(pad "14" smd roundrect
@@ -28671,7 +28707,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampLeftOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a853a5ef-2d97-4a3b-a0b5-2bf3f6e0a595")
 		)
 		(pad "15" smd roundrect
@@ -28681,7 +28717,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampLeftOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "86033712-f543-4447-99bf-d64c22c4e2a9")
 		)
 		(pad "16" smd roundrect
@@ -28691,7 +28727,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/FrontDirLampLeftOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5bfb0876-195d-4e47-a28b-eaaa7ea374b9")
 		)
 		(pad "17" smd rect
@@ -28701,7 +28737,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "441576f3-3f1b-4083-8b2b-38dc96a35bef")
 		)
@@ -29733,7 +29769,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4ccd843a-0246-4067-8dae-01d7511b746b")
 		)
 		(pad "2" smd roundrect
@@ -29743,7 +29779,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f5523569-7615-4cd5-a139-a580792afd99")
 		)
 		(pad "3" smd roundrect
@@ -29753,7 +29789,7 @@
 			(roundrect_rratio 0.25)
 			(net "/HumanInterfaceCircuitsII/REGEN_AN")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e3c8b6a2-80ac-4fed-9f0c-de7abe4149ee")
 		)
 		(embedded_fonts no)
@@ -33625,7 +33661,7 @@
 			(uuid "5de1a92f-aa3b-4777-aaf5-daa99b8bd6cb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43741,7 +43777,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f02d90d7-77a5-4822-b17d-46b6df7e8b5e")
 		)
 		(pad "2" smd roundrect
@@ -43751,7 +43787,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4b5ea266-7c37-4ae6-86bc-c4f5bcd17ec0")
 		)
 		(pad "3" smd roundrect
@@ -43761,7 +43797,7 @@
 			(roundrect_rratio 0.25)
 			(net "/MCU/SideSense")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "61c98fed-8c4b-465a-9728-25b8011683fb")
 		)
 		(embedded_fonts no)
@@ -47387,7 +47423,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "32d25a16-5134-47e5-8911-e6229bc33e40")
 		)
 		(pad "2" smd roundrect
@@ -47397,7 +47433,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "45a47ff2-94c4-4976-8409-73bce75e601f")
 		)
 		(pad "3" smd roundrect
@@ -47407,7 +47443,7 @@
 			(roundrect_rratio 0.25)
 			(net "/MCU/AUX_AN")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8452cc68-4392-485d-aa71-d9da4333defb")
 		)
 		(embedded_fonts no)
@@ -48103,7 +48139,7 @@
 			(uuid "7970e8fc-2c51-43e7-9d20-db7bf5225de0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48235,7 +48271,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved3")
+			(net "Reserved3")
 			(pintype "passive")
 			(uuid "6fcb5866-cc4d-4010-be8b-4fedaea1fd16")
 		)
@@ -49660,7 +49696,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved2")
+			(net "Reserved2")
 			(pintype "passive")
 			(uuid "0c41fdb8-8140-4a79-b7f7-cb5e94d8add8")
 		)
@@ -50202,7 +50238,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "4c3aabf1-713c-4302-a2ab-785e72497f02")
 		)
 		(pad "2" smd roundrect
@@ -50212,7 +50248,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "16be3f50-486a-4658-97fa-2e0fd2a7d49e")
 		)
 		(pad "3" smd roundrect
@@ -50222,7 +50258,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "02294783-44a2-4d44-b966-2c4930619cb3")
 		)
 		(pad "4" smd roundrect
@@ -50232,7 +50268,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "823101dc-b4d5-4999-af91-99be72d74a73")
 		)
 		(pad "5" smd roundrect
@@ -50242,7 +50278,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "37ff530e-6283-4650-b5ad-21d0c0b306c8")
 		)
 		(pad "6" smd roundrect
@@ -50252,7 +50288,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "3e4733f1-c6b7-46b7-abf5-27bdf7bc7a28")
 		)
 		(pad "7" smd roundrect
@@ -50262,7 +50298,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "2e8bcb47-e84e-4373-adfd-57031f2f8cfc")
 		)
 		(pad "8" smd roundrect
@@ -50272,7 +50308,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "8f5f48c9-6c92-4f36-a12c-1811b576fc91")
 		)
 		(pad "9" smd roundrect
@@ -50282,7 +50318,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DaytimeLampOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "46bc3026-abf5-47cf-81c1-f4eaa25d3470")
 		)
 		(pad "10" smd roundrect
@@ -50292,7 +50328,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DaytimeLampOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "da7a46c2-7d11-49fb-95f8-b9ddf68f713f")
 		)
 		(pad "11" smd roundrect
@@ -50302,7 +50338,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DaytimeLampOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "64b946f3-83e9-46bb-9b92-7390e372d295")
 		)
 		(pad "12" smd roundrect
@@ -50312,7 +50348,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DaytimeLampOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "b22be0a4-25f8-4225-81e6-ccec7ff0f220")
 		)
 		(pad "13" smd roundrect
@@ -50322,7 +50358,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DrivingBeamLampOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "090708b9-dc72-422d-8b71-a9fc6010c0cb")
 		)
 		(pad "14" smd roundrect
@@ -50332,7 +50368,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DrivingBeamLampOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "d2c5b07f-7719-46dc-b0cb-4001c57b7034")
 		)
 		(pad "15" smd roundrect
@@ -50342,7 +50378,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DrivingBeamLampOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "77cb92ee-a5c6-4a81-a4c8-c6c02ea4428a")
 		)
 		(pad "16" smd roundrect
@@ -50352,7 +50388,7 @@
 			(roundrect_rratio 0.25)
 			(net "/FrontLightsControl/DrivingBeamLampOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5c0182dc-9c24-4ffc-af56-d1ed3787fee0")
 		)
 		(pad "17" smd rect
@@ -50362,7 +50398,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "c9e66228-f7b8-408e-b9b7-c9c8f639a709")
 		)
@@ -50908,7 +50944,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U12-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "542032e2-a972-413b-93ab-f6bbbe53b507")
 		)
 		(pad "2" smd roundrect
@@ -50918,7 +50954,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "0dbcb0d8-3708-4193-bb55-4214a58ec55f")
 		)
 		(pad "3" smd roundrect
@@ -50928,7 +50964,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U12-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "b3d6e9cc-6b7b-42e9-a6b4-2a9823afc0cc")
 		)
 		(pad "4" smd roundrect
@@ -50938,7 +50974,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "ac483699-6c08-4f81-8300-4996fcc3a889")
 		)
 		(pad "5" smd roundrect
@@ -50948,7 +50984,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "96ddaa30-8c29-4d79-b689-3a26920b9759")
 		)
 		(pad "6" smd roundrect
@@ -50958,7 +50994,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "9550363b-7605-46f6-8a58-cce9af5b8e31")
 		)
 		(pad "7" smd roundrect
@@ -50968,7 +51004,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "4e2d118b-7dd3-4603-945f-e36acf15f985")
 		)
 		(pad "8" smd roundrect
@@ -50978,7 +51014,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U12-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "bd3a3e45-c05b-4b7e-b900-96a35382e6c1")
 		)
 		(pad "9" smd roundrect
@@ -50988,7 +51024,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Rezerved1OUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "04713277-f5bf-4cff-93ac-6d022df80b76")
 		)
 		(pad "10" smd roundrect
@@ -50998,7 +51034,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Rezerved1OUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "d4b3d20e-f146-49b6-b808-8be11652570b")
 		)
 		(pad "11" smd roundrect
@@ -51008,7 +51044,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Rezerved1OUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "246f41d9-130a-474c-a688-1b89130bc66b")
 		)
 		(pad "12" smd roundrect
@@ -51018,7 +51054,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Rezerved1OUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "499f07eb-77d0-414c-b9dd-2acd3e46df78")
 		)
 		(pad "13" smd roundrect
@@ -51028,7 +51064,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/ReversingLampOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "291425d1-8951-48d7-a80e-b2b3e3e71994")
 		)
 		(pad "14" smd roundrect
@@ -51038,7 +51074,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/ReversingLampOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a6532b1b-ff78-4fc5-b934-27593ca113b8")
 		)
 		(pad "15" smd roundrect
@@ -51048,7 +51084,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/ReversingLampOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "c946b80f-131b-4dee-8096-e8314324017d")
 		)
 		(pad "16" smd roundrect
@@ -51058,7 +51094,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/ReversingLampOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "6d25f8e7-5c4a-4d59-8b4b-13b0f80216b9")
 		)
 		(pad "17" smd rect
@@ -51068,7 +51104,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "4f0bc25a-fe91-4621-bcef-e062fc491820")
 		)
@@ -55021,7 +55057,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U8-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "81b952cc-db63-44b5-8a9d-0c7dbe3d6b94")
 		)
 		(pad "2" smd roundrect
@@ -55031,7 +55067,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "c3a3b4fe-75ee-4ba0-b3ab-c000bed9460b")
 		)
 		(pad "3" smd roundrect
@@ -55041,7 +55077,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U8-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "949df4a9-1a5b-4ce4-89c9-e89c34892a96")
 		)
 		(pad "4" smd roundrect
@@ -55051,7 +55087,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "ab5d3800-e2d0-4017-9aad-ba80cef1c157")
 		)
 		(pad "5" smd roundrect
@@ -55061,7 +55097,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "6944738b-24ab-4a5c-84b6-e72ec1dd6e5f")
 		)
 		(pad "6" smd roundrect
@@ -55071,7 +55107,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e17b8f8d-d88f-441b-a899-b639ffd4fa93")
 		)
 		(pad "7" smd roundrect
@@ -55081,7 +55117,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "1b943f9b-3aa4-4eb2-b09b-d0a848af30b2")
 		)
 		(pad "8" smd roundrect
@@ -55091,7 +55127,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U8-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "45a19c24-a60d-4e18-b34a-8366b8420a58")
 		)
 		(pad "9" smd roundrect
@@ -55101,7 +55137,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampRightOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "790fbf42-4e91-4b90-886b-e01b5f834552")
 		)
 		(pad "10" smd roundrect
@@ -55111,7 +55147,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampRightOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4f529201-e5ea-4571-8e33-324c5da7b25d")
 		)
 		(pad "11" smd roundrect
@@ -55121,7 +55157,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampRightOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8528869c-e46d-4d86-91aa-e1809ee3c1f2")
 		)
 		(pad "12" smd roundrect
@@ -55131,7 +55167,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampRightOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8b031969-ad48-497d-9b26-15403eb25f5e")
 		)
 		(pad "13" smd roundrect
@@ -55141,7 +55177,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampRightOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "25673544-c953-42f3-bc0b-6465c3c7eb14")
 		)
 		(pad "14" smd roundrect
@@ -55151,7 +55187,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampRightOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "72979c16-677a-4e9c-8ec0-ee074cb322e6")
 		)
 		(pad "15" smd roundrect
@@ -55161,7 +55197,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampRightOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8d0ed407-02b9-422c-a7b1-d6975a97056f")
 		)
 		(pad "16" smd roundrect
@@ -55171,7 +55207,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampRightOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "99b0d889-67ff-41b0-b390-3337b9c3da32")
 		)
 		(pad "17" smd rect
@@ -55181,7 +55217,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "9e0580e8-fd10-4130-a1a7-f064cdd70b74")
 		)
@@ -55811,7 +55847,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/1bd4c6da-81f7-45bc-b43b-e905e3225cdd")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55873,6 +55918,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_PD/CC1_USB")
+			(pintype "passive")
 			(uuid "38e49f6a-108b-4294-b51c-d5fc84e93fee")
 		)
 		(pad "2" smd roundrect
@@ -55881,10 +55927,11 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "b40bf082-925d-4be2-902c-5b751384ef30")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56934,7 +56981,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "14" "13" "12" "4" "9" "6" "7" "8" "5" "2" "3" "10" "11")
+				(pins "1" "14" "13" "12" "4" "9" "6" "7" "8" "5" "2" "3" "11" "10")
 			)
 		)
 		(attr smd)
@@ -57085,7 +57132,7 @@
 			(at -1.163 -0.25 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC1-RES_1-Pad2)")
+			(net "GND")
 			(pinfunction "RES_1_2")
 			(pintype "passive")
 			(uuid "d677befb-4578-4ee9-8ec5-fff5c4c02b18")
@@ -57094,7 +57141,7 @@
 			(at -1.163 0.25 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC1-RES_2-Pad3)")
+			(net "GND")
 			(pinfunction "RES_2_3")
 			(pintype "passive")
 			(uuid "56468591-7115-409e-839c-bf85453783f6")
@@ -57103,9 +57150,9 @@
 			(at -1.163 0.75 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/IMU/~{INT_ACC}")
+			(net "unconnected-(IC1-INT1-Pad4)")
 			(pinfunction "INT1_4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "dce7f7d0-ec7f-4452-8d69-9259a27b56b4")
 		)
 		(pad "5" smd rect
@@ -57148,7 +57195,7 @@
 			(at 1.163 0.25 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC1-INT2-Pad9)")
+			(net "/IMU/~{INT_ACC}")
 			(pinfunction "INT2_9")
 			(pintype "passive")
 			(uuid "4c0cd5be-9342-4b38-982f-3d1dc1f45ce7")
@@ -57157,18 +57204,18 @@
 			(at 1.163 -0.25 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(IC1-NC_1)")
+			(net "unconnected-(IC1-NC_1-Pad10)")
 			(pinfunction "NC_1_10")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "65ecbe87-1efd-45ba-8251-f1c96cf95703")
 		)
 		(pad "11" smd rect
 			(at 1.163 -0.75 180)
 			(size 0.25 0.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(IC1-NC_1)")
+			(net "unconnected-(IC1-NC_2-Pad11)")
 			(pinfunction "NC_2_11")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "ce26c8b7-fbd7-4c24-9ccd-11c177dc4db9")
 		)
 		(pad "12" smd rect
@@ -67617,7 +67664,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "D*SMF*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/ec90cae7-3ec5-44c3-bdae-6168a37b9b0b")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -67807,6 +67863,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
 			(net "/USB_PD/VBUS_USB")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "d0f1a1fa-eb2a-462d-8c6f-ceb60c42f25f")
 		)
 		(pad "2" smd roundrect
@@ -67815,10 +67873,12 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
 			(net "GND")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "103efa95-744f-465a-bd27-d65d7bd2eb7f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMF.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/D_SMF.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -68096,7 +68156,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved1")
+			(net "Reserved1")
 			(pintype "passive")
 			(uuid "70543957-8ab2-48f1-85b3-adffdf703ba1")
 		)
@@ -68536,7 +68596,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/13793c94-68ce-4638-aac7-cf5a14345004")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68598,6 +68667,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_PD/VBUS_USB")
+			(pintype "passive")
 			(uuid "a38404f1-401b-4b8c-8e0a-c48ffb65677d")
 		)
 		(pad "2" smd roundrect
@@ -68606,10 +68676,11 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "87ce0855-cf07-43e6-97fd-67eb7edf4cc5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69486,7 +69557,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/PWRM-TH_4P-L11.6-W6.0-P2.54.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.25 10.4)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71528,7 +71599,7 @@
 			(uuid "20b8bcda-a0cc-4248-abf2-0ec4138a7ece")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77218,7 +77289,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/ccf970f3-af97-49eb-af93-a28af2fb69aa")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77408,6 +77488,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "+3.3V")
+			(pinfunction "K_1")
+			(pintype "passive")
 			(uuid "2f9298eb-35a0-4f49-9612-052d6df35e04")
 		)
 		(pad "2" smd roundrect
@@ -77416,6 +77498,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "Net-(D73-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
 			(uuid "dc7c71e5-0521-4dfd-8940-97bcd26af857")
 		)
 		(embedded_fonts no)
@@ -82532,9 +82616,9 @@
 			(at 1.27 -0.635)
 			(size 0.7874 0.7874)
 			(layers "F.Cu" "F.Mask")
-			(net "/MCU/SW0.SWO")
+			(net "unconnected-(J4-Pin_6-Pad6)")
 			(pinfunction "Pin_6_6")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d9298280-6694-45d6-b820-b28e1f65c3b0")
 		)
 		(zone
@@ -83089,7 +83173,7 @@
 			(uuid "1023cebf-1301-4465-8399-37556fc09a77")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -83501,7 +83585,7 @@
 				)
 			)
 		)
-		(property "Value" "3u3H/5A"
+		(property "Value" "6u8/5A"
 			(at 0 4.95 0)
 			(layer "F.Fab")
 			(uuid "7d4dfc58-7700-4626-9f25-d2dec9cd40ab")
@@ -84390,7 +84474,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/ed3bee16-5b0f-4f76-aa6b-84bf353ef1c1")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -84452,6 +84545,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D73-A)")
+			(pintype "passive")
 			(uuid "beb8f221-1011-403f-b20f-03d7e6585b87")
 		)
 		(pad "2" smd roundrect
@@ -84460,10 +84554,11 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "9ac3d4ed-20f0-4daf-a485-4a40542a4210")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84680,7 +84775,7 @@
 			(size 1 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(Y6-Pad2)")
+			(net "Net-(U1D-PC14)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "5f603901-1449-41fc-9a74-6b644c6bae8c")
@@ -90914,7 +91009,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U9-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "8d985c52-4d70-4257-b491-6b10b762e5b4")
 		)
 		(pad "2" smd roundrect
@@ -90924,7 +91019,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "d1937b61-ca71-46bc-ad1e-d45eddf8af24")
 		)
 		(pad "3" smd roundrect
@@ -90934,7 +91029,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U9-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "2626d62f-6cf8-4404-8c9d-782e58a65596")
 		)
 		(pad "4" smd roundrect
@@ -90944,7 +91039,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "9e0cd3d5-c641-47fa-937e-5fe4c1991407")
 		)
 		(pad "5" smd roundrect
@@ -90954,7 +91049,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e8e3e5b3-3538-42e8-923c-c90b76ec117f")
 		)
 		(pad "6" smd roundrect
@@ -90964,7 +91059,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "7b9a10f8-cc37-4f3a-9717-dfd941e24144")
 		)
 		(pad "7" smd roundrect
@@ -90974,7 +91069,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "a2bb6726-0f46-403a-a719-c85fb6dadd16")
 		)
 		(pad "8" smd roundrect
@@ -90984,7 +91079,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U9-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e1fcd4e0-c7a8-4f02-83b2-21e20c0fec51")
 		)
 		(pad "9" smd roundrect
@@ -90994,7 +91089,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampRightOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "40b518d9-8739-407b-ad06-052ca7ff2286")
 		)
 		(pad "10" smd roundrect
@@ -91004,7 +91099,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampRightOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "487ee14a-45ed-4341-92db-1fcd8b363244")
 		)
 		(pad "11" smd roundrect
@@ -91014,7 +91109,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampRightOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "ba544fb2-36f0-41fd-a8e1-5d87cf08ca53")
 		)
 		(pad "12" smd roundrect
@@ -91024,7 +91119,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearDirLampRightOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "df077227-f575-49fa-95db-1b2b016a0ab7")
 		)
 		(pad "13" smd roundrect
@@ -91034,7 +91129,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/CargoCompLampOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "24ddde5e-f537-407c-bae5-496ec94e7df1")
 		)
 		(pad "14" smd roundrect
@@ -91044,7 +91139,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/CargoCompLampOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "b05b411b-53b2-419f-bf7f-43e145963cf6")
 		)
 		(pad "15" smd roundrect
@@ -91054,7 +91149,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/CargoCompLampOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "89624f02-5f61-4e01-bac8-c9cebd186b0c")
 		)
 		(pad "16" smd roundrect
@@ -91064,7 +91159,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/CargoCompLampOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e3a3e2d3-0257-43bf-ae0c-af00e4bcf242")
 		)
 		(pad "17" smd rect
@@ -91074,7 +91169,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "80d8d438-9ce0-4dac-9bc0-3cd79fecd4df")
 		)
@@ -92364,7 +92459,7 @@
 			(uuid "3d8bea20-8966-4daa-bd17-a1be641ca328")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -93211,7 +93306,7 @@
 			(uuid "d4a092f4-274d-41e9-99a3-860cd997f725")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -93742,7 +93837,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/a0622b75-9c92-4892-8760-0e82c5e8aab9")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -93804,6 +93908,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_PD/CC2_USB")
+			(pintype "passive")
 			(uuid "dd27f68b-90e2-4294-ac79-46c5510e1841")
 		)
 		(pad "2" smd roundrect
@@ -93812,10 +93917,11 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "09a4e492-bd8b-418f-993d-7717b0221f12")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94478,7 +94584,7 @@
 			(uuid "f975c9e6-c18c-4e97-9121-2462276d4a2e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96578,7 +96684,7 @@
 			(uuid "5e5a2baa-b39d-4a5c-b743-2fd3fa34db59")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98135,7 +98241,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U14-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "6de615d7-bb58-42e4-b197-39a17860d283")
 		)
 		(pad "2" smd roundrect
@@ -98145,7 +98251,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "9781c53f-13d6-4650-9f48-19f6ed36e2c2")
 		)
 		(pad "3" smd roundrect
@@ -98155,7 +98261,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U14-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "965a5b45-c942-4e96-8ed6-d1a3beaac70f")
 		)
 		(pad "4" smd roundrect
@@ -98165,7 +98271,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "6b9cfc16-fcfe-4ee7-a94b-de5f58ea6c9f")
 		)
 		(pad "5" smd roundrect
@@ -98175,7 +98281,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "f81bfc9b-44bd-477c-b929-b9c29c386c41")
 		)
 		(pad "6" smd roundrect
@@ -98185,7 +98291,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "ed14102a-9da6-4bd4-9c4a-870817195a11")
 		)
 		(pad "7" smd roundrect
@@ -98195,7 +98301,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "22ad0c05-52d0-4d68-a210-2dde7fb5c31b")
 		)
 		(pad "8" smd roundrect
@@ -98205,7 +98311,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U14-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e8a736d2-c61f-45a0-ac23-20e62c95d68f")
 		)
 		(pad "9" smd roundrect
@@ -98215,7 +98321,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndRightOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "16dc9a27-ec3e-41aa-8752-e6aaa4af6c9a")
 		)
 		(pad "10" smd roundrect
@@ -98225,7 +98331,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndRightOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "b9017f8e-75c7-4359-a093-c1424b0c1cc5")
 		)
 		(pad "11" smd roundrect
@@ -98235,7 +98341,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndRightOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "c9247f35-3fc2-4023-93f8-59bd056f0781")
 		)
 		(pad "12" smd roundrect
@@ -98245,7 +98351,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndRightOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "cee3f1db-084c-4253-b559-52587b289951")
 		)
 		(pad "13" smd roundrect
@@ -98255,7 +98361,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DrivingBeamOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "9e0d09c0-be3f-4574-9e7a-078d28e309ac")
 		)
 		(pad "14" smd roundrect
@@ -98265,7 +98371,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DrivingBeamOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a4f9a872-c6fc-4564-a9ec-30900d3cf536")
 		)
 		(pad "15" smd roundrect
@@ -98275,7 +98381,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DrivingBeamOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "fbeebd96-80a4-460f-850f-65d6cf034f2e")
 		)
 		(pad "16" smd roundrect
@@ -98285,7 +98391,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DrivingBeamOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "eebea52b-ddf4-4719-8140-ddf4fb1cea24")
 		)
 		(pad "17" smd rect
@@ -98295,7 +98401,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "e26cb721-dee9-428e-86ff-5c6c7d73d5e9")
 		)
@@ -98592,14 +98698,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "b1ba04d4-2eb0-4ca1-a0e4-3527b72e3a60")
 		(at 216.360065 171.752434 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C147"
-			(at 0 -1.68 90)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "9c1f0268-9be0-4319-b002-1474f80575e9")
 			(effects
@@ -98609,8 +98715,8 @@
 				)
 			)
 		)
-		(property "Value" "2.2nF / 500 V"
-			(at -0.317152 -8.360065 90)
+		(property "Value" "2n2/2kV/X7R"
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(uuid "1e7b23d7-a97e-4c41-9387-fc02fa04b6de")
 			(effects
@@ -98620,7 +98726,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -98631,7 +98737,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -98642,12 +98748,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d56dc322-a71f-457f-8242-19454810e0ee")
+			(uuid "a2e29c0c-9706-4ebc-b174-a3b5a8c5f3a9")
 			(effects
 				(font
 					(size 1 1)
@@ -98655,12 +98760,12 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8538d079-b61a-491a-b3a5-66b7a1a4ba72")
+			(uuid "b5b4f427-9c4c-4986-ae8b-878e2877472b")
 			(effects
 				(font
 					(size 1 1)
@@ -98668,12 +98773,12 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer Part Number" "C1210C222JGRACTU"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12ce8021-c864-481f-82c3-5df5ebf758e2")
+			(uuid "90a560f3-9096-49bb-98dc-990322528ff5")
 			(effects
 				(font
 					(size 1 1)
@@ -98681,12 +98786,25 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Supplier" "MOUSER"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "71324787-920b-4ee7-9547-3d1ec9d3b178")
+			(uuid "00269880-fb19-40cb-8f7b-4f95de0359eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier Part Number" "80-C1210C222JGR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c499de5-8b7b-4d75-8ed2-ca3fc0d3dda8")
 			(effects
 				(font
 					(size 1 1)
@@ -98699,7 +98817,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a2e29c0c-9706-4ebc-b174-a3b5a8c5f3a9")
+			(uuid "c416348e-76ad-417b-8f25-516640b0edc9")
 			(effects
 				(font
 					(size 1 1)
@@ -98720,8 +98838,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -98730,8 +98848,8 @@
 			(uuid "0be6c0f4-7118-4046-8d3a-9fa3c4a13a61")
 		)
 		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -98740,8 +98858,8 @@
 			(uuid "2aa99a40-f2fd-441c-9327-49b32f67bd2b")
 		)
 		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -98751,8 +98869,8 @@
 			(uuid "cd986f38-30d7-4f21-af88-7795196cad66")
 		)
 		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -98767,31 +98885,31 @@
 			(uuid "9fd4c071-4b9e-4d95-97e3-11f22b433023")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
+			(at -1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "Net-(U17-VIN+)")
 			(pintype "passive")
 			(uuid "8ae937ed-69ef-497c-8133-8a5a9e1a44d6")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
+			(at 1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "+12V")
 			(pintype "passive")
 			(uuid "a709dda0-c7be-414d-a041-56ebb2664940")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -100143,7 +100261,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U13-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "16768b68-a31c-4d37-9761-8cb7345d1721")
 		)
 		(pad "2" smd roundrect
@@ -100153,7 +100271,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "7bf874be-380e-48dc-9c19-9db04aa9572e")
 		)
 		(pad "3" smd roundrect
@@ -100163,7 +100281,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U13-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "9e95fa3c-32bd-4bed-93b7-c2115fa06454")
 		)
 		(pad "4" smd roundrect
@@ -100173,7 +100291,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "aac71a66-f5d8-4b1d-84b1-280f7df0f423")
 		)
 		(pad "5" smd roundrect
@@ -100183,7 +100301,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e9f3c01e-1aa9-40ac-b63e-3f769222acd1")
 		)
 		(pad "6" smd roundrect
@@ -100193,7 +100311,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "f65ecddf-ddfa-4214-929e-b13138cb111e")
 		)
 		(pad "7" smd roundrect
@@ -100203,7 +100321,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "5c38a02f-6d66-4c0a-983a-57a7f5c4add7")
 		)
 		(pad "8" smd roundrect
@@ -100213,7 +100331,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U13-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "f09daefb-6a8b-4254-bdd6-7859edacba6e")
 		)
 		(pad "9" smd roundrect
@@ -100223,7 +100341,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndLeftOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "1e27557c-1d91-468c-95a6-f256794c2483")
 		)
 		(pad "10" smd roundrect
@@ -100233,7 +100351,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndLeftOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "c43382f0-bf51-4c3f-8af4-2f0bd72a6b7e")
 		)
 		(pad "11" smd roundrect
@@ -100243,7 +100361,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndLeftOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "87f46745-8a63-4838-890a-9863fab3123b")
 		)
 		(pad "12" smd roundrect
@@ -100253,7 +100371,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/TT-DirIndLeftOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "7ae248d0-1c0b-4e2f-853e-6bba1bd19129")
 		)
 		(pad "13" smd roundrect
@@ -100263,7 +100381,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Reserved2OUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5e4716ca-ea40-459c-a685-4ea782e456a7")
 		)
 		(pad "14" smd roundrect
@@ -100273,7 +100391,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Reserved2OUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "e9eddd18-d1a4-47bd-a818-846aa818ce1c")
 		)
 		(pad "15" smd roundrect
@@ -100283,7 +100401,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Reserved2OUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "b0f73668-3b4d-42ab-bb61-79d7ee8d5884")
 		)
 		(pad "16" smd roundrect
@@ -100293,7 +100411,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/Reserved2OUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "bd641541-44c5-4661-9c8a-d774469d1665")
 		)
 		(pad "17" smd rect
@@ -100303,7 +100421,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "4fe4a218-e92c-4daa-9baf-a9cb99d61bb7")
 		)
@@ -108902,7 +109020,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MCU/I2C2.DATA")
+			(net "/MCU/I2C2.SCK")
 			(pinfunction "SCL_1")
 			(pintype "input")
 			(uuid "c1a79565-fb79-4480-af76-16df213aba08")
@@ -108922,7 +109040,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MCU/I2C2.SCK")
+			(net "/MCU/I2C2.DATA")
 			(pinfunction "SDA_3")
 			(pintype "bidirectional")
 			(uuid "af2e73e6-be6e-4bf2-aab2-8a1b2e4f31bb")
@@ -112574,7 +112692,7 @@
 			(uuid "f7c94bfd-04e2-4f3d-8686-046e65381d96")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -112906,7 +113024,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U2-INT-Pad7)")
 			(pinfunction "INT_7")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "363888de-7acb-432d-8e5a-8b04a2703f4b")
 		)
 		(pad "8" smd rect
@@ -114216,7 +114334,7 @@
 			(uuid "234b5461-9e25-4498-8373-f532283764fa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_8x10.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/CP_Elec_8x10.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -116256,7 +116374,7 @@
 			)
 		)
 		(property ki_fp_filters "LQFP*20x20mm*P0.5mm*")
-		(path "/6054dbd4-b03f-4954-97ab-46ab57b5416f/716479f8-996e-4851-a1d2-886048d964f7")
+		(path "/6054dbd4-b03f-4954-97ab-46ab57b5416f/c8848674-576a-4704-9a91-59343d6b7478")
 		(sheetname "/MCU/")
 		(sheetfile "MCU.kicad_sch")
 		(units
@@ -116647,7 +116765,7 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved3")
+			(net "Reserved3")
 			(pinfunction "PE5_4")
 			(pintype "bidirectional")
 			(uuid "9626a4c0-334c-4e0b-b9e0-8cd2e3e3e33e")
@@ -116757,7 +116875,7 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved1")
+			(net "Reserved1")
 			(pinfunction "PF5_15")
 			(pintype "bidirectional")
 			(uuid "68c06e91-d037-4c9e-b847-13040a0df98f")
@@ -116787,7 +116905,7 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Reserved2")
+			(net "Reserved2")
 			(pinfunction "PF6_18")
 			(pintype "bidirectional")
 			(uuid "7a0415e0-41d7-4ffc-85d3-a04e5e7fc131")
@@ -117159,7 +117277,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1C-PF15-Pad55)")
 			(pinfunction "PF15_55")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "cc054a7d-a557-4203-bbc7-3926613f375e")
 		)
 		(pad "56" smd roundrect
@@ -117189,7 +117307,7 @@
 			(roundrect_rratio 0.25)
 			(net "/MCU/HEAT1_EN")
 			(pinfunction "PE7_58")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "f84d6284-c35a-449a-8750-d25df3b607b7")
 		)
 		(pad "59" smd roundrect
@@ -117199,7 +117317,7 @@
 			(roundrect_rratio 0.25)
 			(net "/MCU/HEAT2_EN")
 			(pinfunction "PE8_59")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "870501c4-9b85-4172-979b-11f375bac335")
 		)
 		(pad "60" smd roundrect
@@ -117319,7 +117437,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(C282-Pad1)")
 			(pinfunction "VCAP_71")
-			(pintype "power_out")
+			(pintype "passive")
 			(uuid "687adf84-455f-43dc-b192-db54111003d9")
 		)
 		(pad "72" smd roundrect
@@ -117609,7 +117727,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1A-PA8-Pad100)")
 			(pinfunction "PA8_100")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "57398446-2d32-4148-89f4-93e536665cb4")
 		)
 		(pad "101" smd roundrect
@@ -117619,7 +117737,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1A-PA9-Pad101)")
 			(pinfunction "PA9_101")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "36843d29-bc63-4e4b-b391-2da5217501b3")
 		)
 		(pad "102" smd roundrect
@@ -117629,7 +117747,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1A-PA10-Pad102)")
 			(pinfunction "PA10_102")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8a74389a-5a40-46a8-98c0-f19725893d96")
 		)
 		(pad "103" smd roundrect
@@ -117669,7 +117787,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(C282-Pad1)")
 			(pinfunction "VCAP_106")
-			(pintype "power_out")
+			(pintype "passive")
 			(uuid "c9884bf1-3a40-488f-8f79-2369ac68e3b3")
 		)
 		(pad "107" smd roundrect
@@ -117709,7 +117827,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1A-PA15(JTDI)-Pad110)")
 			(pinfunction "PA15(JTDI)_110")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8597de1e-cecb-46f7-9c49-d7639243e4f2")
 		)
 		(pad "111" smd roundrect
@@ -117949,7 +118067,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1A-PB4(NJTRST)-Pad134)")
 			(pinfunction "PB4(NJTRST)_134")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0b7f5197-2674-4a1f-ba67-ba8c2ffcaa40")
 		)
 		(pad "135" smd roundrect
@@ -118849,7 +118967,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU/DRIVETRAIN_EN")
 			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "9aa311c2-8a86-436c-827c-6dbfca1302b3")
 		)
 		(pad "2" smd oval
@@ -118858,7 +118976,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "32bd27b3-4ae1-4a68-a1d1-82c824c7851c")
 		)
 		(pad "3" smd oval
@@ -118867,7 +118985,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/POWER")
 			(pinfunction "3_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "2cf846ff-a594-4293-8818-3606f17d4fde")
 		)
 		(pad "4" smd oval
@@ -118876,7 +118994,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/KEY")
 			(pinfunction "4_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "2ef82c29-59f8-4ebc-a406-d8faabf8ac27")
 		)
 		(embedded_fonts no)
@@ -120339,7 +120457,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "b460d96e-3f42-4dd7-8a44-42519704d5f7")
 		)
 		(pad "2" smd roundrect
@@ -120349,7 +120467,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "f224d938-c7ec-41bd-bdf2-a2b57f5d1e69")
 		)
 		(pad "3" smd roundrect
@@ -120359,7 +120477,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e49efa5b-c1cd-426a-b759-0a90dcb5f510")
 		)
 		(pad "4" smd roundrect
@@ -120369,7 +120487,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "265e4739-be80-40c1-a5d3-6bdf260c4659")
 		)
 		(pad "5" smd roundrect
@@ -120379,7 +120497,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "fb19ec07-3d10-4f87-b408-9259ba11da73")
 		)
 		(pad "6" smd roundrect
@@ -120389,7 +120507,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "cc96540a-9238-4e15-a5ed-91f22a3977e3")
 		)
 		(pad "7" smd roundrect
@@ -120399,7 +120517,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "28b55d7d-fff2-4f42-bfe6-078c1d3dbadd")
 		)
 		(pad "8" smd roundrect
@@ -120409,7 +120527,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U15-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "8664587d-e67e-4a57-9752-9df685e44386")
 		)
 		(pad "9" smd roundrect
@@ -120419,7 +120537,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampLeftOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "eb30fe26-98d6-4c90-a2ae-2bd6affeaf34")
 		)
 		(pad "10" smd roundrect
@@ -120429,7 +120547,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampLeftOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "56df5f91-8b55-43b6-a8d9-7769bbbe334d")
 		)
 		(pad "11" smd roundrect
@@ -120439,7 +120557,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampLeftOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "bf83aec0-dac9-4a18-a3e9-6e3cb22b6921")
 		)
 		(pad "12" smd roundrect
@@ -120449,7 +120567,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideDirLampLeftOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f86ee0d5-c309-43d7-b733-c244d489c002")
 		)
 		(pad "13" smd roundrect
@@ -120459,7 +120577,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampLeftOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "92a877b5-9f4d-43fa-9c4d-4fcbec58bc7a")
 		)
 		(pad "14" smd roundrect
@@ -120469,7 +120587,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampLeftOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f84aa6b5-d634-4881-adc0-4f9e0ee1d5a7")
 		)
 		(pad "15" smd roundrect
@@ -120479,7 +120597,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampLeftOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "9a85ec4e-71ec-47a2-806c-0860cca06829")
 		)
 		(pad "16" smd roundrect
@@ -120489,7 +120607,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SideIndicatorLightsControl/SideMarkLampLeftOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "28958d49-6955-4f4a-b80a-129fc37686c7")
 		)
 		(pad "17" smd rect
@@ -120499,7 +120617,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "47317545-e95c-4ae8-8238-abc9ed12283b")
 		)
@@ -121881,7 +121999,7 @@
 			(uuid "3da1173a-1db3-4789-97b2-7ace9aef341e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -122165,7 +122283,7 @@
 			(remove_unused_layers no)
 			(net "/BAT+")
 			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "f908de0a-1fd3-4327-a697-057e1543c038")
 		)
 		(pad "1" thru_hole circle
@@ -122176,7 +122294,7 @@
 			(remove_unused_layers no)
 			(net "/BAT+")
 			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8984c82d-3f50-4a85-9363-4a74c68d4c60")
 		)
 		(pad "1" thru_hole circle
@@ -122187,7 +122305,7 @@
 			(remove_unused_layers no)
 			(net "/BAT+")
 			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a8cea0f6-a206-44f7-9cc8-599e869b9670")
 		)
 		(pad "2" thru_hole circle
@@ -122198,7 +122316,7 @@
 			(remove_unused_layers no)
 			(net "BAT-")
 			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "a52dc594-579e-4789-9a1f-0f72f8b11d63")
 		)
 		(pad "2" thru_hole circle
@@ -122209,7 +122327,7 @@
 			(remove_unused_layers no)
 			(net "BAT-")
 			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "1381b897-11c1-4bce-a1c9-978f35bc3972")
 		)
 		(pad "2" thru_hole circle
@@ -122220,13 +122338,13 @@
 			(remove_unused_layers no)
 			(net "BAT-")
 			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "58caf3a0-d45f-4802-a430-aa58096fb635")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/CONN-TH_1720576.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -8.078 -6.395 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -122713,7 +122831,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U11-INPUT0)")
 			(pinfunction "INPUT0_1")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "41e1d0df-1040-494a-961d-80db771d9396")
 		)
 		(pad "2" smd roundrect
@@ -122723,7 +122841,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-~{FaultRST})")
 			(pinfunction "~{FaultRST}_2")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "e0cd28c6-136b-40c2-a1fb-f0ee35c683d2")
 		)
 		(pad "3" smd roundrect
@@ -122733,7 +122851,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U11-SEn)")
 			(pinfunction "SEn_3")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "8edf1e66-38d2-4348-83bf-d79665ba2077")
 		)
 		(pad "4" smd roundrect
@@ -122743,7 +122861,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-GND)")
 			(pinfunction "GND_4")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "dced1e0e-79d9-4e0f-a569-70477aef75be")
 		)
 		(pad "5" smd roundrect
@@ -122753,7 +122871,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL0)")
 			(pinfunction "SEL0_5")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "90869473-c9b9-4abd-a2e6-3aa965db753a")
 		)
 		(pad "6" smd roundrect
@@ -122763,7 +122881,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-SEL1)")
 			(pinfunction "SEL1_6")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "c4b9d169-d7a7-442a-bc0b-d09cc2402db5")
 		)
 		(pad "7" smd roundrect
@@ -122773,7 +122891,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U10-MultiSense)")
 			(pinfunction "MultiSense_7")
-			(pintype "unspecified")
+			(pintype "tri_state")
 			(uuid "6ffdd818-e4bc-48ee-9721-b7253f82b209")
 		)
 		(pad "8" smd roundrect
@@ -122783,7 +122901,7 @@
 			(roundrect_rratio 0.25)
 			(net "Net-(U11-INPUT1)")
 			(pinfunction "INPUT1_8")
-			(pintype "unspecified")
+			(pintype "input")
 			(uuid "1345d932-9fb3-4412-aa10-76828309d0be")
 		)
 		(pad "9" smd roundrect
@@ -122793,7 +122911,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearFogLampOUT")
 			(pinfunction "OUTPUT1_9")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4a29cf75-3c63-4e9e-becb-04f110241408")
 		)
 		(pad "10" smd roundrect
@@ -122803,7 +122921,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearFogLampOUT")
 			(pinfunction "OUTPUT1_10")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "065db8ed-b6e0-4650-9860-035ba5973eac")
 		)
 		(pad "11" smd roundrect
@@ -122813,7 +122931,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearFogLampOUT")
 			(pinfunction "OUTPUT1_11")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "1daf9920-2a88-4e1f-9996-904ff4525e93")
 		)
 		(pad "12" smd roundrect
@@ -122823,7 +122941,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearFogLampOUT")
 			(pinfunction "OUTPUT1_12")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "4f45b13d-eeeb-4508-aaaa-fbc163669c31")
 		)
 		(pad "13" smd roundrect
@@ -122833,7 +122951,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearPosLampOUT")
 			(pinfunction "OUTPUT0_13")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "9484120b-6712-4c14-be70-ce8b152dd268")
 		)
 		(pad "14" smd roundrect
@@ -122843,7 +122961,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearPosLampOUT")
 			(pinfunction "OUTPUT0_14")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "d851ba8e-4f42-47a3-b0c0-09e87c5495c3")
 		)
 		(pad "15" smd roundrect
@@ -122853,7 +122971,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearPosLampOUT")
 			(pinfunction "OUTPUT0_15")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "56b2d0b6-83b1-455a-a132-6b0d1ede29d1")
 		)
 		(pad "16" smd roundrect
@@ -122863,7 +122981,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearPosLampOUT")
 			(pinfunction "OUTPUT0_16")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "62041d16-7a90-48da-9449-cdfa9b238fbf")
 		)
 		(pad "17" smd rect
@@ -122873,7 +122991,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "+12V")
 			(pinfunction "VCC_17")
-			(pintype "unspecified")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "31c738e0-4b07-43d5-849c-5cd7a07b5adb")
 		)
@@ -127124,7 +127242,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "5d70a35b-9ae9-4329-9df8-5d38087c9849")
 		)
 		(pad "2" smd roundrect
@@ -127134,7 +127252,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "8843cf62-17d4-43be-ace9-6941f40b5b54")
 		)
 		(pad "3" smd roundrect
@@ -127144,7 +127262,7 @@
 			(roundrect_rratio 0.25)
 			(net "/HumanInterfaceCircuitsII/ACCELERATOR_AN")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "aea6a9b5-36c3-4f41-92b6-2e63e8078f3f")
 		)
 		(embedded_fonts no)
@@ -127701,7 +127819,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "7f55aa27-2bc0-43b2-aa00-04a02aa649a2")
 		)
 		(pad "2" smd roundrect
@@ -127711,7 +127829,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "69351b4c-9c5e-401d-923e-72ac781df506")
 		)
 		(pad "3" smd roundrect
@@ -127721,7 +127839,7 @@
 			(roundrect_rratio 0.25)
 			(net "/MCU/TORQUE_AN")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "04d9c6c8-e8c2-48bf-ba41-d0f7398f5f08")
 		)
 		(embedded_fonts no)
@@ -132635,7 +132753,7 @@
 			(uuid "11dfd4b7-209b-45d7-85e0-a39f320906f3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -133997,7 +134115,7 @@
 			(uuid "267ea80e-d9bc-4563-84c4-bc9449615324")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -134696,7 +134814,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "K1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "20021877-3b88-419a-8b3b-6d1d5159cf58")
 		)
 		(pad "2" smd roundrect
@@ -134706,7 +134824,7 @@
 			(roundrect_rratio 0.25)
 			(net "+3.3V")
 			(pinfunction "K2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "38323e79-9782-4a6f-8089-93d456bb2a4b")
 		)
 		(pad "3" smd roundrect
@@ -134716,7 +134834,7 @@
 			(roundrect_rratio 0.25)
 			(net "/BackLightsControl/RearSense")
 			(pinfunction "A_3")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "170db308-6d08-4943-aeae-faab54bda3d7")
 		)
 		(embedded_fonts no)
@@ -136566,14 +136684,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "df8ac82a-e47e-493d-a3ad-3f4354086900")
 		(at 210.340065 171.752434 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C145"
-			(at 0.05 -2.2 90)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "9f45e30e-767e-4ae9-8054-a5f847280d6d")
 			(effects
@@ -136583,8 +136701,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF / 150 V"
-			(at 0 1.68 90)
+		(property "Value" "4u7/100V/X7S"
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(uuid "ad40ff1e-e1df-4724-af40-c62e5bc085c3")
 			(effects
@@ -136594,7 +136712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -136605,7 +136723,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 input pi filter (datasheet EMI circuit: 4.7 uF / 3.3 uH / 4.7 uF), on the 60 V battery bus"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -136616,36 +136734,9 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "13122cca-cef8-48f4-a4e1-8bd75381055a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd79e379-4132-41d5-aff0-efcd4295d886")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5087c669-af08-4dc6-9ac1-520fc5ce5f4e")
 			(effects
@@ -136655,12 +136746,51 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "TDK"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d9676eb-090a-4c7b-a1f7-55ee72528c69")
+			(uuid "32d425d8-a82a-4f92-9d8b-e0c8e98dbc89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21433048-d560-4999-b777-4cd7d78a178f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "MOUSER"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "852a7e5e-e041-48ef-9c11-00a86ba89921")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier Part Number" "810-C3225X7S2A475KST"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2949ba0-0cd0-4d57-99b8-932c754fd8ca")
 			(effects
 				(font
 					(size 1 1)
@@ -136673,7 +136803,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59a0f524-d3a0-441f-834c-17ca3b6aeb72")
+			(uuid "0c953592-2783-429a-b81d-c5c41c65aa54")
 			(effects
 				(font
 					(size 1 1)
@@ -136694,8 +136824,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -136704,8 +136834,8 @@
 			(uuid "6ec80888-8ef3-4d87-8557-144dc225a166")
 		)
 		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -136714,8 +136844,8 @@
 			(uuid "b489e4e1-8a10-490c-adb4-b19ac8dae7bb")
 		)
 		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -136725,8 +136855,8 @@
 			(uuid "f7d36dc4-20ea-448d-858c-5f19c9804a75")
 		)
 		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -136741,31 +136871,31 @@
 			(uuid "92870570-abdf-4e75-a5db-522ef6451e6f")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
+			(at -1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "Net-(C145-Pad1)")
 			(pintype "passive")
 			(uuid "45112f43-1a88-408b-9ec7-048a16683308")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
+			(at 1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "BAT-")
 			(pintype "passive")
 			(uuid "8d658fe6-50a3-4c97-ac5d-16026c6e97cc")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -143787,191 +143917,6 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
-		(layer "F.Cu")
-		(uuid "eccf981c-e60b-4ef6-9cd8-fe991621f10f")
-		(at 225.15 124.771901 -90)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "resistor")
-		(property "Reference" "R234"
-			(at 0 -1.43 270)
-			(layer "F.SilkS")
-			(uuid "2830a60a-07a5-4e46-9c4e-3f874f20a455")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 0 1.43 270)
-			(layer "F.Fab")
-			(uuid "c6aae035-92a9-49de-aa86-8f0c14d601fa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c9a73332-103d-47d7-807f-3f46e254d8fc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "921358b4-c89f-485c-a4fe-b0a3d3ec9a24")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e6baef1f-cb84-4b8d-ab58-252323c7d5b1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "TME"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5786bad6-ce33-42eb-a5d6-ffa47472ff87")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0603FR-070RL"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fd4789cf-b88c-431a-80d8-68945775aa68")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
-		(path "/6054dbd4-b03f-4954-97ab-46ab57b5416f/d598f290-6c7d-4caf-a2f4-bf5fd1dc7bd1")
-		(sheetname "/MCU/")
-		(sheetfile "MCU.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd dnp)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3de5e104-32f6-404e-9275-e3a49e3fd452")
-		)
-		(fp_line
-			(start -0.237258 -0.5225)
-			(end 0.237258 -0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "63bf5f1d-8a96-47bb-80a2-b2bed50a6ecb")
-		)
-		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "54fb8eb5-a2c1-4eba-af9f-9403223c0551")
-		)
-		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "c1049ff6-fba2-47d4-b516-a4b8eaf43306")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(uuid "0ce7e82f-7baa-4aa3-aa27-7780688bd062")
-			(effects
-				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -0.825 0 270)
-			(size 0.8 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "+VBAT")
-			(pintype "passive")
-			(uuid "1b9aa274-6d8b-4e57-9080-9431ab04005c")
-		)
-		(pad "2" smd roundrect
-			(at 0.825 0 270)
-			(size 0.8 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
-			(net "Net-(U1E-VBAT)")
-			(pintype "passive")
-			(uuid "b2982c26-28d7-4fca-99fe-4aaec241475b")
-		)
-		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/R_0603_1608Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "VELION_VCU_Library:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "eccf9910-3459-45ad-8d82-76a947cd637e")
@@ -144559,7 +144504,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?223*")
 		(path "/01582b60-19d7-4657-b2bf-e1fdc2b4b2ed/893bc3b0-e273-4e3d-8d9e-85a97fa0d6bf")
+		(sheetname "/USB_PD/")
+		(sheetfile "USB_PD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -144680,6 +144634,8 @@
 			(size 2.5 1.1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_1")
+			(pintype "power_in")
 			(uuid "bfdd8b17-8592-4c97-92ba-c224ac049567")
 		)
 		(pad "2" smd rect
@@ -144687,6 +144643,8 @@
 			(size 2.5 1.1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D73-A)")
+			(pinfunction "VOUT_2")
+			(pintype "power_out")
 			(uuid "369f5822-3546-4052-b2c3-911beaf3fcc8")
 		)
 		(pad "3" smd rect
@@ -144694,6 +144652,8 @@
 			(size 2.5 1.1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB_PD/VBUS_USB")
+			(pinfunction "VIN_3")
+			(pintype "power_in")
 			(uuid "5d30a760-c29a-4ab3-a8e9-2c3027cba2d0")
 		)
 		(pad "4" smd rect
@@ -144701,6 +144661,8 @@
 			(size 2.34 3.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D73-A)")
+			(pinfunction "TAB_4")
+			(pintype "passive")
 			(uuid "0192a5da-3f68-490f-9340-e13ecdab4dbe")
 		)
 		(embedded_fonts no)
@@ -147700,14 +147662,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "f5799632-df5a-4bf3-a8b6-b34842d287ad")
 		(at 207 172.019586 90)
-		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C148"
-			(at 0 -1.68 90)
+			(at 0 -2.3 90)
 			(layer "F.SilkS")
 			(uuid "76e6e9de-12bf-4dba-aeab-e71543f4db30")
 			(effects
@@ -147717,8 +147679,8 @@
 				)
 			)
 		)
-		(property "Value" "2.2nF / 500 V"
-			(at 0 1.68 90)
+		(property "Value" "2n2/2kV/X7R"
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(uuid "01a80e66-753d-47e3-96e6-c5d0909bbb05")
 			(effects
@@ -147728,7 +147690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -147739,7 +147701,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -147750,23 +147712,9 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "97f7cd89-4e05-4dab-8f91-a0a9bcbfcc2f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d0f854cc-8eee-40ec-bda9-8e76aa2b085f")
 			(effects
@@ -147776,12 +147724,12 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2afb4b07-5608-4b24-86eb-02e3be22f490")
+			(uuid "e8d5a6ff-a530-42e2-a22c-8fe2a2c7a3e5")
 			(effects
 				(font
 					(size 1 1)
@@ -147789,12 +147737,38 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer Part Number" "C1210C222JGRACTU"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1aa2d8c5-f1d2-4c4a-adcf-d73457c8e07e")
+			(uuid "7ca8c572-ece3-4878-bc3d-256a76efaa87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "MOUSER"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "964011d0-dd5b-4d88-b43d-9f73cb215c8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier Part Number" "80-C1210C222JGR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2ff751e-815c-46b3-8aaa-6a030b506bb3")
 			(effects
 				(font
 					(size 1 1)
@@ -147807,7 +147781,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b1b20598-55ff-44ee-817d-f9ad3362f386")
+			(uuid "3ce87d00-64c9-4cd0-a9a8-73ad76cdeb6d")
 			(effects
 				(font
 					(size 1 1)
@@ -147828,8 +147802,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -147838,8 +147812,8 @@
 			(uuid "e1a532e9-3774-4cc2-94c7-cb729bef7ca7")
 		)
 		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -147848,8 +147822,8 @@
 			(uuid "636179bc-0a26-4e4d-9ebd-aef8487e4bfb")
 		)
 		(fp_rect
-			(start -1.7 -0.98)
-			(end 1.7 0.98)
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -147859,8 +147833,8 @@
 			(uuid "f3615650-0c80-4199-9f02-249205fc7a18")
 		)
 		(fp_rect
-			(start -1 -0.625)
-			(end 1 0.625)
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -147875,31 +147849,31 @@
 			(uuid "176a9467-1fa6-4fd1-92ea-6140b619d1f7")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
-			(size 1 1.45)
+			(at -1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "BAT-")
 			(pintype "passive")
 			(uuid "7c2700b0-28c6-4b73-a53e-30b9f27481cc")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
-			(size 1 1.45)
+			(at 1.475 0 90)
+			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.217391)
 			(net "GND")
 			(pintype "passive")
 			(uuid "d66082e7-60c7-4d13-9f8a-7e1d574a156a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/Libs/VELION_VCU_Library.3dshapes/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)

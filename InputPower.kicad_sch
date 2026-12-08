@@ -343,6 +343,213 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "VELION_VCU_Library:0452012.MRL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "12A 75V"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "VELION_VCU_Library:FUSE-SMD_L6.1-W2.6"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano2-fuses/452-454"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "NANO2 SMD fuse 12A slow-blow, 75VDC, 2410"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Littelfuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0452012.MRL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C151123"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser" "576-0452012.MRL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Notes" "alt: 0454012.MR (LCSC C3345209, Mouser 576-0454012.MR)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0452012.MRL_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0452012.MRL_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "VELION_VCU_Library:C"
 			(pin_numbers
 				(hide yes)
@@ -2154,213 +2361,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "VELION_VCU_Library:0452012.MRL"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "12A 75V"
-				(at -1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "VELION_VCU_Library:FUSE-SMD_L6.1-W2.6"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano2-fuses/452-454"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "NANO2 SMD fuse 12A slow-blow, 75VDC, 2410"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*Fuse*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Littelfuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "0452012.MRL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C151123"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser" "576-0452012.MRL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Notes" "alt: 0454012.MR (LCSC C3345209, Mouser 576-0454012.MR)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0452012.MRL_0_1"
-				(rectangle
-					(start -0.762 -2.54)
-					(end 0.762 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0452012.MRL_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:PWR_FLAG"
 			(power global)
 			(pin_numbers
@@ -2674,6 +2674,12 @@
 		(uuid "69e3e437-ba01-45e3-99a6-4b4a33419a44")
 	)
 	(junction
+		(at 191.77 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6db5af80-24bb-48a0-9af0-7ee26157bfe5")
+	)
+	(junction
 		(at 240.03 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2810,12 +2816,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd3f9962-65ff-4cc4-86e1-b28a3a19f4fc")
-	)
-	(junction
-		(at 191.77 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6db5af80-24bb-48a0-9af0-7ee26157bfe5")
 	)
 	(no_connect
 		(at 166.37 50.8)
@@ -3747,6 +3747,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 78.74) (xy 191.77 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7df9ecca-fed7-44fb-9963-be269c2323ac")
+	)
+	(wire
+		(pts
 			(xy 196.85 124.46) (xy 196.85 125.73)
 		)
 		(stroke
@@ -3864,6 +3874,16 @@
 			(type default)
 		)
 		(uuid "89f6a3d0-5d7a-40dd-a9eb-2331c32a0e8b")
+	)
+	(wire
+		(pts
+			(xy 191.77 78.74) (xy 196.85 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b908ff0-9972-4310-8ae6-401773f7c321")
 	)
 	(wire
 		(pts
@@ -4037,6 +4057,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 31.75) (xy 120.65 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7087c6e-e284-4128-bb70-8237b87b4076")
+	)
+	(wire
+		(pts
 			(xy 138.43 140.97) (xy 168.91 140.97)
 		)
 		(stroke
@@ -4134,6 +4164,16 @@
 			(type default)
 		)
 		(uuid "b2147a69-cfa4-4100-a843-669779954aad")
+	)
+	(wire
+		(pts
+			(xy 105.41 31.75) (xy 109.22 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b268d035-ad4c-430b-92b3-cd07df7c4fd5")
 	)
 	(wire
 		(pts
@@ -4575,46 +4615,6 @@
 		)
 		(uuid "fe79b4fd-f3ee-4fa8-825e-5a0274e71ab0")
 	)
-	(wire
-		(pts
-			(xy 105.41 31.75) (xy 109.22 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b268d035-ad4c-430b-92b3-cd07df7c4fd5")
-	)
-	(wire
-		(pts
-			(xy 116.84 31.75) (xy 120.65 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7087c6e-e284-4128-bb70-8237b87b4076")
-	)
-	(wire
-		(pts
-			(xy 186.69 78.74) (xy 191.77 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7df9ecca-fed7-44fb-9963-be269c2323ac")
-	)
-	(wire
-		(pts
-			(xy 191.77 78.74) (xy 196.85 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b908ff0-9972-4310-8ae6-401773f7c321")
-	)
 	(hierarchical_label "BAT+"
 		(shape input)
 		(at 105.41 31.75 180)
@@ -4789,6 +4789,83 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
 					(reference "C158")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 191.77 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "018fdd1a-b182-4baa-859c-d6dfef23fff0")
+		(property "Reference" "#FLG01"
+			(at 191.77 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 191.77 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 191.77 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a2927b9-3f60-4946-b02e-c0ef565cc9ba")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -5147,6 +5224,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 186.69 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a1440e5-3b6b-4ff0-bb04-a56557402eaa")
+		(property "Reference" "#FLG09"
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 186.69 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3bb2d61-249b-4a76-afc6-2e3bebcb6300")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "VELION_VCU_Library:L")
 		(at 125.73 31.75 90)
 		(unit 1)
@@ -5167,7 +5321,7 @@
 				)
 			)
 		)
-		(property "Value" "3u3H/5A"
+		(property "Value" "6u8/5A"
 			(at 125.73 33.528 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5301,7 +5455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF / 500 V"
+		(property "Value" "2n2/2kV/X7R"
 			(at 160.782 27.686 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5312,7 +5466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 157.48 30.7848 0)
 			(hide yes)
 			(show_name no)
@@ -5323,7 +5477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
 			(at 153.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5334,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
 			(at 153.67 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5344,18 +5498,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
-			(at 153.67 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "KEMET"
 			(at 153.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5366,7 +5509,7 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer Part Number" "C1210C222JGRACTU"
 			(at 153.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5377,7 +5520,18 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Supplier" "MOUSER"
+			(at 153.67 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "80-C1210C222JGR"
 			(at 153.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9230,7 +9384,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF / 150 V"
+		(property "Value" "4u7/100V/X7S"
 			(at 124.714 50.292 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9241,7 +9395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 121.6152 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9252,7 +9406,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf"
 			(at 120.65 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9263,7 +9417,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 input pi filter (datasheet EMI circuit: 4.7 uF / 3.3 uH / 4.7 uF), on the 60 V battery bus"
 			(at 120.65 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9273,18 +9427,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
-			(at 120.65 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "TDK"
 			(at 120.65 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9295,7 +9438,7 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
 			(at 120.65 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9306,7 +9449,18 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Supplier" "MOUSER"
+			(at 120.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "810-C3225X7S2A475KST"
 			(at 120.65 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9344,6 +9498,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 132.08 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "875280de-4508-4128-83a3-1ebbd5ff53a2")
+		(property "Reference" "#FLG08"
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.08 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8ca5599-78ad-4945-a40c-4e01568e47b3")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "#FLG08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "VELION_VCU_Library:C")
 		(at 156.21 57.15 90)
 		(unit 1)
@@ -9365,7 +9596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF / 500 V"
+		(property "Value" "2n2/2kV/X7R"
 			(at 163.576 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9376,7 +9607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 160.02 56.1848 0)
 			(hide yes)
 			(show_name no)
@@ -9387,7 +9618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9398,7 +9629,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
 			(at 156.21 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9408,18 +9639,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
-			(at 156.21 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "KEMET"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9430,7 +9650,7 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer Part Number" "C1210C222JGRACTU"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9441,7 +9661,18 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Supplier" "MOUSER"
+			(at 156.21 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "80-C1210C222JGR"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9742,6 +9973,140 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
 					(reference "C151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VELION_VCU_Library:0452012.MRL")
+		(at 113.03 31.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8eecf841-8725-4e8e-996c-96b3da8615a9")
+		(property "Reference" "F1"
+			(at 113.03 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3A 125V slow"
+			(at 113.03 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "VELION_VCU_Library:FUSE-SMD_L6.1-W2.6"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano2-fuses/452"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NANO2 SMD fuse 3 A slow-blow 125 VDC: protects the PRC60 input path (L14, C145/C146, U17) against a short on the board"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0452003.MRL"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "576-0452003.MRL"
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "replaces 0452012.MRL (slow-blow, 100A interrupting). Fast fuse: backup for a FET failed short; the electronic trip (LM339) is the primary protection."
+			(at 113.03 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0637141-2c9f-43e7-acbc-a27188601268")
+		)
+		(pin "2"
+			(uuid "df891568-cc12-480a-8988-6a3d511e6892")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -10985,7 +11350,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF / 150 V"
+		(property "Value" "4u7/100V/X7S"
 			(at 136.144 50.292 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10996,7 +11361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 133.0452 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -11007,7 +11372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11018,7 +11383,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PRC60 input pi filter (datasheet EMI circuit: 4.7 uF / 3.3 uH / 4.7 uF), on the 60 V battery bus"
 			(at 132.08 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11028,18 +11393,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
-			(at 132.08 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A106KAYNNNG"
+		(property "Manufacturer" "TDK"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11050,7 +11404,7 @@
 				)
 			)
 		)
-		(property "Supplier" "TME"
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11061,7 +11415,18 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "CL21A106KAYNNNG"
+		(property "Supplier" "MOUSER"
+			(at 132.08 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "810-C3225X7S2A475KST"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13690,217 +14055,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "VELION_VCU_Library:0452012.MRL")
-		(at 113.03 31.75 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8eecf841-8725-4e8e-996c-96b3da8615a9")
-		(property "Reference" "F1"
-			(at 113.03 29.21 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3A 125V slow"
-			(at 113.03 34.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "VELION_VCU_Library:FUSE-SMD_L6.1-W2.6"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano2-fuses/452"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "NANO2 SMD fuse 3 A slow-blow 125 VDC: protects the PRC60 input path (L14, C145/C146, U17) against a short on the board"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Littelfuse"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0452003.MRL"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "576-0452003.MRL"
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "replaces 0452012.MRL (slow-blow, 100A interrupting). Fast fuse: backup for a FET failed short; the electronic trip (LM339) is the primary protection."
-			(at 113.03 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0637141-2c9f-43e7-acbc-a27188601268")
-		)
-		(pin "2"
-			(uuid "df891568-cc12-480a-8988-6a3d511e6892")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 191.77 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "018fdd1a-b182-4baa-859c-d6dfef23fff0")
-		(property "Reference" "#FLG01"
-			(at 191.77 76.835 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 191.77 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 191.77 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 191.77 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8a2927b9-3f60-4946-b02e-c0ef565cc9ba")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(group "StepDonwn_VIN18V_VOUT3V3_3A"
 		(uuid "bacc53ff-25a6-4ae0-b42e-14b689c16c4d")
 		(lib_id "Power:StepDonwn_VIN18V_VOUT3V3_3A")
@@ -13996,23 +14150,22 @@
 			"92252a28-2624-441d-8940-8e9407e69cad" "9258ce27-8ec2-4bb6-992e-cff168707e6a"
 			"941f7cad-7611-42bc-bf49-0af068bcaaad" "9a009f7e-5c53-45c7-bc20-6b61d3deafb5"
 			"a022d45b-92d5-4a8f-b554-328d1706813e" "a18d80e7-8fad-4a5c-b385-ee9e22b5f281"
-			"a1c0a9a0-d6e5-4297-9859-26f4d01585ef" "a666b458-38ac-41f5-bcfd-9eb3329b55c4"
-			"a8f970f5-1258-400e-98d8-2c120c3ea147" "ab0902ac-79b4-4432-8c64-8281a3d42d4d"
-			"aff44c59-3722-40b6-b450-5d90d1662813" "b330cb24-06d9-419e-b0d0-aa5f9f74575d"
-			"b51e4c31-5cb8-4395-bd77-c180033ce91c" "b6dee3a6-8b79-4dc7-b464-444457605d9a"
-			"ba2bbd72-3117-4431-a36f-7fbb9e717bf9" "ba841852-fa6b-47c6-97e8-9bdcd0d1624b"
-			"be694453-8aee-4b22-82ae-9b22753dc9e6" "c6df727f-ab17-4eb8-9d56-6ffe0b84e352"
-			"cb708857-325e-4b9f-a69b-e2c8c12f9725" "cd317c00-9f00-45c0-91ef-b42ae7a84e85"
-			"d19cf467-a66c-4864-970c-d6b4e2a898cc" "d2559f5b-6186-4cfa-a426-bc2450b89850"
-			"d3082ff7-c8b1-4300-aa71-ebf2b54a8a0d" "d37a6e43-8aec-44fc-9933-437b19be2ac6"
-			"d38e7051-76e8-4d0c-990d-4392159b4923" "d3bd39d8-fe7d-4a1f-b1d9-090fd943e4ad"
-			"d3bdd952-1247-4d33-8bfc-48b5f8b65a8a" "d5560870-f4d1-4de6-9c04-3743a6925f2d"
-			"e41c7d3e-d5b9-402d-be09-71e398757ea3" "e470f3c3-72e8-44f1-8f4f-28de9023a7a4"
-			"e6765ed3-9ff2-415c-9802-f852648ea5af" "e76365e5-8a70-41ac-af69-7fe07c7629bd"
-			"eb9d231a-6a73-4649-b85d-1156d25053f3" "ec373cba-f788-4075-a647-678c71ac0871"
-			"f2ac8fa9-2733-41ad-ab1e-b196d9989157" "f532a412-a330-44f2-9c26-781c3f5ae50f"
-			"fdb1abb6-71cb-4343-9336-421b77cbffa8" "fe79b4fd-f3ee-4fa8-825e-5a0274e71ab0"
-			"ff6fa8d5-8853-4b80-aadc-fcf34b010e99"
+			"a1c0a9a0-d6e5-4297-9859-26f4d01585ef" "a8f970f5-1258-400e-98d8-2c120c3ea147"
+			"ab0902ac-79b4-4432-8c64-8281a3d42d4d" "aff44c59-3722-40b6-b450-5d90d1662813"
+			"b330cb24-06d9-419e-b0d0-aa5f9f74575d" "b51e4c31-5cb8-4395-bd77-c180033ce91c"
+			"b6dee3a6-8b79-4dc7-b464-444457605d9a" "ba2bbd72-3117-4431-a36f-7fbb9e717bf9"
+			"ba841852-fa6b-47c6-97e8-9bdcd0d1624b" "be694453-8aee-4b22-82ae-9b22753dc9e6"
+			"c6df727f-ab17-4eb8-9d56-6ffe0b84e352" "cb708857-325e-4b9f-a69b-e2c8c12f9725"
+			"cd317c00-9f00-45c0-91ef-b42ae7a84e85" "d19cf467-a66c-4864-970c-d6b4e2a898cc"
+			"d2559f5b-6186-4cfa-a426-bc2450b89850" "d3082ff7-c8b1-4300-aa71-ebf2b54a8a0d"
+			"d37a6e43-8aec-44fc-9933-437b19be2ac6" "d38e7051-76e8-4d0c-990d-4392159b4923"
+			"d3bd39d8-fe7d-4a1f-b1d9-090fd943e4ad" "d3bdd952-1247-4d33-8bfc-48b5f8b65a8a"
+			"d5560870-f4d1-4de6-9c04-3743a6925f2d" "e41c7d3e-d5b9-402d-be09-71e398757ea3"
+			"e470f3c3-72e8-44f1-8f4f-28de9023a7a4" "e6765ed3-9ff2-415c-9802-f852648ea5af"
+			"e76365e5-8a70-41ac-af69-7fe07c7629bd" "eb9d231a-6a73-4649-b85d-1156d25053f3"
+			"ec373cba-f788-4075-a647-678c71ac0871" "f2ac8fa9-2733-41ad-ab1e-b196d9989157"
+			"f532a412-a330-44f2-9c26-781c3f5ae50f" "fdb1abb6-71cb-4343-9336-421b77cbffa8"
+			"fe79b4fd-f3ee-4fa8-825e-5a0274e71ab0" "ff6fa8d5-8853-4b80-aadc-fcf34b010e99"
 		)
 	)
 )

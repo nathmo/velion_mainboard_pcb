@@ -908,7 +908,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 2.54 0)
 					(length 3.81)
 					(name "K1"
@@ -926,7 +926,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -2.54 0)
 					(length 3.81)
 					(name "K2"
@@ -944,7 +944,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
 					(name "A"
@@ -1411,7 +1411,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 7.62 0)
 					(length 2.54)
 					(name "INPUT0"
@@ -1429,7 +1429,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 5.08 0)
 					(length 2.54)
 					(name "~{FaultRST}"
@@ -1447,7 +1447,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 2.54 0)
 					(length 2.54)
 					(name "SEn"
@@ -1465,7 +1465,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -19.05 0 0)
 					(length 2.54)
 					(name "GND"
@@ -1483,7 +1483,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 -2.54 0)
 					(length 2.54)
 					(name "SEL0"
@@ -1501,7 +1501,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 -5.08 0)
 					(length 2.54)
 					(name "SEL1"
@@ -1519,7 +1519,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin tri_state line
 					(at -19.05 -7.62 0)
 					(length 2.54)
 					(name "MultiSense"
@@ -1537,7 +1537,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -19.05 -10.16 0)
 					(length 2.54)
 					(name "INPUT1"
@@ -1555,7 +1555,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 -10.16 180)
 					(length 2.54)
 					(name "OUTPUT1"
@@ -1573,7 +1573,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 -7.62 180)
 					(length 2.54)
 					(name "OUTPUT1"
@@ -1591,7 +1591,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 -5.08 180)
 					(length 2.54)
 					(name "OUTPUT1"
@@ -1609,7 +1609,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 -2.54 180)
 					(length 2.54)
 					(name "OUTPUT1"
@@ -1627,7 +1627,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 0 180)
 					(length 2.54)
 					(name "OUTPUT0"
@@ -1645,7 +1645,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 2.54 180)
 					(length 2.54)
 					(name "OUTPUT0"
@@ -1663,7 +1663,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 5.08 180)
 					(length 2.54)
 					(name "OUTPUT0"
@@ -1681,7 +1681,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 19.05 7.62 180)
 					(length 2.54)
 					(name "OUTPUT0"
@@ -1699,7 +1699,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 19.05 10.16 180)
 					(length 2.54)
 					(name "VCC"

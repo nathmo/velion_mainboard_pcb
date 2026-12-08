@@ -1085,7 +1085,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 2.54 0)
 					(length 3.81)
 					(name "K1"
@@ -1103,7 +1103,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -2.54 0)
 					(length 3.81)
 					(name "K2"
@@ -1121,7 +1121,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
 					(name "A"
@@ -3965,16 +3965,6 @@
 		)
 		(uuid "fef10ce1-130d-4cf3-989a-754e01024cfb")
 	)
-	(wire
-		(pts
-			(xy 34.29 193.04) (xy 43.18 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9096fa-bbbc-4667-bc76-5efacac594d2")
-	)
 	(hierarchical_label "BreakLeft_SW_IN"
 		(shape input)
 		(at 247.65 71.12 0)
@@ -4150,17 +4140,6 @@
 			(justify right)
 		)
 		(uuid "f2c28209-283e-4666-b818-8365eb258050")
-	)
-	(hierarchical_label "5V"
-		(shape input)
-		(at 34.29 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1660e57e-c3fe-4ebb-8650-bbc2492af669")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12276,84 +12255,6 @@
 			(project "MainBoard"
 				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/9497394b-cb4f-459a-9f58-787826446057"
 					(reference "#PWR0264")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 43.18 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7e692ab-6f4b-4fc5-8f79-bfad26b22e5b")
-		(property "Reference" "#PWR0599"
-			(at 43.18 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 43.18 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 43.18 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b150eb61-3fdd-4698-a060-4c8e36ccfe0b")
-		)
-		(instances
-			(project "MainBoard"
-				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/9497394b-cb4f-459a-9f58-787826446057"
-					(reference "#PWR0599")
 					(unit 1)
 				)
 			)

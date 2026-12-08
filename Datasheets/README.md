@@ -41,19 +41,24 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | IIS2MDC_IC5.pdf | ST IIS2MDCTR | IC5 | LCSC C2655002 |
 | BMP581_U2.pdf | Bosch BMP581 | U2 | Bosch Sensortec |
 | Connfly_DS1031-08_J4.pdf | Connfly DS1031-08 (1.27 mm pitch!) | J4 | TME |
+| AMS_AMS1117_U52.pdf | Advanced Monolithic Systems AMS1117-3.3, 1 A SOT-223 LDO (USB-powered 3.3 V for programming; output cap >= 22 uF) | U52 | advanced-monolithic.com, LCSC C6186 |
+| Littelfuse_452_F1.pdf | Littelfuse NANO2 Slo-Blo 452/454 series sheet (2008 revision; current 2024 revision on littelfuse.com). F1 is 0452003.MRL, 3 A 125 V | F1 | Farnell, Mouser 576-0452003.MRL |
+| Pulse_PA4341_L12-L14.pdf | Pulse PA4341.XXXANLT SMT power inductor series (P820.D). L12, L14 MPN PA4341.682ANLT, 6.8 uH | L12, L14 | Farnell, Mouser 673-PA4341.682ANLT |
+| TI_LM339_U1002.pdf | TI LM339 quad comparator (heater kill path) | U1002 | ti.com |
+| onsemi_MMBT5401_Q1x01-Q1x02.pdf | onsemi MMBT5401 PNP 150 V (heater gate drive and speed-up) | Q1101-Q1102, Q1201-Q1202, Q1301-Q1302, Q1401-Q1402 | onsemi.com |
+| AOS_AO3400A_Q1001-Q1002.pdf | Alpha & Omega AO3400A N-MOSFET 30 V (HEAT_ARM, KILL) | Q1001, Q1002 | aosmd.com |
+| Diodes_BZT52C_D1002.pdf | Diodes BZT52C2V0-C51 zener series; D1002 is BZT52C5V1 (VGO rail) | D1002 | diodes.com |
+| ST_STPS3H100_D1x02-D73.pdf | ST STPS3H100U 3 A 100 V Schottky (heater freewheel, USB 3.3 V OR-ing) | D1102, D1202, D1302, D1402, D73 | st.com |
+| Phoenix_PCV-5-2-G-7.62_1720576_CN1.pdf | Phoenix Contact PCV 5/2-G-7,62, 1720576 exact-part sheet, Mouser 651-1720576 | CN1 | phoenixcontact.com |
+| Phoenix_MCV-1.5-3-G-3.81_1803439_J1102-J1402.pdf | Phoenix Contact MCV 1,5/3-G-3,81, 1803439 exact-part sheet (heater sensor connectors), Mouser 651-1803439 | J1102, J1202, J1302, J1402 | phoenixcontact.com |
+| Pulse_BMCx_BMCA000606304R7MD1_L13.pdf | Pulse BMCx molding power inductor series (BMCX.A 6/22); L13 is BMCA000606304R7MD1, 4.7 uH | L13 | Pulse, Mouser 603-BMCA0606304R7MD1 |
+| Pulse_BMRx_BMRA000505151R0MA1_L15-L16.pdf | Pulse BMRx molding power inductor series; L15, L16 are BMRA000505151R0MA1, 1 uH | L15, L16 | Pulse, Mouser 603-BMRA0505151R0MA1 |
 
 ## Missing
 
 | Part | Refs | Why |
 |---|---|---|
-| Pulse PA4341.682ANLT | L12, L14 | Pulse/Mouser downloads time out for scripts: download by hand |
-| Pulse BMCA000606304R7MD1 | L13 | same |
-| Pulse BMRA000505151R0MA1 | L15, L16 | same |
-| AMS1117-3.3 (LCSC C6186), 1 A SOT-223 LDO for the USB-powered 3.3 V | U52 | LCSC serves the PDF only to browsers: download by hand |
-| Littelfuse 0452003.MRL NANO2 slow-blow 3 A 125 V (452 series sheet) | F1 | littelfuse.com blocks scripts: download by hand |
 | 100R ferrite beads | FB1-FB28 | no MPN in the schematic |
 | L_Ferrite 1210 | L3 | no MPN in the schematic |
 | ??V/0.5W diode | D27 | part not chosen yet |
-| Phoenix Contact PCV 5/2-G-7,62 (1720576), exact-part sheet | CN1 | phoenixcontact.com blocks scripts: download by hand (family sheet is above) |
-| Phoenix Contact MCV 1,5/3-G-3,81 (1803439), exact-part sheet | J1102, J1202, J1302, J1402 | same series as the 4-pos sheet above; phoenixcontact.com blocks scripts |
-| LM339DR, MMBT5401, AO3400A, BZT52C5V1, SMF13A, STPS3H100U | U1002, Q1001-Q1002, Q1x02-Q1x03, D1001, D1x01, D1x02 | generic parts; datasheet links are in the symbol fields |
+| SMBJ60A | D1001 | generic part; datasheet link is in the symbol field |
