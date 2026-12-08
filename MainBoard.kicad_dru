@@ -37,3 +37,24 @@
 (rule "USB_Max_Uncoupled_Length"
     (constraint diff_pair_uncoupled (max 5.0mm))
     (condition "A.NetClass == 'HS_USB' && !A.insideArea('Breakout')"))
+
+# ---------------------------------------------------------
+# 5. FINE-PITCH LGA: IIS2MDCTR magnetometer (LGA-12, 0.5 mm pitch)
+# Its pads are 0.175 mm apart, below the 0.2 mm netclass clearance.
+# 0.15 mm stays well inside JLCPCB capability (0.09 mm min spacing
+# on 4-layer boards, 0.1 mm min solder mask web).
+# ---------------------------------------------------------
+(rule "IIS2MDCTR_fine_pitch"
+    (constraint clearance (min 0.15mm))
+    (condition "A.memberOfFootprint('VELION_VCU_Library:IIS2MDCTR') && B.memberOfFootprint('VELION_VCU_Library:IIS2MDCTR')"))
+
+# ---------------------------------------------------------
+# 6. RIGHT-ANGLE HEADERS J2 / J3 OVERHANG THE BOARD EDGE BY DESIGN
+# Their silkscreen body outline crosses Edge.Cuts; the fab clips it.
+# Only silk against Edge.Cuts is ignored; copper-to-edge and silk-to-silk
+# are still checked.
+# ---------------------------------------------------------
+(rule "Overhanging_headers_silk"
+    (severity ignore)
+    (constraint silk_clearance)
+    (condition "(A.memberOfFootprint('J2') || A.memberOfFootprint('J3')) && B.Layer == 'Edge.Cuts'"))

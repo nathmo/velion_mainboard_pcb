@@ -10522,7 +10522,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 36.83 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -10676,7 +10676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 58.42 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -10828,7 +10828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 121.92 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11128,7 +11128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 15.24 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11204,7 +11204,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 80.01 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11356,7 +11356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "VELION_VCU_Library:Fiducial_1mm_Mask2mm"
 			(at 101.6 280.67 0)
 			(hide yes)
 			(show_name no)
