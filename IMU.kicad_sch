@@ -2177,16 +2177,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 40.64) (xy 118.11 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "248488b5-3bf6-421c-8c8d-a10db8b3787a")
-	)
-	(wire
-		(pts
 			(xy 93.98 35.56) (xy 99.06 35.56)
 		)
 		(stroke
@@ -2387,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 49.53) (xy 107.95 40.64)
+			(xy 107.95 49.53) (xy 107.95 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2694,6 +2684,16 @@
 			(type default)
 		)
 		(uuid "cac516bc-f814-46f4-a292-132dbbf332bd")
+	)
+	(wire
+		(pts
+			(xy 107.95 43.18) (xy 118.11 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ed6261-d544-4f06-ad98-f2abeb237076")
 	)
 	(wire
 		(pts
@@ -3072,7 +3072,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0ae74a5d-56df-4df2-9625-f6e30288abac")
 		(property "Reference" "R223"
 			(at 149.606 141.224 90)
@@ -3401,7 +3401,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "143da0ad-3612-4196-b5eb-8e4e164701db")
 		(property "Reference" "R222"
 			(at 157.226 126.746 90)
