@@ -58,3 +58,33 @@
     (severity ignore)
     (constraint silk_clearance)
     (condition "(A.memberOfFootprint('J2') || A.memberOfFootprint('J3')) && B.Layer == 'Edge.Cuts'"))
+
+# ---------------------------------------------------------
+# 7. 48 V BATTERY DOMAIN ISOLATION (galvanic, functional)
+# BAT+/BAT- and everything on the heater power side must keep 4 mm
+# creepage to logic copper on the outer layers. Inner layers are solid
+# insulation (no creepage): 1 mm is plenty for 60 V. Pad-to-pad pairs
+# are checked at placement (isolators span the barrier by design).
+# ---------------------------------------------------------
+(rule "BAT_isolation_outer"
+    (layer outer)
+    (constraint clearance (min 4mm))
+    (condition "(A.hasNetclass('HEATER_10A') || A.hasNetclass('BAT_48V') || A.hasNetclass('BAT_SIG')) && !(B.hasNetclass('HEATER_10A') || B.hasNetclass('BAT_48V') || B.hasNetclass('BAT_SIG')) && B.NetName != '' && !(A.Type == 'Pad' && B.Type == 'Pad') && !B.memberOfFootprint('C103') && !B.memberOfFootprint('C104') && !B.intersectsArea('YCAP')"))
+
+(rule "BAT_isolation_inner"
+    (layer inner)
+    (constraint clearance (min 1mm))
+    (condition "(A.hasNetclass('HEATER_10A') || A.hasNetclass('BAT_48V') || A.hasNetclass('BAT_SIG')) && !(B.hasNetclass('HEATER_10A') || B.hasNetclass('BAT_48V') || B.hasNetclass('BAT_SIG')) && B.NetName != '' && !(A.Type == 'Pad' && B.Type == 'Pad')"))
+
+# Around the Y-caps C103/C104 the barrier is the cap itself (1.8 mm pad gap):
+# logic copper inside rule area YCAP only needs the same 1.8 mm.
+(rule "BAT_isolation_ycap"
+    (layer outer)
+    (constraint clearance (min 1.8mm))
+    (condition "(A.hasNetclass('HEATER_10A') || A.hasNetclass('BAT_48V') || A.hasNetclass('BAT_SIG')) && !(B.hasNetclass('HEATER_10A') || B.hasNetclass('BAT_48V') || B.hasNetclass('BAT_SIG')) && B.NetName != '' && !(A.Type == 'Pad' && B.Type == 'Pad') && !B.memberOfFootprint('C103') && !B.memberOfFootprint('C104') && B.intersectsArea('YCAP')"))
+
+# Heater gate drive: the PNP collector node and the MOSFET gate (Q1x01-C, D1x01-A1) never sit more
+# than the 15 V gate clamp away from HOUT, so 0.25 mm is enough there instead of the 0.5 mm class value.
+(rule "gate_drive_HOUT"
+    (constraint clearance (min 0.25mm))
+    (condition "(A.NetName == '/outputHeater/*/HOUT' && (B.NetName == 'Net-(Q1?01-C)' || B.NetName == 'Net-(D1?01-A1)')) || (B.NetName == '/outputHeater/*/HOUT' && (A.NetName == 'Net-(Q1?01-C)' || A.NetName == 'Net-(D1?01-A1)'))"))
