@@ -31,11 +31,13 @@
 
 # ---------------------------------------------------------
 # 4. MAXIMÁLNÍ ROZPOJENÍ PÁRU (Uncoupled Length)
-# Diferenciální pár musí vést co nejvíce spolu. 
-# Toto omezí délku, kdy jdou spoje od sebe (např. u nožiček MCU nebo USB konektoru) na 5 mm.
+# The USB port runs Full-Speed only (12 Mbit/s): the STM32H723 uses its internal FS PHY,
+# there is no ULPI high-speed PHY. FS edges last nanoseconds, so a 10 cm trace is electrically
+# short and the pair does not need to stay coupled; 5 mm was the USB 2.0 High-Speed figure.
+# The limit only catches a pair that splits along most of its length.
 # ---------------------------------------------------------
 (rule "USB_Max_Uncoupled_Length"
-    (constraint diff_pair_uncoupled (max 5.0mm))
+    (constraint diff_pair_uncoupled (max 100mm))
     (condition "A.NetClass == 'HS_USB' && !A.insideArea('Breakout')"))
 
 # ---------------------------------------------------------
@@ -88,3 +90,9 @@
 (rule "gate_drive_HOUT"
     (constraint clearance (min 0.25mm))
     (condition "(A.NetName == '/outputHeater/*/HOUT' && (B.NetName == 'Net-(Q1?01-C)' || B.NetName == 'Net-(D1?01-A1)')) || (B.NetName == '/outputHeater/*/HOUT' && (A.NetName == 'Net-(Q1?01-C)' || A.NetName == 'Net-(D1?01-A1)'))"))
+
+# Board-edge headers J2/J3: their GND pins also land on the other copper layers and the B plane,
+# so one resolved spoke per layer is enough; keeping thermal reliefs eases hand soldering.
+(rule "header_gnd_spokes"
+    (constraint min_resolved_spokes 1)
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J2') || A.memberOfFootprint('J3'))"))
