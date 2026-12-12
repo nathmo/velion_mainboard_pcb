@@ -131,7 +131,7 @@
 	(property ki_fp_filters "USB*C*Receptacle*")
 	(sheetname "/USB_PD/")
 	(sheetfile "USB_PD.kicad_sch")
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -4.5 -1.5)
