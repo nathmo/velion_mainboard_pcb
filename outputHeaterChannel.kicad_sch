@@ -9603,7 +9603,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1N4148W"
+		(property "Value" "1N4148WS"
 			(at 180.34 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9614,7 +9614,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "VELION_VCU_Library:D_SOD-123"
+		(property "Footprint" "VELION_VCU_Library:D_SOD-323"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9625,7 +9625,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061725_ST-Semtech-1N4148W_C81598.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101110_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148WS_C2128.pdf"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9647,7 +9647,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81598"
+		(property "LCSC" "C2128"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9658,7 +9658,7 @@
 				)
 			)
 		)
-		(property "Stock" "2718313"
+		(property "Stock" "5342261"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9669,7 +9669,7 @@
 				)
 			)
 		)
-		(property "Price" "0.013USD"
+		(property "Price" "0.0097USD"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9702,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "12"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9735,7 +9735,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ST(Semtech)"
+		(property "Manufacturer" "JSCJ"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9746,7 @@
 				)
 			)
 		)
-		(property "Part" "1N4148W"
+		(property "Part" "1N4148WS"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9768,7 +9768,7 @@
 				)
 			)
 		)
-		(property "Forward Voltage (Vf@If)" "1V@50mA"
+		(property "Forward Voltage (Vf@If)" "1.25V@150mA"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9779,7 +9779,7 @@
 				)
 			)
 		)
-		(property "Reverse Voltage (Vr)" "75V"
+		(property "Reverse Voltage (Vr)" "100V"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
