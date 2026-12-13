@@ -26,6 +26,7 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | Abracon_ABS07_Y6.pdf | Abracon ABS07-32.768KHZ-1-T | Y6 | Abracon |
 | BAT54S_HJC_C7420333.pdf | BAT54S (LCSC C7420333) | D3, D14, D31, D32, D44, D45 … | LCSC |
 | 1N4148W_C81598.pdf | 1N4148W (LCSC C81598) | D4, D15, D16-D26, D33-D43 … | LCSC |
+| Diodes_SD103AW_D501-D551-D601.pdf | Diodes Inc SD103AW-7-F Schottky, 40 V, 350 mA, SOD-123, VF 0.37 V max @ 20 mA (DS11013). VND7050 GND-network diodes (replaced 1N4148W, 2026-12-13) | D501, D551, D601 | LCSC C124207 |
 | VND7050AJ_U3-U15.pdf | ST VND7050AJTR | U3, U5-U15 | LCSC C443997 |
 | Vishay_SMF_series_SMF13A_SMF6V0A.pdf | Vishay SMF13A / SMF6V0A | input TVS; D29, D30 (USB VBUS and +5V, 6 V since PD was dropped) | Vishay |
 | PESD2CAN_D5.pdf | Nexperia PESD2CAN | D5 | LCSC C75176 |

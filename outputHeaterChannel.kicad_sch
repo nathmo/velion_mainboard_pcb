@@ -3968,12 +3968,6 @@
 		(uuid "beb71d54-fdc1-4939-ae37-5e02c8812ea5")
 	)
 	(junction
-		(at 231.14 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c281c27a-d2e4-4bb6-ae55-67125a3d7b36")
-	)
-	(junction
 		(at 160.02 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3984,12 +3978,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f78c1163-c940-4e05-9e27-f808f7eb0123")
-	)
-	(junction
-		(at 226.06 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f7a4885a-5acf-4a45-83d9-214389ca4096")
 	)
 	(junction
 		(at 166.37 101.6)
@@ -4226,16 +4214,6 @@
 			(type default)
 		)
 		(uuid "5c1dd99b-7804-473d-8eca-19771d86f9f4")
-	)
-	(wire
-		(pts
-			(xy 212.09 147.32) (xy 214.63 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5de89d41-cf59-460e-ab1f-10205722e12f")
 	)
 	(wire
 		(pts
@@ -4519,16 +4497,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 147.32) (xy 222.25 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f21a6e00-470c-44df-9acf-61539fb5ae64")
-	)
-	(wire
-		(pts
 			(xy 243.84 170.18) (xy 243.84 172.72)
 		)
 		(stroke
@@ -4685,6 +4653,38 @@
 			(justify left)
 		)
 		(uuid "fa95f601-6739-43ef-9798-75ff6c99109c")
+	)
+	(wire
+		(pts
+			(xy 212.09 147.32) (xy 227.33 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9493e04-0a5c-4155-bbd8-1121e2ef7a73")
+	)
+	(wire
+		(pts
+			(xy 234.95 147.32) (xy 243.84 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2820b14-9c34-4dd6-b75c-ed8095b520f1")
+	)
+	(junction
+		(at 215.9 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ee017fe-9cac-49bc-9d2f-11dc684536d2")
+	)
+	(junction
+		(at 220.98 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fd00912-b713-43c1-9eaa-d06d9a6f069d")
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:MMBT5401")
@@ -5397,7 +5397,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:C")
-		(at 231.14 151.13 0)
+		(at 220.98 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5407,7 +5407,7 @@
 		(dnp no)
 		(uuid "37907dce-4800-4cea-92f3-a02372097db4")
 		(property "Reference" "C1104"
-			(at 233.68 149.86 0)
+			(at 223.52 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5418,7 +5418,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 233.68 152.4 0)
+			(at 223.52 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5429,7 +5429,7 @@
 			)
 		)
 		(property "Footprint" "VELION_VCU_Library:C_0603_1608Metric"
-			(at 231.14 151.13 0)
+			(at 220.98 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +5440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 151.13 0)
+			(at 220.98 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5451,7 +5451,7 @@
 			)
 		)
 		(property "Description" "sensor supply decoupling at the connector"
-			(at 231.14 151.13 0)
+			(at 220.98 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +5490,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 154.94 0)
+		(at 220.98 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5500,7 +5500,7 @@
 		(dnp no)
 		(uuid "3c40206f-6630-4260-a55e-6e51755db0f8")
 		(property "Reference" "#PWR1105"
-			(at 231.14 161.29 0)
+			(at 220.98 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5511,7 +5511,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 158.75 0)
+			(at 220.98 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5521,7 +5521,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 154.94 0)
+			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5532,7 +5532,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 154.94 0)
+			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5543,7 +5543,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 154.94 0)
+			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6895,7 +6895,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:1206L005-60WR")
-		(at 218.44 147.32 90)
+		(at 231.14 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6905,7 +6905,7 @@
 		(dnp no)
 		(uuid "92acf618-4919-4709-a948-cf3df90db07c")
 		(property "Reference" "F1102"
-			(at 218.44 144.78 90)
+			(at 231.14 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6915,7 +6915,7 @@
 			)
 		)
 		(property "Value" "1206L005/60WR"
-			(at 218.44 149.86 90)
+			(at 231.14 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6925,7 +6925,7 @@
 			)
 		)
 		(property "Footprint" "VELION_VCU_Library:PPTC_1206_3216Metric"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6936,7 +6936,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/products/polyswitch-resettable-pptcs/surface-mount/1206l"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6947,7 +6947,7 @@
 			)
 		)
 		(property "Description" "PPTC resettable fuse 60V, 50mA hold / 150mA trip, 3.6R, 1206"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6958,7 +6958,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6969,7 +6969,7 @@
 			)
 		)
 		(property "MPN" "1206L005/60WR"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6980,7 +6980,7 @@
 			)
 		)
 		(property "LCSC" "C315892"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6991,7 +6991,7 @@
 			)
 		)
 		(property "Mouser" "576-1206L005/60WR"
-			(at 218.44 147.32 0)
+			(at 231.14 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7602,7 +7602,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 154.94 0)
+		(at 215.9 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7612,7 +7612,7 @@
 		(dnp no)
 		(uuid "abe715cf-808c-4bbf-803e-8f8b4960d970")
 		(property "Reference" "#PWR1106"
-			(at 226.06 161.29 0)
+			(at 215.9 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7623,7 +7623,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 226.06 158.75 0)
+			(at 215.9 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7633,7 +7633,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 154.94 0)
+			(at 215.9 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7644,7 +7644,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 154.94 0)
+			(at 215.9 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +7655,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 226.06 154.94 0)
+			(at 215.9 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7917,7 +7917,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:SMF5.0CA")
-		(at 226.06 151.13 270)
+		(at 215.9 151.13 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7927,7 +7927,7 @@
 		(dnp no)
 		(uuid "be6c0e6f-412a-495f-a1cb-798810e9841f")
 		(property "Reference" "D1103"
-			(at 224.79 152.4 90)
+			(at 214.63 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7938,7 +7938,7 @@
 			)
 		)
 		(property "Value" "SMF5.0CA"
-			(at 224.79 154.94 90)
+			(at 214.63 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7949,7 +7949,7 @@
 			)
 		)
 		(property "Footprint" "VELION_VCU_Library:D_SMF"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7960,7 +7960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7971,7 +7971,7 @@
 			)
 		)
 		(property "Description" "200W bidirectional TVS, 5V standoff, 9.2V clamp, SOD-123FL"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7982,7 +7982,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7993,7 +7993,7 @@
 			)
 		)
 		(property "MPN" "SMF5.0CA"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,7 +8004,7 @@
 			)
 		)
 		(property "LCSC" "C1851363"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8015,7 +8015,7 @@
 			)
 		)
 		(property "Mouser" "576-SMF5.0CA"
-			(at 226.06 151.13 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
