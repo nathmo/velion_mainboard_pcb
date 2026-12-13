@@ -27,6 +27,7 @@ RULES = {
     # ---- capacitors -------------------------------------------------------------
     ("470nF", "C_0603_1608Metric"): ("C1623", "B", "CL10B474KA8NNNC 25V X7R, inputs clamped to 3.3V"),
     ("4u7/100V/X7S", "C_1210_3225Metric"): ("C697607", "E", "Taiyo HMK325C7475KN-TE 100V X7S"),
+    ("100u/25V", "CP_Elec_6.3x7.7"): ("C3338", "E", "Lelon RVT1E101M0607 aluminium electrolytic, brick output bulk"),
     ("2n2/2kV/X7R", "C_1210_3225Metric"): ("C304014", "E", "Fenghua 1210B222K202NT 2kV X7R"),
     ("10u/25V/X5R", "C_0805_2012Metric"): ("C15850", "B", "Samsung CL21A106KAYNNNE 25V X5R"),
     ("0u1", "C_0603_1608Metric"): ("C14663", "B", "Yageo CC0603KRX7R9BB104 50V X7R"),
@@ -64,6 +65,7 @@ RULES = {
     ("22R", "R_0603_1608Metric"): ("C23345", "B", ""),
     ("10R", "R_0603_1608Metric"): ("C22859", "B", ""),
     ("1M", "R_1206_3216Metric"): ("C17927", "B", ""),
+    ("1R", "R_1206_3216Metric"): ("C17928", "B", "UNI-ROYAL 1206W4F100KT5E, brick input damper"),
     ("120R", "R_0603_1608Metric"): ("C22787", "B", ""),
     ("20k", "R_0603_1608Metric"): ("C4184", "B", ""),
     ("15k", "R_0603_1608Metric"): ("C22809", "B", ""),
@@ -111,6 +113,7 @@ RULES = {
     ("USB_C_2.0", "USB_C_Receptacle_GCT_USB4110-GF-A"): ("C5143397", "E", "GCT USB4110-GF-A"),
     ("USBLC6-2P6", "SOT-666"): ("C2827693", "E", ""),
     ("AMS1117-3.3", "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR"): ("C6186", "B", ""),
+    ("LM66100DCK", "SOT-363_SC-70-6"): ("C2869734", "E", "TI LM66100DCKR ideal diode, 3.3 V back-feed block"),
     ("STM32H723ZGT6", "LQFP-144_20x20mm_P0.5mm"): ("C730146", "E", ""),
     ("24AA02-OT", "SOT-23-5"): ("C478090", "E", "24AA02T-I/OT"),
     ("BMP581", "BMP581"): ("C5362283", "E", ""),
