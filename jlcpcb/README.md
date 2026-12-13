@@ -5,8 +5,8 @@ Files for ordering the main board as a **JLCPCB-only build**: every part is stoc
 | File | Use |
 |---|---|
 | `MainBoard-gerbers.zip` | Gerbers + Excellon drill, 4 layers, absolute origin |
-| `BOM-JLCPCB.csv` | Assembly BOM, one line per LCSC part (95 lines, 592 parts) |
-| `CPL-JLCPCB.csv` | Placement file; all parts on top except U101 (Bottom, THT) |
+| `BOM-JLCPCB.csv` | Assembly BOM, one line per LCSC part (95 lines, 596 parts) |
+| `CPL-JLCPCB.csv` | Placement file; all parts on top except U101 (Bottom, THT) and D1106/D1206/D1306/D1406 (Bottom, SOD-123) |
 | `self-fit.csv` | Parts JLCPCB does not fit (only J361, no part) |
 
 Regenerate after any schematic or layout change:
@@ -28,10 +28,12 @@ State after the changes below: ERC 0, DRC 0, unconnected 0, schematic parity 0.
   - 4 layers, 150 × 150 mm, 1.6 mm.
   - Green is the only colour Economic 4-layer offers.
 - **Assembly, 2 to 50 boards:** use **Economic**.
-  - Economic only assembles one side, so U101 cannot be fitted. Untick U101 in JLCPCB's BOM check, or delete its line from both CSV files.
-  - Order U101 (C41355399) in the same order as a loose part. We solder its 6 pins.
-  - That is the only hand work.
-- **Assembly, more than 50 boards, or no hand work at all:** use **Standard**, double-sided. U101 is then hand-soldered by JLCPCB on the bottom.
+  - Economic only assembles one side (top), so the bottom parts are not fitted:
+    - U101: untick it in JLCPCB's BOM check, or delete its line from both CSV files.
+    - D1106/D1206/D1306/D1406 (1N4148W, SOD-123): delete their four rows from the CPL. They stay in the shared 1N4148W BOM line.
+  - Order U101 (C41355399) and 4 × 1N4148W (C81598) in the same order as loose parts.
+  - Hand work: U101's 6 pins and the four SOD-123 diodes (8 joints), all on the bottom.
+- **Assembly, more than 50 boards, or no hand work at all:** use **Standard**, double-sided. JLCPCB machine-places D1106–D1406 on the bottom and hand-solders U101. The bottom side is already paid for by U101, so the diodes add no setup cost.
 - **Board meets Economic's limits:**
   - Smallest part is 0402 (C341/C342).
   - Finest pitch is 0.5 mm (LQFP-144, LGA sensors).
@@ -51,6 +53,8 @@ PCB fab, shipping and customs are **estimates**, so check them in the JLCPCB car
 - **Shipping:** DHL to CZ, by weight.
 - **Customs clearance:** DHL charges about 2 % of the taxes, minimum about €15 ([EU customs FAQ](https://jlcpcb.com/help/article/eu-customs-reform-faq)).
 - **Import duty** on assembled boards (0–3 %) is not included.
+
+The table predates the four 1N4148W diodes D1106–D1406 (section 3 below). They join an existing Basic line (C81598, about $0.01 each) and add 8 SMT joints per board on Standard, so the totals move by cents.
 
 3 boards means 5 PCBs made (JLCPCB minimum) with 3 assembled. Parts are bought at the order quantity plus JLCPCB's attrition and minimum lots (e.g. 20 for Basic resistors).
 
@@ -148,6 +152,15 @@ Same value and footprint, with an LCSC part in place of the schematic MPN:
 The Kefa pins are square: 0.8 mm on the 3.81 mm parts, 1.0 mm on the 5.08 and 7.62 mm parts. Their pin positions match the Phoenix footprints, so only the drill sizes in `VELION_VCU_Library.pretty` changed. Pad copper was kept, and DRC is clean. The Kefa bodies were checked against neighbouring courtyards in both orientations.
 
 The 3D models still show the original parts. Their footprints and outlines are unchanged.
+
+### 3. Review fixes ported from dev02 (53bbac4)
+
+| Ref | Change | Why |
+|---|---|---|
+| JP211 | Bridged solder jumper on the bottom, between VBUS and the D211 anode | Cut it to stop USB VBUS back-feeding +5V, and +12V through the 12 V buck's body diode. Copper only, not in the BOM. |
+| D1106, D1206, D1306, D1406 | 1N4148W (C81598) across R1n03, on the bottom | Gate turn-on current bypasses R1n03, so Q1n02's base-emitter junction stays under ~0.7 V reverse (VEBO 5 V). |
+
+The front around each gate driver is full, so the diodes sit on the bottom, between the HOUT pours. This is why Economic assembly now needs them hand-soldered (see Order settings).
 
 ### RT8293A compensation
 
