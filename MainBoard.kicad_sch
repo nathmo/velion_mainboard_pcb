@@ -10100,6 +10100,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "self-fit"
+			(at 17.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f61bb8d-e9b1-4020-8473-bd024f3d051f")
 		)
@@ -10202,7 +10213,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3580473"
+		(property "LCSC" ""
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10226,6 +10237,17 @@
 		)
 		(property "Mating plug" "MC 1,5/7-ST-3,81 (1803620), Mouser 651-1803620, LCSC C480582"
 			(at 17.78 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "self-fit"
+			(at 17.78 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10319,6 +10341,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 363.22 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 363.22 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "self-fit"
 			(at 363.22 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -10925,6 +10969,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 378.46 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 378.46 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "self-fit"
 			(at 378.46 53.34 0)
 			(hide yes)
 			(show_name no)

@@ -5415,6 +5415,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C3021136"
+			(at 85.09 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 85.09 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0172fba3-1afb-49a9-a0c4-d6e84b54cd02")
 		)
@@ -5550,6 +5572,28 @@
 		)
 		(property "Supplier Price" "1.27"
 			(at 175.26 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 176.2252 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 176.2252 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5765,6 +5809,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 94.742 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 94.742 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5a5c28f4-7fb8-4b5e-9b67-33c86a63e09c")
 		)
@@ -5870,6 +5936,28 @@
 			)
 		)
 		(property "Supplier" "TME"
+			(at 22.86 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17514"
+			(at 22.86 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
 			(at 22.86 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6170,7 +6258,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4u7/X7R/50V"
+		(property "Value" "4u7/100V/X7S"
 			(at 80.772 92.202 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6214,7 +6302,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" "TDK"
 			(at 78.74 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -6225,7 +6313,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL32B475KBUYNNE"
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
 			(at 78.74 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -6260,6 +6348,28 @@
 		)
 		(property "Supplier Price" "2.96"
 			(at 78.74 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C697607"
+			(at 79.7052 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 79.7052 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6514,6 +6624,28 @@
 			)
 		)
 		(property "Description" "Schottky diode"
+			(at 200.66 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C18199192"
+			(at 200.66 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
 			(at 200.66 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -6907,6 +7039,28 @@
 		)
 		(property "Supplier Price" "25.47"
 			(at 30.48 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5143397"
+			(at 34.29 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 34.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,6 +7504,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 272.7452 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 272.7452 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "780f3821-6306-481a-8ff9-9c5f8939b8a1")
 		)
@@ -7477,6 +7653,28 @@
 		)
 		(property "Supplier Price" "0.59"
 			(at 158.75 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 159.7152 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 159.7152 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7622,6 +7820,28 @@
 		)
 		(property "Supplier Price" "5.78"
 			(at 99.06 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2827693"
+			(at 111.76 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 111.76 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7869,6 +8089,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C3021136"
+			(at 74.93 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 74.93 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0172fba3-1afb-49a9-a0c4-d6e84b54cd03")
 		)
@@ -7980,6 +8222,17 @@
 			)
 		)
 		(property "LCSC" "C6186"
+			(at 190.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
 			(at 190.5 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8359,6 +8612,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 102.362 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 102.362 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "08608bbc-86c9-460a-a6c5-6f9528a8b7f7")
 		)
@@ -8729,6 +9004,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C19077499"
+			(at 266.7 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 266.7 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88011cfe-6233-440e-b8bf-c9528d147f5b")
 		)
@@ -9001,7 +9298,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32398"
+		(property "LCSC" "C283521"
 			(at 214.63 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9013,6 +9310,17 @@
 			)
 		)
 		(property "Mouser" "511-STPS3H100U"
+			(at 214.63 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
 			(at 214.63 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9243,6 +9551,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C19077499"
+			(at 83.82 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 83.82 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "05fafe02-834b-448f-8927-cb0d1f55b36c")
 		)
@@ -9375,6 +9705,28 @@
 		)
 		(property "Supplier Price" "2.84"
 			(at 207.01 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 207.9752 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" ""
+			(at 207.9752 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
