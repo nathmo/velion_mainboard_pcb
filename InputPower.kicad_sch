@@ -6409,7 +6409,7 @@
 				)
 			)
 		)
-		(property "Value" "RT8293BHZSP"
+		(property "Value" "RT8293AHZSP"
 			(at 118.11 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6431,7 +6431,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.richtek.com/assets/product_file/RT8293B/DS8293B-04.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C116810.html"
 			(at 133.35 280.01 0)
 			(hide yes)
 			(show_name no)
@@ -6476,7 +6476,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "RICHTEK"
+		(property "Manufacturer" "Richtek"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6487,7 +6487,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RT8293BHZSP"
+		(property "Manufacturer Part Number" "RT8293AHZSP"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6509,7 +6509,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C193379"
+		(property "LCSC" "C116810"
 			(at 133.35 180.01 0)
 			(hide yes)
 			(show_name no)
@@ -6521,7 +6521,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 133.35 180.01 0)
 			(hide yes)
 			(show_name no)
@@ -6903,7 +6903,7 @@
 				)
 			)
 		)
-		(property "Value" "4u7/5A"
+		(property "Value" "10u/6A"
 			(at 161.29 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6924,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cz.mouser.com/datasheet/3/203/1/BMCx_Series.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5298371.html"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6945,7 +6945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "PULSE"
+		(property "Manufacturer" "Cenker"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6956,7 +6956,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" " BMCA000606304R7MD1 "
+		(property "Manufacturer Part Number" "FXL0840-100-M"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +7000,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5359251"
+		(property "LCSC" "C5298371"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8994,7 +8994,7 @@
 				)
 			)
 		)
-		(property "Value" "6u8/5A"
+		(property "Value" "15u/5A"
 			(at 161.29 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9015,7 +9015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/pulse_plei-s-a0006349355-1.pdf?_gl=1*1shbyhg*_gcl_aw*R0NMLjE3ODM1MDAwODYuQ2p3S0NBanc2cmZTQmhBcUVpd0FfeW9jcHR4VGR4RmpSSW41QTNfSjU2eFdITlMxYVZLTU5QYWRwM1FqUkwwSVMybC1Id0JEcXg3UTd4b0NQNWNRQXZEX0J3RQ..*_gcl_au*MzI3Nzg3NDAyLjE3ODMxNTcyODYuMTAwODk5MzYwNC4xNzgzNTA2OTkyLjE3ODM1MDc4MTU.*_ga*OTg4NzU4ODYwLjE3NDQyMDI4MzI.*_ga_15W4STQT4T*czE3ODM1MDY2ODIkbzE1NiRnMSR0MTc4MzUwNzkxMSRqNjAkbDAkaDA."
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5298372.html"
 			(at 162.56 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9036,7 +9036,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "PULSE"
+		(property "Manufacturer" "Cenker"
 			(at 162.56 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9047,7 +9047,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" " PA4341.682ANLT "
+		(property "Manufacturer Part Number" "FXL0840-150-M"
 			(at 162.56 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9091,7 +9091,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5359253"
+		(property "LCSC" "C5298372"
 			(at 162.56 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9401,7 +9401,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2n2"
+		(property "Value" "3n3"
 			(at 141.986 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9499,7 +9499,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1604"
+		(property "LCSC" "C1613"
 			(at 135.89 101.2952 0)
 			(hide yes)
 			(show_name no)
@@ -10971,7 +10971,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "13k"
 			(at 158.75 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11057,7 +11057,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C31850"
+		(property "LCSC" "C22797"
 			(at 158.75 147.828 90)
 			(hide yes)
 			(show_name no)
@@ -13486,7 +13486,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2n2"
+		(property "Value" "3n3"
 			(at 149.606 148.082 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13584,7 +13584,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1604"
+		(property "LCSC" "C1613"
 			(at 143.51 147.0152 0)
 			(hide yes)
 			(show_name no)
@@ -14299,7 +14299,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "VRB4812LD-50WR3"
 			(at 156.21 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14320,7 +14320,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C41355399.html"
 			(at 156.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14342,7 +14342,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C41355399"
 			(at 156.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14353,7 +14353,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
+			(at 156.21 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "VRB4812LD-50WR3"
+			(at 156.21 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YLPTEC"
 			(at 156.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14574,7 +14596,7 @@
 				)
 			)
 		)
-		(property "Value" "RT8293BHZSP"
+		(property "Value" "RT8293AHZSP"
 			(at 127 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14596,7 +14618,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.richtek.com/assets/product_file/RT8293B/DS8293B-04.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C116810.html"
 			(at 142.24 325.73 0)
 			(hide yes)
 			(show_name no)
@@ -14641,7 +14663,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "RICHTEK"
+		(property "Manufacturer" "Richtek"
 			(at 115.57 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -14652,7 +14674,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RT8293BHZSP"
+		(property "Manufacturer Part Number" "RT8293AHZSP"
 			(at 115.57 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -14674,7 +14696,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C193379"
+		(property "LCSC" "C116810"
 			(at 142.24 225.73 0)
 			(hide yes)
 			(show_name no)
@@ -14686,7 +14708,7 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 142.24 225.73 0)
 			(hide yes)
 			(show_name no)
@@ -15087,7 +15109,7 @@
 				)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "20k"
 			(at 156.21 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15173,7 +15195,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4216"
+		(property "LCSC" "C4184"
 			(at 156.21 102.108 90)
 			(hide yes)
 			(show_name no)

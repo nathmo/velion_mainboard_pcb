@@ -6048,7 +6048,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCV 1,5/3-G-3,81"
+		(property "Value" "KF2EDGV-3.81-3P"
 			(at 251.46 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6070,7 +6070,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/product/1803439"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C441333.html"
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6092,7 +6092,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Cixi Kefa"
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6103,7 +6103,7 @@
 				)
 			)
 		)
-		(property "MPN" "1803439"
+		(property "MPN" "KF2EDGV-3.81-3P"
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6114,7 +6114,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-1803439"
+		(property "Mouser" ""
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6136,7 +6136,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C480525"
+		(property "LCSC" "C441333"
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6147,7 +6147,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 254 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -9205,7 +9205,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MSTBVA 2,5/2-G-5,08"
+		(property "Value" "KF2EDGV-5.08-2P"
 			(at 251.46 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9227,7 +9227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C441354.html"
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9249,7 +9249,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Cixi Kefa"
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +9260,7 @@
 				)
 			)
 		)
-		(property "MPN" "1755736"
+		(property "MPN" "KF2EDGV-5.08-2P"
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9271,7 +9271,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C480503"
+		(property "LCSC" "C441354"
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9282,7 +9282,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-1755736"
+		(property "Mouser" ""
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9304,7 +9304,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)

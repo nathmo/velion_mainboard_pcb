@@ -4286,7 +4286,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCV 1,5/4-G-3,81"
+		(property "Value" "KF2EDGV-3.81-4P"
 			(at 137.16 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4308,7 +4308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/1803442"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C441334.html"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4330,7 +4330,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Cixi Kefa"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4341,7 +4341,7 @@
 				)
 			)
 		)
-		(property "MPN" "1803442"
+		(property "MPN" "KF2EDGV-3.81-4P"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4352,7 +4352,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C480518"
+		(property "LCSC" "C441334"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4363,7 +4363,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-1803442"
+		(property "Mouser" ""
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4385,7 +4385,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)

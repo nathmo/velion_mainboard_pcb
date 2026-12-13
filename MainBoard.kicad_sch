@@ -10002,7 +10002,7 @@
 				)
 			)
 		)
-		(property "Value" "PCV 5/2-G-7,62"
+		(property "Value" "KF2EDGV-7.62-2P"
 			(at 23.622 18.796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10023,7 +10023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-pcv-5-2-g-762-1720576"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C441364.html"
 			(at 17.78 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10045,7 +10045,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Cixi Kefa"
 			(at 17.78 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10056,7 +10056,7 @@
 				)
 			)
 		)
-		(property "MPN" "1720576"
+		(property "MPN" "KF2EDGV-7.62-2P"
 			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10067,7 +10067,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6391763"
+		(property "LCSC" "C441364"
 			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10078,7 +10078,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-1720576"
+		(property "Mouser" ""
 			(at 17.78 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10100,7 +10100,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 17.78 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10148,7 +10148,7 @@
 				)
 			)
 		)
-		(property "Value" "MCV 1,5/7-G-3,81"
+		(property "Value" "KF2EDGV-3.81-7P"
 			(at 22.86 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10169,7 +10169,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/1803471"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C441337.html"
 			(at 17.78 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10191,7 +10191,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Cixi Kefa"
 			(at 17.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10202,7 +10202,7 @@
 				)
 			)
 		)
-		(property "MPN" "1803471"
+		(property "MPN" "KF2EDGV-3.81-7P"
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10213,7 +10213,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C441337"
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10224,7 +10224,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-1803471"
+		(property "Mouser" ""
 			(at 17.78 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10246,7 +10246,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 17.78 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10351,7 +10351,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42163078"
 			(at 363.22 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -10362,7 +10362,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
+			(at 363.22 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "HC-PZ254-13.8L-2x25PWA"
+			(at 363.22 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HC"
 			(at 363.22 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -10979,7 +11001,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42163078"
 			(at 378.46 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10990,7 +11012,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
+			(at 378.46 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "HC-PZ254-13.8L-2x25PWA"
+			(at 378.46 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HC"
 			(at 378.46 53.34 0)
 			(hide yes)
 			(show_name no)

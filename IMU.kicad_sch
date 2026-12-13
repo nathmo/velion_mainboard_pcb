@@ -6891,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Value" "IIS2MDCTR"
+		(property "Value" "LIS2MDLTR"
 			(at 144.526 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6913,7 +6913,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/iis2mdc.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C919695.html"
 			(at 157.48 267.31 0)
 			(hide yes)
 			(show_name no)
@@ -6996,7 +6996,7 @@
 				(justify left top)
 			)
 		)
-		(property "LCSC" "C2655002"
+		(property "LCSC" "C919695"
 			(at 157.48 167.31 0)
 			(hide yes)
 			(show_name no)
@@ -7008,7 +7008,31 @@
 				(justify left top)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
+			(at 157.48 167.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer Part Number" "LIS2MDLTR"
+			(at 157.48 167.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
 			(at 157.48 167.31 0)
 			(hide yes)
 			(show_name no)

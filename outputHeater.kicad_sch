@@ -6009,7 +6009,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBA 1-0512"
+		(property "Value" "B0512S-1WR3"
 			(at 238.76 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6031,7 +6031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/products/tba1.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C7465188.html"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6053,7 +6053,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Traco Power"
+		(property "Manufacturer" "Mornsun"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6064,7 +6064,7 @@
 				)
 			)
 		)
-		(property "MPN" "TBA 1-0512"
+		(property "MPN" "B0512S-1WR3"
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6086,7 +6086,7 @@
 				)
 			)
 		)
-		(property "Mouser" "495-TBA1-0512"
+		(property "Mouser" ""
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6108,7 +6108,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "self-fit"
+		(property "JLCPCB" ""
 			(at 238.76 58.42 0)
 			(hide yes)
 			(show_name no)

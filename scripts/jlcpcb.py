@@ -79,7 +79,6 @@ RULES = {
     ("100R", "L_0603_1608Metric"): ("C14709", "B", "Murata BLM18PG121SN1D 120R@100MHz 2 A"),
     ("6u8/5A", "L_APV_APH0850"): ("C5359253", "E", "Cenker FXL0840-6R8-M 8.8x8.2 mm, 8 A sat"),
     ("1u/5A", "L_APV_APH0650"): ("C167216", "E", "Cenker FXL0630-1R0-M 7x6.6 mm, 12 A sat"),
-    ("4u7/5A", "L_APV_APH0850"): ("C5359251", "E", "Cenker FXL0840-4R7-M 8.8x8.2 mm, 9.5 A sat"),
     ("10u/450mA", "L_1210_3225Metric"): ("C250231", "E", "TDK NLCV32T-100K-EF (same as MPN)"),
     ("L_Ferrite", "L_1210_3225Metric"): ("C139202", "E", "Sunlord CBW322513U101T 100R@100MHz 4 A (value not set in schematic)"),
     # ---- diodes -------------------------------------------------------------------
@@ -123,26 +122,35 @@ RULES = {
     ("12M", "Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm"): ("C9002", "B", "YXC X322512MSB4SI 12 MHz 20 pF, 3225-4P"),
     ("32,768kHz", "Crystal_SMD_EuroQuartz_EQ161-2Pin_3.2x1.5mm"): ("", "", "DNP"),
     ("YX-SMD9650", "BUZ-SMD_L9.6-W9.6-LS10.0-R"): ("C781888", "E", ""),
-    # ---- through-hole connectors and modules: we fit them ---------------------------
-    ("PCV 5/2-G-7,62", "CONN-TH_1720576"): ("C6391763", SELF, "THT"),
-    ("MCV 1,5/7-G-3,81", "PhoenixContact_MCV_1,5_7-G-3.81_1x07_P3.81mm_Vertical"): ("", SELF, "THT, not stocked at LCSC"),
-    ("MCV 1,5/4-G-3,81", "PhoenixContact_MCV_1,5_4-G-3.81_1x04_P3.81mm_Vertical"): ("C480518", SELF, "THT"),
-    ("MSTBVA 2,5/2-G-5,08", "PhoenixContact_MSTBVA_2,5_2-G-5,08_1x02_P5.08mm_Vertical"): ("C480503", SELF, "THT"),
-    ("MCV 1,5/3-G-3,81", "PhoenixContact_MCV_1,5_3-G-3.81_1x03_P3.81mm_Vertical"): ("C480525", SELF, "THT"),
-    ("Conn_02x25_Odd_Even", "PinHeader_2x25_P2.54mm_Horizontal"): ("", SELF, "THT"),
-    ("TBA 1-0512", "PWRM-TH_4P-L11.6-W6.0-P2.54"): ("C7465188", SELF, "THT module; B0512S-1WR3 is the LCSC drop-in"),
+    # ---- JLCPCB-only variant: through-hole parts fitted by JLCPCB too ----------------
+    ("RT8293AHZSP", "SOIC127P600X175-9N"): ("C116810", "E", "Richtek RT8293AHZSP, 340 kHz, pin-compatible with RT8293B"),
+    ("LIS2MDLTR", "IIS2MDCTR"): ("C919695", "E", "ST LIS2MDLTR, same LGA-12 and registers as IIS2MDC"),
+    ("VRB4812LD-50WR3", "Untitled"): ("C41355399", "E", "YLPTEC 50 W 2x1 brick, 36-75 V in, same pin positions as PRC60 (bottom side)"),
+    ("B0512S-1WR3", "PWRM-TH_4P-L11.6-W6.0-P2.54"): ("C7465188", "E", "Mornsun-style B0512S-1WR3, drop-in for TBA 1-0512"),
+    ("15u/5A", "L_APV_APH0850"): ("C5298372", "E", "Cenker FXL0840-150-M 8.8x8.2 mm, 5.5 A sat (RT8293A 5 V table: 15 uH)"),
+    ("10u/6A", "L_APV_APH0850"): ("C5298371", "E", "Cenker FXL0840-100-M 8.8x8.2 mm, 8 A sat (RT8293A 3.3 V table: 10 uH)"),
+    ("13k", "R_0603_1608Metric"): ("C22797", "B", ""),
+    ("3n3", "C_0603_1608Metric"): ("C1613", "B", "Samsung CL10B332KB8NNNC 50V X7R"),
+    ("KF2EDGV-7.62-2P", "CONN-TH_1720576"): ("C441364", "E", "Kefa, pins in the middle row of the PCV footprint, 1.6 mm holes"),
+    ("KF2EDGV-3.81-7P", "PhoenixContact_MCV_1,5_7-G-3.81_1x07_P3.81mm_Vertical"): ("C441337", "E", "Kefa, 1.4 mm holes"),
+    ("KF2EDGV-3.81-4P", "PhoenixContact_MCV_1,5_4-G-3.81_1x04_P3.81mm_Vertical"): ("C441334", "E", "Kefa, 1.4 mm holes"),
+    ("KF2EDGV-3.81-3P", "PhoenixContact_MCV_1,5_3-G-3.81_1x03_P3.81mm_Vertical"): ("C441333", "E", "Kefa, 1.4 mm holes"),
+    ("KF2EDGV-5.08-2P", "PhoenixContact_MSTBVA_2,5_2-G-5,08_1x02_P5.08mm_Vertical"): ("C441354", "E", "Kefa, 1.6 mm holes"),
+    ("Conn_02x25_Odd_Even", "PinHeader_2x25_P2.54mm_Horizontal"): ("C42163078", "E", "HC-PZ254-13.8L-2x25PWA right-angle header"),
     ("Conn_01x06_Pin", "Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"): ("", SELF, "pads only, no part"),
 }
 
 # ref -> (LCSC, class, note); wins over RULES
-REF_OVERRIDES = {
-    "U101": ("", SELF, "PRC60-48-S12 brick, THT on the back, not sold by LCSC"),
-    "IC111": ("C193379", SELF, "RT8293BHZSP: LCSC stock 3 pcs, fit ourselves until restocked"),
-    "IC131": ("C193379", SELF, "RT8293BHZSP: LCSC stock 3 pcs, fit ourselves until restocked"),
-    "IC421": ("C2655002", SELF, "IIS2MDCTR: LCSC stock 1 pc, fit ourselves (LGA-12 2x2: hot air)"),
-}
+REF_OVERRIDES = {}
 
-# value / field changes made for JLCPCB on this branch (applied by `apply`, idempotent)
+LCSC_URL = "https://www.lcsc.com/product-detail/{}.html"
+
+# value / field changes made for JLCPCB on this branch (applied by `apply`, idempotent).
+# "MPN*" sets "Manufacturer Part Number" and also "MPN" where a symbol uses that name;
+# a key starting with "?" is only changed where the field already exists.
+def _part(value, mpn, mfr, lcsc):
+    return {"Value": value, "MPN*": mpn, "Manufacturer": mfr, "Datasheet": LCSC_URL.format(lcsc), "?Mouser": ""}
+
 FIELD_CHANGES = {
     # 11k8 is Extended; 62k/12k gives 0.808 V * (1 + 62/12) = 4.98 V instead of 5.05 V
     "R122": {"Value": "12k"},
@@ -154,6 +162,29 @@ FIELD_CHANGES = {
     "Y341": {"Manufacturer Part Number": "X322512MSB4SI", "Manufacturer": "YXC"},
     "C341": {"Value": "33p", "Manufacturer Part Number": "0402CG330J500NT", "Manufacturer": "FH"},
     "C342": {"Value": "33p", "Manufacturer Part Number": "0402CG330J500NT", "Manufacturer": "FH"},
+    # RT8293B (1.2 MHz, not stocked) -> RT8293A (340 kHz): values from the RT8293A Table 1
+    # (5 V: Rc 20k, Cc 3.3 nF, L 15 uH; 3.3 V: Rc 13k, Cc 3.3 nF, L 10 uH; dividers unchanged)
+    "IC111": _part("RT8293AHZSP", "RT8293AHZSP", "Richtek", "C116810"),
+    "IC131": _part("RT8293AHZSP", "RT8293AHZSP", "Richtek", "C116810"),
+    "R112": {"Value": "20k"},
+    "C115": {"Value": "3n3"},
+    "R132": {"Value": "13k"},
+    "C135": {"Value": "3n3"},
+    "L121": {"Value": "15u/5A", "MPN*": "FXL0840-150-M", "Manufacturer": "Cenker", "Datasheet": LCSC_URL.format("C5298372")},
+    "L141": {"Value": "10u/6A", "MPN*": "FXL0840-100-M", "Manufacturer": "Cenker", "Datasheet": LCSC_URL.format("C5298371")},
+    # IIS2MDC (not stocked) -> LIS2MDL, same package, pinout and register map
+    "IC421": _part("LIS2MDLTR", "LIS2MDLTR", "STMicroelectronics", "C919695"),
+    # PRC60-48-S12 -> 50 W 2"x1" brick, same hole positions and functions, CTRL open = on
+    "U101": _part("VRB4812LD-50WR3", "VRB4812LD-50WR3", "YLPTEC", "C41355399"),
+    "U1001": _part("B0512S-1WR3", "B0512S-1WR3", "Mornsun", "C7465188"),
+    # Phoenix headers -> Kefa KF2EDGV (same pitch and pin positions; plugs: KF2EDGK)
+    "CN1": _part("KF2EDGV-7.62-2P", "KF2EDGV-7.62-2P", "Cixi Kefa", "C441364"),
+    "CN2": _part("KF2EDGV-3.81-7P", "KF2EDGV-3.81-7P", "Cixi Kefa", "C441337"),
+    "J1": _part("KF2EDGV-3.81-4P", "KF2EDGV-3.81-4P", "Cixi Kefa", "C441334"),
+    "J1102": _part("KF2EDGV-3.81-3P", "KF2EDGV-3.81-3P", "Cixi Kefa", "C441333"),
+    "J1101": _part("KF2EDGV-5.08-2P", "KF2EDGV-5.08-2P", "Cixi Kefa", "C441354"),
+    "J2": {"MPN*": "HC-PZ254-13.8L-2x25PWA", "Manufacturer": "HC", "?Mouser": ""},
+    "J3": {"MPN*": "HC-PZ254-13.8L-2x25PWA", "Manufacturer": "HC", "?Mouser": ""},
 }
 
 PROJECT = "MainBoard"
@@ -255,7 +286,17 @@ def apply():
             new = block
             for ref in sorted(refs):
                 for k, v in FIELD_CHANGES.get(ref, {}).items():
-                    new = set_prop(new, k, v, nl)
+                    if k == "MPN*":
+                        has_mpn = prop_span(new, "MPN") is not None
+                        if prop_span(new, "Manufacturer Part Number") or not has_mpn:
+                            new = set_prop(new, "Manufacturer Part Number", v, nl)
+                        if has_mpn:
+                            new = set_prop(new, "MPN", v, nl)
+                    elif k.startswith("?"):
+                        if prop_span(new, k[1:]):
+                            new = set_prop(new, k[1:], v, nl)
+                    else:
+                        new = set_prop(new, k, v, nl)
             vm = re.search(r'\(property "Value" "((?:[^"\\]|\\.)*)"', new)
             fm = re.search(r'\(property "Footprint" "((?:[^"\\]|\\.)*)"', new)
             ref0 = sorted(refs)[0]
