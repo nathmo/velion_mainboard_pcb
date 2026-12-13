@@ -737,6 +737,10 @@
         "pattern": "Net-(F101-Pad2)"
       },
       {
+        "netclass": "BAT_48V",
+        "pattern": "Net-(C110-Pad2)"
+      },
+      {
         "netclass": "BAT_SIG",
         "pattern": "/outputHeater/*/+VG"
       },

@@ -2542,13 +2542,13 @@
 		(uuid "11775092-3a02-47b9-8271-76b252a973af")
 	)
 	(junction
-		(at 138.43 31.75)
+		(at 146.05 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15b2ef0c-eaa7-40de-959b-62030d5d0f55")
 	)
 	(junction
-		(at 138.43 57.15)
+		(at 146.05 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16c0b36d-02be-4f78-a2b6-cb82b8aba0d0")
@@ -2818,11 +2818,11 @@
 		(uuid "fd3f9962-65ff-4cc4-86e1-b28a3a19f4fc")
 	)
 	(no_connect
-		(at 166.37 50.8)
+		(at 173.99 50.8)
 		(uuid "35572903-049e-4b4f-bac8-ec217a411721")
 	)
 	(no_connect
-		(at 146.05 50.8)
+		(at 153.67 50.8)
 		(uuid "bb63571a-bbc0-4f70-a6be-e958f78f9371")
 	)
 	(wire
@@ -2947,7 +2947,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 40.64) (xy 177.8 40.64)
+			(xy 173.99 40.64) (xy 177.8 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3077,7 +3077,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 31.75) (xy 149.86 31.75)
+			(xy 146.05 31.75) (xy 157.48 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3127,7 +3127,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 31.75) (xy 138.43 31.75)
+			(xy 132.08 31.75) (xy 140.97 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3397,7 +3397,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 31.75) (xy 138.43 40.64)
+			(xy 146.05 31.75) (xy 146.05 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3527,7 +3527,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 45.72) (xy 177.8 45.72)
+			(xy 173.99 45.72) (xy 177.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3627,7 +3627,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 57.15) (xy 177.8 57.15)
+			(xy 167.64 57.15) (xy 177.8 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3677,7 +3677,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 31.75) (xy 177.8 31.75)
+			(xy 165.1 31.75) (xy 177.8 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3717,7 +3717,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 57.15) (xy 138.43 57.15)
+			(xy 132.08 57.15) (xy 140.97 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3987,7 +3987,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 57.15) (xy 138.43 45.72)
+			(xy 146.05 57.15) (xy 146.05 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4247,7 +4247,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 45.72) (xy 146.05 45.72)
+			(xy 146.05 45.72) (xy 153.67 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4557,7 +4557,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 40.64) (xy 146.05 40.64)
+			(xy 146.05 40.64) (xy 153.67 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4567,7 +4567,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 57.15) (xy 152.4 57.15)
+			(xy 146.05 57.15) (xy 160.02 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4658,6 +4658,68 @@
 			(justify left)
 		)
 		(uuid "c0410f46-11af-41ae-8cf0-c91772163ff1")
+	)
+	(wire
+		(pts
+			(xy 140.97 31.75) (xy 146.05 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cfcc1a5-95d2-477c-969a-f29337683aac")
+	)
+	(junction
+		(at 140.97 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e652beef-b1ff-493f-9035-05672294790a")
+	)
+	(wire
+		(pts
+			(xy 140.97 57.15) (xy 146.05 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d104100b-e4f7-4029-ac06-7d7933a0429d")
+	)
+	(junction
+		(at 140.97 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6af657ac-42ab-4444-92b4-4f141752caf5")
+	)
+	(wire
+		(pts
+			(xy 140.97 31.75) (xy 140.97 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f86a9d0-22c5-48c2-bd4a-58e7840083a6")
+	)
+	(wire
+		(pts
+			(xy 140.97 43.18) (xy 140.97 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ddb342f-0067-4728-89c7-3e7f25af3e50")
+	)
+	(wire
+		(pts
+			(xy 140.97 53.34) (xy 140.97 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8b4dcda-45d0-4a14-a10a-f8fe9c2f1487")
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:C")
@@ -5435,7 +5497,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:C")
-		(at 153.67 31.75 90)
+		(at 161.29 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5445,7 +5507,7 @@
 		(dnp no)
 		(uuid "26035ef5-6b28-4704-9c2a-485e49cafc26")
 		(property "Reference" "C103"
-			(at 161.036 34.29 90)
+			(at 168.656 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5456,7 +5518,7 @@
 			)
 		)
 		(property "Value" "2n2/2kV/X7R"
-			(at 160.782 27.686 90)
+			(at 168.402 27.686 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5467,7 +5529,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 157.48 30.7848 0)
+			(at 165.1 30.7848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,7 +5540,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
-			(at 153.67 31.75 0)
+			(at 161.29 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5489,7 +5551,7 @@
 			)
 		)
 		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
-			(at 154.94 14.986 90)
+			(at 162.56 14.986 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5499,7 +5561,7 @@
 			)
 		)
 		(property "Manufacturer" "KEMET"
-			(at 153.67 31.75 0)
+			(at 161.29 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,7 +5572,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "C1210C222JGRACTU"
-			(at 153.67 31.75 0)
+			(at 161.29 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,7 +5583,7 @@
 			)
 		)
 		(property "Supplier" "MOUSER"
-			(at 153.67 31.75 0)
+			(at 161.29 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5532,7 +5594,7 @@
 			)
 		)
 		(property "Supplier Part Number" "80-C1210C222JGR"
-			(at 153.67 31.75 0)
+			(at 161.29 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5543,7 +5605,7 @@
 			)
 		)
 		(property "Supplier Price" "1.27"
-			(at 153.67 31.75 90)
+			(at 161.29 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9576,7 +9638,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:C")
-		(at 156.21 57.15 90)
+		(at 163.83 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9586,7 +9648,7 @@
 		(dnp no)
 		(uuid "876faf02-baf7-4487-8125-113bfc96f7cb")
 		(property "Reference" "C104"
-			(at 163.576 59.69 90)
+			(at 171.196 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9597,7 +9659,7 @@
 			)
 		)
 		(property "Value" "2n2/2kV/X7R"
-			(at 163.576 53.848 90)
+			(at 171.196 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9608,7 +9670,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 160.02 56.1848 0)
+			(at 167.64 56.1848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9619,7 +9681,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.kemet.com/download/datasheet/C1210C222JGRACTU"
-			(at 156.21 57.15 0)
+			(at 163.83 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9630,7 +9692,7 @@
 			)
 		)
 		(property "Description" "PRC60 Y capacitor across the isolation barrier (U17 hi-pot 1600 Vdc), rated 2 kV"
-			(at 158.242 62.738 90)
+			(at 165.862 62.738 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9640,7 +9702,7 @@
 			)
 		)
 		(property "Manufacturer" "KEMET"
-			(at 156.21 57.15 0)
+			(at 163.83 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9651,7 +9713,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "C1210C222JGRACTU"
-			(at 156.21 57.15 0)
+			(at 163.83 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9662,7 +9724,7 @@
 			)
 		)
 		(property "Supplier" "MOUSER"
-			(at 156.21 57.15 0)
+			(at 163.83 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9673,7 +9735,7 @@
 			)
 		)
 		(property "Supplier Part Number" "80-C1210C222JGR"
-			(at 156.21 57.15 0)
+			(at 163.83 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9684,7 +9746,7 @@
 			)
 		)
 		(property "Supplier Price" "1.27"
-			(at 156.21 57.15 90)
+			(at 163.83 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13252,7 +13314,7 @@
 	)
 	(symbol
 		(lib_id "VELION_VCU_Library:PRC60-48-S12")
-		(at 156.21 45.72 0)
+		(at 163.83 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13263,7 +13325,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2becc52-71fd-4b19-a7fa-52fbeab680f3")
 		(property "Reference" "U101"
-			(at 156.21 36.83 0)
+			(at 163.83 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13273,7 +13335,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 156.21 45.72 0)
+			(at 163.83 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13283,7 +13345,7 @@
 			)
 		)
 		(property "Footprint" "VELION_VCU_Library:Untitled"
-			(at 156.21 45.72 0)
+			(at 163.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13294,7 +13356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 45.72 0)
+			(at 163.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13305,7 +13367,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156.21 45.72 0)
+			(at 163.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14166,6 +14228,263 @@
 			"ec373cba-f788-4075-a647-678c71ac0871" "f2ac8fa9-2733-41ad-ab1e-b196d9989157"
 			"f532a412-a330-44f2-9c26-781c3f5ae50f" "fdb1abb6-71cb-4343-9336-421b77cbffa8"
 			"fe79b4fd-f3ee-4fa8-825e-5a0274e71ab0" "ff6fa8d5-8853-4b80-aadc-fcf34b010e99"
+		)
+	)
+	(symbol
+		(lib_id "VELION_VCU_Library:C")
+		(at 140.97 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05845a71-120b-45f0-a6fe-74131542c04a")
+		(property "Reference" "C110"
+			(at 138.43 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4u7/100V/X7S"
+			(at 143.51 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "VELION_VCU_Library:C_1210_3225Metric"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Input filter damper, in series with R190 (same part as C101/C102)"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C3225X7S2A475K200AB"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "MOUSER"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "810-C3225X7S2A475KST"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Price" "1.27"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6ce3512-6110-4ac0-a8c6-5889ad0dc723")
+		)
+		(pin "2"
+			(uuid "c81f957f-356f-454f-9f72-19619d8a619b")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "C110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VELION_VCU_Library:R")
+		(at 140.97 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79c4a2d0-5986-46b3-9352-0f30ac6e5e6d")
+		(property "Reference" "R190"
+			(at 138.43 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1R"
+			(at 143.51 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "VELION_VCU_Library:R_1206_3216Metric"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Input filter damper resistor, in series with C110"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC1206FR-071RL"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "MOUSER"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "603-RC1206FR-071RL"
+			(at 140.97 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cdbe89d-b9d8-44ad-ac04-30fc08c898a8")
+		)
+		(pin "2"
+			(uuid "15a115aa-6ca3-41b8-81a6-cdecdb32b54c")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/6deb7572-40fc-4be3-9f80-b7a356c09b38/87121994-529e-421f-a43f-697fe82c7890"
+					(reference "R190")
+					(unit 1)
+				)
+			)
 		)
 	)
 )
