@@ -54,6 +54,12 @@ generic pin headers are not included. File names are `<part>_<references>.pdf`.
 | Phoenix_MCV-1.5-3-G-3.81_1803439_J1102-J1402.pdf | Phoenix Contact MCV 1,5/3-G-3,81, 1803439 exact-part sheet (heater sensor connectors), Mouser 651-1803439 | J1102, J1202, J1302, J1402 | phoenixcontact.com |
 | Pulse_BMCx_BMCA000606304R7MD1_L13.pdf | Pulse BMCx molding power inductor series (BMCX.A 6/22); L13 is BMCA000606304R7MD1, 4.7 uH | L13 | Pulse, Mouser 603-BMCA0606304R7MD1 |
 | Pulse_BMRx_BMRA000505151R0MA1_L15-L16.pdf | Pulse BMRx molding power inductor series; L15, L16 are BMRA000505151R0MA1, 1 uH | L15, L16 | Pulse, Mouser 603-BMRA0505151R0MA1 |
+| Z209BM C 04 00 0000_F02FTA177-B000_X1.pdf | Higo 209BM panel, 2-pin, red housing, F02FTA177-B000. Drawing gives no contact positions | not placed yet | Higo (email) |
+| Z309BM C 04 00 0000_F03FTA149-B000_X1.pdf | Higo 309BM panel, 3-pin, yellow housing. Drawing gives no contact positions | not placed yet | Higo (email) |
+| Z409BM C 04 00 0000_F04FTA088-00_X1.pdf | Higo 409BM panel, 4-pin, blue housing. Drawing gives no contact positions | not placed yet | Higo (email) |
+| Z509BM C 04 00 0000_F05FTA222-B000_X1.pdf | Higo 509BM panel, 5-pin, green housing. Drawing gives no contact positions | not placed yet | Higo (email) |
+| Z609BM C 04 00 0000.pdf | Higo 609BM panel, 6-pin, purple housing. Drawing gives no contact positions | not placed yet | Higo (email) |
+| Higo_Z209BM..Z609BM_contact-positions_redline.pdf | Higo drawings with contact positions added in blue by scaling (PCD 4.00, 60 deg pitch), for confirmation by Higo (2026-12-17) | not placed yet | own |
 
 ## Missing
 
